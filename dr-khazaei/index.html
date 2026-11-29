@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>کلینیک دندانپزشکی دکتر ملیکا خزایی | احمدآباد، پاستور ۶ مشهد</title>
+    <meta name="description" content="کلینیک تخصصی دندانپزشکی درمانی و زیبایی دکتر ملیکا خزایی در احمدآباد، پاستور ۶، ساختمان پارسه مشهد. لمینت سرامیکی، ایمپلنت دیجیتال، درمان ریشه تخصصی و طرف قرارداد بیمه‌های تکمیلی.">
+
+    <!-- Google Fonts: Vazirmatn -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'sans-serif'],
+                    },
+                    colors: {
+                        ivory: '#FAF9F6',
+                        botanical: {
+                            DEFAULT: '#0F3D3E',
+                            dark: '#092829',
+                            light: '#175759',
+                        },
+                        rosegold: {
+                            DEFAULT: '#C89D7C',
+                            light: '#DFBFA6',
+                            dark: '#A67C5B',
+                        }
+                    },
+                    boxShadow: {
+                        'luxury': '0 22px 55px -15px rgba(15, 61, 62, 0.12)',
+                        'rosegold': '0 12px 32px -6px rgba(200, 157, 124, 0.38)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background-color: #FAF9F6;
+            color: #1E293B;
+            overflow-x: hidden;
+        }
+        /* Glassmorphism */
+        .glass-header {
+            background: rgba(250, 249, 246, 0.86);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.86);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+        }
+        .glass-dark {
+            background: rgba(15, 61, 62, 0.72);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(200, 157, 124, 0.25);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at 18% 20%, rgba(200, 157, 124, 0.18) 0%, rgba(15, 61, 62, 0) 48%),
+                        linear-gradient(135deg, #092829 0%, #0F3D3E 58%, #165456 100%);
+        }
+        /* Before / After Comparison Slider */
+        .ba-container {
+            position: relative;
+            overflow: hidden;
+            user-select: none;
+            touch-action: none;
+        }
+        .ba-after-wrapper {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+        }
+        .ba-handle {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: #C89D7C;
+            cursor: ew-resize;
+            z-index: 20;
+        }
+        .ba-handle-knob {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 48px;
+            height: 48px;
+            border-radius: 9999px;
+            background: #0F3D3E;
+            border: 3px solid #C89D7C;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.32);
+            transition: transform 0.2s ease;
+        }
+        .ba-handle:hover .ba-handle-knob {
+            transform: translate(-50%, -50%) scale(1.08);
+        }
+        /* Scroll Reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: all 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="pb-20 md:pb-0 antialiased selection:bg-rosegold/30 selection:text-botanical">
+
+    <!-- ==================== 1. STICKY GLASSMORPHIC HEADER ==================== -->
+    <header class="fixed top-0 inset-x-0 z-50 glass-header border-b border-botanical/10 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-2xl bg-botanical flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+                        <svg class="w-7 h-7 text-rosegold" viewBox="0 0 48 48" fill="none">
+                            <path d="M24 8L26.2 13L31 15.2L26.2 17.4L24 22.5L21.8 17.4L17 15.2L21.8 13L24 8Z" fill="currentColor"/>
+                            <path d="M14.5 23C14.5 20.5 17 19 20.2 19C22 19 23.2 20 24 20C24.8 20 26 19 27.8 19C31 19 33.5 20.5 33.5 23C33.5 27.2 31.2 30.8 30.5 35.8C30.1 38.6 29 40 27.6 40C26.2 40 25.4 36.8 24 36.8C22.6 36.8 21.8 40 20.4 40C19 40 17.9 38.6 17.5 35.8C16.8 30.8 14.5 27.2 14.5 23Z" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="text-base sm:text-lg font-extrabold text-botanical tracking-tight">کلینیک دکتر ملیکا خزایی</div>
+                        <div class="text-[11px] font-medium text-rosegold-dark">دندانپزشکی درمانی و زیبایی • پاستور ۶ مشهد</div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+                    <a href="#services" class="hover:text-botanical transition-colors">خدمات</a>
+                    <a href="#trust" class="hover:text-botanical transition-colors">تجهیزات و بیمه‌ها</a>
+                    <a href="#gallery" class="hover:text-botanical transition-colors">گالری لبخند</a>
+                    <a href="#about" class="hover:text-botanical transition-colors">درباره کلینیک</a>
+                    <a href="#contact" class="hover:text-botanical transition-colors">تماس</a>
+                </nav>
+
+                <!-- Desktop CTAs -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="tel:05138449061" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-botanical/5 hover:bg-botanical/10 text-botanical font-bold text-sm transition-colors">
+                        <i data-lucide="phone-call" class="w-4 h-4 text-rosegold-dark"></i>
+                        <span dir="ltr">۰۵۱۳۸۴۴۹۰۶۱</span>
+                    </a>
+                    <a href="#booking" class="px-5 py-2.5 rounded-xl bg-botanical hover:bg-botanical-dark text-white font-bold text-sm shadow-luxury transition-all hover:-translate-y-0.5">
+                        رزرو نوبت آنلاین
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="منو" class="lg:hidden p-2.5 rounded-xl bg-botanical/10 text-botanical hover:bg-botanical/20 transition-colors">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-ivory border-t border-botanical/10 px-4 pt-3 pb-5 space-y-2 shadow-xl">
+            <a href="#services" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-botanical/5 hover:text-botanical">خدمات درمانی و زیبایی</a>
+            <a href="#trust" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-botanical/5 hover:text-botanical">تجهیزات و بیمه‌ها</a>
+            <a href="#gallery" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-botanical/5 hover:text-botanical">گالری لبخند</a>
+            <a href="#about" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-botanical/5 hover:text-botanical">درباره کلینیک</a>
+            <a href="#contact" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-botanical/5 hover:text-botanical">تماس و آدرس</a>
+            <div class="pt-2">
+                <a href="#booking" class="mobile-link block w-full text-center py-3 rounded-xl bg-botanical text-white font-bold text-sm">
+                    رزرو نوبت آنلاین
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 2. STUNNING HERO SECTION ==================== -->
+    <section id="about" class="relative pt-28 pb-20 lg:pt-36 lg:pb-28 hero-gradient text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Hero Copy -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-rosegold/40 text-rosegold-light text-xs sm:text-sm font-medium">
+                        <span class="w-2 h-2 rounded-full bg-rosegold animate-pulse"></span>
+                        کلینیک تخصصی دندانپزشکی دکتر ملیکا خزایی • احمدآباد مشهد
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl lg:text-[50px] font-black leading-[1.25] tracking-tight">
+                        لبخندی ماندگار، با آرامش و دقت تخصصی در قلب <span class="text-rosegold-light">احمدآباد مشهد</span>
+                    </h1>
+
+                    <p class="text-slate-200 text-base sm:text-lg leading-relaxed max-w-2xl">
+                        ارائه کامل‌ترین خدمات <strong>دندانپزشکی درمانی و زیبایی</strong> (از درمان ریشه تخصصی و ایمپلنت دیجیتال تا لمینت سرامیکی و اصلاح طرح لبخند) در محیطی آرام، استریل و مجهز به فناوری روز اروپا.
+                    </p>
+
+                    <!-- CTAs -->
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <a href="#booking" class="px-7 py-4 rounded-2xl bg-rosegold hover:bg-rosegold-light text-botanical-dark font-extrabold text-sm sm:text-base shadow-rosegold transition-all hover:-translate-y-0.5">
+                            رزرو نوبت آنلاین
+                        </a>
+                        <a href="#services" class="px-7 py-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-sm sm:text-base transition-all">
+                            مشاهده خدمات کلینیک
+                        </a>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-6 border-t border-white/15">
+                        <div class="flex items-center gap-3 bg-white/5 rounded-2xl p-3.5 border border-white/10">
+                            <div class="w-9 h-9 rounded-xl bg-rosegold/20 text-rosegold-light flex items-center justify-center shrink-0">
+                                <i data-lucide="shield-check" class="w-5 h-5"></i>
+                            </div>
+                            <span class="text-xs sm:text-sm font-semibold text-slate-100">استریلیزاسیون اتوکلاو کلاس B</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-white/5 rounded-2xl p-3.5 border border-white/10">
+                            <div class="w-9 h-9 rounded-xl bg-rosegold/20 text-rosegold-light flex items-center justify-center shrink-0">
+                                <i data-lucide="cpu" class="w-5 h-5"></i>
+                            </div>
+                            <span class="text-xs sm:text-sm font-semibold text-slate-100">تجهیزات تمام‌دیجیتال</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-white/5 rounded-2xl p-3.5 border border-white/10">
+                            <div class="w-9 h-9 rounded-xl bg-rosegold/20 text-rosegold-light flex items-center justify-center shrink-0">
+                                <i data-lucide="file-check-2" class="w-5 h-5"></i>
+                            </div>
+                            <span class="text-xs sm:text-sm font-semibold text-slate-100">طرف قرارداد بیمه‌های تکمیلی</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Visual Card + Clinic Hours & Stats -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative rounded-[2rem] overflow-hidden shadow-2xl border border-rosegold/30">
+                        <img
+                            src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=85"
+                            onerror="this.onerror=null;this.src='https://placehold.co/900x1000/0F3D3E/C89D7C?text=Dr.+Melika+Khazaei+Clinic';"
+                            alt="کلینیک تخصصی دندانپزشکی دکتر ملیکا خزایی در احمدآباد مشهد"
+                            class="w-full h-[400px] sm:h-[480px] object-cover"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-botanical-dark/90 via-botanical-dark/20 to-transparent"></div>
+
+                        <!-- Sleek Visual Overlay Card -->
+                        <div class="absolute bottom-5 inset-x-5 glass-card rounded-2xl p-5 text-slate-800 shadow-xl">
+                            <div class="flex items-center justify-between pb-3 mb-3 border-b border-slate-200/80">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                                    <span class="text-xs font-extrabold text-botanical">ساعات پذیرش کلینیک</span>
+                                </div>
+                                <span class="text-xs font-bold text-rosegold-dark">شنبه تا پنج‌شنبه</span>
+                            </div>
+                            <div class="grid grid-cols-2 gap-4 text-center">
+                                <div class="bg-ivory rounded-xl p-2.5 border border-slate-100">
+                                    <div class="text-lg font-black text-botanical">+۴,۲۰۰</div>
+                                    <div class="text-[11px] font-medium text-slate-600">درمان موفق</div>
+                                </div>
+                                <div class="bg-ivory rounded-xl p-2.5 border border-slate-100">
+                                    <div class="text-sm font-extrabold text-botanical mt-1">۹:۳۰ الی ۲۰:۳۰</div>
+                                    <div class="text-[11px] font-medium text-slate-600 mt-0.5">پاستور ۶، ساختمان پارسه</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. COMPREHENSIVE FILTERABLE SERVICES ==================== -->
+    <section id="services" class="py-20 lg:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="text-rosegold-dark font-extrabold text-sm">خدمات جامع درمانی و زیبایی</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-botanical mt-2">درمان‌های تخصصی متناسب با نیاز شما</h2>
+            <p class="text-slate-600 mt-3 text-sm sm:text-base">دسته‌بندی مورد نظر را انتخاب کنید و برای مشاهده جزئیات کامل و مدت زمان درمان روی هر کارت کلیک نمایید.</p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="flex flex-wrap justify-center gap-3 mb-12">
+            <button onclick="filterServices('all')" id="filter-all" class="filter-btn px-6 py-2.5 rounded-xl text-sm font-extrabold bg-botanical text-white shadow-md transition-all">
+                همه خدمات
+            </button>
+            <button onclick="filterServices('cosmetic')" id="filter-cosmetic" class="filter-btn px-6 py-2.5 rounded-xl text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-rosegold transition-all">
+                زیبایی و لبخند
+            </button>
+            <button onclick="filterServices('therapeutic')" id="filter-therapeutic" class="filter-btn px-6 py-2.5 rounded-xl text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-rosegold transition-all">
+                درمانی و تخصصی
+            </button>
+        </div>
+
+        <!-- Services Grid -->
+        <div id="services-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- 1. لمینت سرامیکی -->
+            <div data-category="cosmetic" onclick="openServiceModal('laminate')" class="service-card group cursor-pointer bg-white rounded-3xl p-7 shadow-luxury border border-slate-100 hover:border-rosegold/70 hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 rounded-2xl bg-botanical/10 text-botanical flex items-center justify-center group-hover:bg-botanical group-hover:text-rosegold-light transition-colors">
+                            <i data-lucide="sparkles" class="w-7 h-7"></i>
+                        </div>
+                        <span class="text-[11px] font-bold px-3 py-1 rounded-full bg-rosegold/15 text-rosegold-dark">زیبایی</span>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-botanical mb-2">لمینت سرامیکی</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">پوسته‌های فوق‌نازک و مقاوم IPS e.max با شفافیت طبیعی، بدون تغییر رنگ و با حداقل تراش دندان.</p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-rosegold-dark">
+                    <span>مشاهده جزئیات و رزرو</span>
+                    <span class="group-hover:-translate-x-1 transition-transform">←</span>
+                </div>
+            </div>
+
+            <!-- 2. کامپوزیت ونیر -->
+            <div data-category="cosmetic" onclick="openServiceModal('composite')" class="service-card group cursor-pointer bg-white rounded-3xl p-7 shadow-luxury border border-slate-100 hover:border-rosegold/70 hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 rounded-2xl bg-botanical/10 text-botanical flex items-center justify-center group-hover:bg-botanical group-hover:text-rosegold-light transition-colors">
+                            <i data-lucide="smile" class="w-7 h-7"></i>
+                        </div>
+                        <span class="text-[11px] font-bold px-3 py-1 rounded-full bg-rosegold/15 text-rosegold-dark">زیبایی</span>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-botanical mb-2">کامپوزیت ونیر</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">اصلاح فرم، بستن فاصله دندان‌ها و درخشش طبیعی تنها در یک جلسه با برندهای معتبر سوئیسی و آلمانی.</p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-rosegold-dark">
+                    <span>مشاهده جزئیات و رزرو</span>
+                    <span class="group-hover:-translate-x-1 transition-transform">←</span>
+                </div>
+            </div>
+
+            <!-- 3. ایمپلنت دیجیتال -->
+            <div data-category="therapeutic" onclick="openServiceModal('implant')" class="service-card group cursor-pointer bg-white rounded-3xl p-7 shadow-luxury border border-slate-100 hover:border-rosegold/70 hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 rounded-2xl bg-botanical/10 text-botanical flex items-center justify-center group-hover:bg-botanical group-hover:text-rosegold-light transition-colors">
+                            <i data-lucide="shield-plus" class="w-7 h-7"></i>
+                        </div>
+                        <span class="text-[11px] font-bold px-3 py-1 rounded-full bg-botanical/10 text-botanical">درمانی</span>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-botanical mb-2">ایمپلنت دیجیتال</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">کاشت دندان بدون برش جراحی و بخیه با دقت دیجیتال و ضمانت اصالت پایه‌های سوئیسی و کره‌ای.</p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-rosegold-dark">
+                    <span>مشاهده جزئیات و رزرو</span>
+                    <span class="group-hover:-translate-x-1 transition-transform">←</span>
+                </div>
+            </div>
+
+            <!-- 4. درمان ریشه تخصصی -->
+            <div data-category="therapeutic" onclick="openServiceModal('endo')" class="service-card group cursor-pointer bg-white rounded-3xl p-7 shadow-luxury border border-slate-100 hover:border-rosegold/70 hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 rounded-2xl bg-botanical/10 text-botanical flex items-center justify-center group-hover:bg-botanical group-hover:text-rosegold-light transition-colors">
+                            <i data-lucide="activity" class="w-7 h-7"></i>
+                        </div>
+                        <span class="text-[11px] font-bold px-3 py-1 rounded-full bg-botanical/10 text-botanical">درمانی</span>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-botanical mb-2">درمان ریشه تخصصی</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">عصب‌کشی بدون درد با دستگاه روتاری و اپکس‌فایندر دیجیتال برای حفظ ماندگار دندان‌های طبیعی شما.</p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-rosegold-dark">
+                    <span>مشاهده جزئیات و رزرو</span>
+                    <span class="group-hover:-translate-x-1 transition-transform">←</span>
+                </div>
+            </div>
+
+            <!-- 5. ارتودنسی -->
+            <div data-category="therapeutic" onclick="openServiceModal('ortho')" class="service-card group cursor-pointer bg-white rounded-3xl p-7 shadow-luxury border border-slate-100 hover:border-rosegold/70 hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 rounded-2xl bg-botanical/10 text-botanical flex items-center justify-center group-hover:bg-botanical group-hover:text-rosegold-light transition-colors">
+                            <i data-lucide="sliders-horizontal" class="w-7 h-7"></i>
+                        </div>
+                        <span class="text-[11px] font-bold px-3 py-1 rounded-full bg-botanical/10 text-botanical">درمانی</span>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-botanical mb-2">ارتودنسی ثابت و نامرئی</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">مرتب‌سازی اصولی دندان‌ها و اصلاح ناهنجاری‌های فکی برای کودکان و بزرگسالان با الاینرهای شفاف و ثابت.</p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-rosegold-dark">
+                    <span>مشاهده جزئیات و رزرو</span>
+                    <span class="group-hover:-translate-x-1 transition-transform">←</span>
+                </div>
+            </div>
+
+            <!-- 6. بلیچینگ -->
+            <div data-category="cosmetic" onclick="openServiceModal('bleaching')" class="service-card group cursor-pointer bg-white rounded-3xl p-7 shadow-luxury border border-slate-100 hover:border-rosegold/70 hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 rounded-2xl bg-botanical/10 text-botanical flex items-center justify-center group-hover:bg-botanical group-hover:text-rosegold-light transition-colors">
+                            <i data-lucide="sun" class="w-7 h-7"></i>
+                        </div>
+                        <span class="text-[11px] font-bold px-3 py-1 rounded-full bg-rosegold/15 text-rosegold-dark">زیبایی</span>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-botanical mb-2">بلیچینگ حرفه‌ای</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">سفید کردن تخصصی دندان‌ها با ژل‌های استاندارد اروپایی بدون حساسیت و با نتیجه فوری در یک جلسه.</p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-rosegold-dark">
+                    <span>مشاهده جزئیات و رزرو</span>
+                    <span class="group-hover:-translate-x-1 transition-transform">←</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. TRUST & AUTHORITY (EQUIPMENT & INSURANCES) ==================== -->
+    <section id="trust" class="py-20 bg-botanical text-white relative overflow-hidden">
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-rosegold/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 reveal">
+            <!-- Equipment Showcase -->
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-rosegold-light font-bold text-sm">اعتماد و استاندارد پزشکی</span>
+                <h2 class="text-3xl sm:text-4xl font-black mt-2">تجهیزات مدرن و استریلیزاسیون پیشرفته</h2>
+                <p class="text-slate-300 mt-3 text-sm sm:text-base">آرامش، ایمنی و دقت درمان در کلینیک دکتر ملیکا خزایی اولویت اول ماست.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+                <div class="glass-dark rounded-3xl p-6 text-center hover:border-rosegold/60 transition-colors">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-rosegold/20 text-rosegold-light flex items-center justify-center mb-4">
+                        <i data-lucide="scan-face" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-extrabold text-base mb-2">اسکنر سه‌بعدی داخل دهانی</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">قالب‌گیری دیجیتال فوق‌دقیق بدون نیاز به خمیر قالب‌گیری و حالت تهوع.</p>
+                </div>
+
+                <div class="glass-dark rounded-3xl p-6 text-center hover:border-rosegold/60 transition-colors">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-rosegold/20 text-rosegold-light flex items-center justify-center mb-4">
+                        <i data-lucide="radio" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-extrabold text-base mb-2">رادیوگرافی دیجیتال کم‌اشعه</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">تصویربرداری لحظه‌ای با کمترین میزان اشعه جهت تشخیص دقیق ریشه و استخوان.</p>
+                </div>
+
+                <div class="glass-dark rounded-3xl p-6 text-center hover:border-rosegold/60 transition-colors">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-rosegold/20 text-rosegold-light flex items-center justify-center mb-4">
+                        <i data-lucide="shield-check" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-extrabold text-base mb-2">اتوکلاو کلاس B اروپا</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">بالاترین استاندارد استریلیزاسیون بیمارستانی و پک‌های یک‌بارمصرف اختصاصی.</p>
+                </div>
+
+                <div class="glass-dark rounded-3xl p-6 text-center hover:border-rosegold/60 transition-colors">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-rosegold/20 text-rosegold-light flex items-center justify-center mb-4">
+                        <i data-lucide="heart-handshake" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-extrabold text-base mb-2">بی‌حسی بدون درد</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">استفاده از ژل‌های بی‌حسی موضعی و تکنیک‌های مدرن برای حذف کامل استرس.</p>
+                </div>
+            </div>
+
+            <!-- Insurance Partners Strip -->
+            <div class="bg-white/10 backdrop-blur-md rounded-[2rem] p-6 sm:p-10 border border-rosegold/30">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-4 mb-8 text-center md:text-right">
+                    <div>
+                        <h3 class="text-xl sm:text-2xl font-black text-white">بیمه‌های تکمیلی طرف قرارداد و همکاری</h3>
+                        <p class="text-xs sm:text-sm text-slate-300 mt-1">کاهش هزینه‌های درمانی شما با پوشش معتبرترین شرکت‌های بیمه</p>
+                    </div>
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-rosegold/20 border border-rosegold/50 text-rosegold-light text-xs font-extrabold">
+                        <i data-lucide="receipt" class="w-4 h-4"></i>
+                        صدور فاکتور رسمی و معتبر برای تمامی بیمه‌های تکمیلی
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3.5">
+                    <div class="bg-white/95 text-botanical rounded-2xl py-4 px-3 text-center font-extrabold text-sm shadow-sm hover:-translate-y-1 transition-transform">بیمه ایران</div>
+                    <div class="bg-white/95 text-botanical rounded-2xl py-4 px-3 text-center font-extrabold text-sm shadow-sm hover:-translate-y-1 transition-transform">بیمه آسیا</div>
+                    <div class="bg-white/95 text-botanical rounded-2xl py-4 px-3 text-center font-extrabold text-sm shadow-sm hover:-translate-y-1 transition-transform">بیمه دانا</div>
+                    <div class="bg-white/95 text-botanical rounded-2xl py-4 px-3 text-center font-extrabold text-sm shadow-sm hover:-translate-y-1 transition-transform">بیمه سامان</div>
+                    <div class="bg-white/95 text-botanical rounded-2xl py-4 px-3 text-center font-extrabold text-sm shadow-sm hover:-translate-y-1 transition-transform">بیمه SOS</div>
+                    <div class="bg-white/95 text-botanical rounded-2xl py-4 px-3 text-center font-extrabold text-sm shadow-sm hover:-translate-y-1 transition-transform">بیمه البرز</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. INTERACTIVE BEFORE / AFTER SMILE GALLERY ==================== -->
+    <section id="gallery" class="py-20 lg:py-28 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="text-rosegold-dark font-extrabold text-sm">نتایج واقعی و طبیعی</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-botanical mt-2">گالری مقایسه قبل و بعد از درمان</h2>
+            <p class="text-slate-600 mt-3 text-sm sm:text-base">دسته میانی را به چپ و راست بکشید تا تفاوت چشمگیر و طبیعی درمان‌ها را مشاهده کنید.</p>
+        </div>
+
+        <!-- Case Switcher -->
+        <div class="flex flex-wrap justify-center gap-3 mb-8">
+            <button onclick="switchCase(0)" id="case-btn-0" class="case-btn px-5 py-2.5 rounded-xl text-sm font-extrabold bg-botanical text-white shadow-md transition-all">
+                لمینت سرامیکی
+            </button>
+            <button onclick="switchCase(1)" id="case-btn-1" class="case-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-rosegold transition-all">
+                اصلاح طرح لبخند کامپوزیت
+            </button>
+            <button onclick="switchCase(2)" id="case-btn-2" class="case-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-rosegold transition-all">
+                بلیچینگ حرفه‌ای
+            </button>
+        </div>
+
+        <!-- Draggable Slider -->
+        <div class="max-w-4xl mx-auto">
+            <div id="ba-slider" class="ba-container rounded-[2rem] shadow-luxury border-2 border-rosegold/50 h-[300px] sm:h-[440px] bg-botanical-dark">
+                <!-- Before Image -->
+                <img
+                    id="ba-before"
+                    src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=80"
+                    onerror="this.onerror=null;this.src='https://placehold.co/1200x700/1E293B/C89D7C?text=Before+Treatment';"
+                    alt="قبل از درمان"
+                    class="w-full h-full object-cover filter saturate-[0.45] brightness-90 contrast-95"
+                    draggable="false"
+                >
+                <span class="absolute top-4 left-4 z-10 px-4 py-1.5 rounded-full bg-black/60 backdrop-blur text-xs font-bold text-white">
+                    قبل از درمان
+                </span>
+
+                <!-- After Image -->
+                <div id="ba-after-wrap" class="ba-after-wrapper" style="clip-path: inset(0 0 0 50%);">
+                    <img
+                        id="ba-after"
+                        src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=95"
+                        onerror="this.onerror=null;this.src='https://placehold.co/1200x700/0F3D3E/FAF9F6?text=After+Treatment';"
+                        alt="بعد از درمان"
+                        class="w-full h-full object-cover filter brightness-110 contrast-105 saturate-110"
+                        draggable="false"
+                    >
+                    <span class="absolute top-4 right-4 z-10 px-4 py-1.5 rounded-full bg-rosegold text-botanical-dark text-xs font-extrabold shadow">
+                        بعد از درمان
+                    </span>
+                </div>
+
+                <!-- Handle -->
+                <div id="ba-handle" class="ba-handle" style="left: 50%;">
+                    <div class="ba-handle-knob">
+                        <i data-lucide="move-horizontal" class="w-5 h-5 text-rosegold-light"></i>
+                    </div>
+                </div>
+            </div>
+            <p id="ba-caption" class="mt-5 text-center text-sm sm:text-base text-slate-600 font-semibold">
+                اصلاح بدرنگی و نامنظمی دندان‌ها با ۸ واحد لمینت سرامیکی فوق‌نازک در ۲ جلسه
+            </p>
+        </div>
+    </section>
+
+    <!-- ==================== 6. ONLINE APPOINTMENT BOOKING ==================== -->
+    <section id="booking" class="py-20 bg-botanical/5 reveal">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-[2.2rem] shadow-luxury border border-botanical/10 overflow-hidden grid lg:grid-cols-12">
+                <!-- Left Info Panel -->
+                <div class="lg:col-span-5 hero-gradient text-white p-8 sm:p-10 flex flex-col justify-between">
+                    <div>
+                        <span class="text-rosegold-light font-bold text-xs tracking-wider">نوبت‌دهی سریع و آنلاین</span>
+                        <h2 class="text-2xl sm:text-3xl font-black mt-2 mb-4">رزرو نوبت در کلینیک دکتر ملیکا خزایی</h2>
+                        <p class="text-slate-200 text-sm leading-relaxed">
+                            فرم روبرو را تکمیل کنید تا پذیرش کلینیک برای هماهنگی دقیق ساعت مراجعه با شما تماس بگیرد.
+                        </p>
+                    </div>
+
+                    <div class="mt-8 space-y-4">
+                        <div class="space-y-2.5 text-sm text-rosegold-light">
+                            <div class="flex items-center gap-2">✓ بدون معطلی در سالن انتظار</div>
+                            <div class="flex items-center gap-2">✓ مشاوره تخصصی طرح درمان</div>
+                            <div class="flex items-center gap-2">✓ ارائه فاکتور معتبر بیمه تکمیلی</div>
+                        </div>
+
+                        <div class="pt-4 border-t border-white/15">
+                            <div class="text-xs text-slate-300 mb-2">ترجیح می‌دهید مستقیم تماس بگیرید؟</div>
+                            <a href="tel:05138449061" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-rosegold hover:text-botanical-dark text-white font-extrabold text-sm transition-colors">
+                                <i data-lucide="phone" class="w-4 h-4"></i>
+                                <span dir="ltr">۰۵۱۳۸۴۴۹۰۶۱</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Booking Form -->
+                <div class="lg:col-span-7 p-8 sm:p-10">
+                    <form id="booking-form" class="space-y-5">
+                        <div>
+                            <label class="block text-sm font-bold text-botanical mb-2">نوع خدمت مورد نظر</label>
+                            <select id="form-service" class="w-full px-4 py-3.5 rounded-xl bg-ivory border border-slate-200 text-sm font-medium focus:outline-none focus:border-botanical">
+                                <option value="لمینت سرامیکی">لمینت سرامیکی</option>
+                                <option value="کامپوزیت ونیر">کامپوزیت ونیر</option>
+                                <option value="ایمپلنت دیجیتال">ایمپلنت دیجیتال</option>
+                                <option value="درمان ریشه تخصصی">درمان ریشه تخصصی</option>
+                                <option value="ارتودنسی ثابت و نامرئی">ارتودنسی ثابت و نامرئی</option>
+                                <option value="بلیچینگ حرفه‌ای">بلیچینگ حرفه‌ای</option>
+                                <option value="معاینه و مشاوره تخصصی">معاینه و مشاوره تخصصی</option>
+                            </select>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-bold text-botanical mb-2">روز ترجیحی</label>
+                                <select id="form-day" class="w-full px-4 py-3.5 rounded-xl bg-ivory border border-slate-200 text-sm font-medium focus:outline-none focus:border-botanical">
+                                    <option value="اولین نوبت خالی">اولین نوبت خالی</option>
+                                    <option value="شنبه">شنبه</option>
+                                    <option value="یکشنبه">یکشنبه</option>
+                                    <option value="دوشنبه">دوشنبه</option>
+                                    <option value="سه‌شنبه">سه‌شنبه</option>
+                                    <option value="چهارشنبه">چهارشنبه</option>
+                                    <option value="پنج‌شنبه">پنج‌شنبه</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-botanical mb-2">بازه زمانی</label>
+                                <div class="grid grid-cols-2 gap-2.5">
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="slot" value="نوبت صبح (۹:۳۰ تا ۱۴)" checked class="peer hidden">
+                                        <div class="py-3 px-2 rounded-xl border border-slate-200 text-center text-xs font-bold text-slate-600 peer-checked:border-botanical peer-checked:bg-botanical/10 peer-checked:text-botanical transition-all">
+                                            نوبت صبح
+                                        </div>
+                                    </label>
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="slot" value="نوبت عصر (۱۵ تا ۲۰:۳۰)" class="peer hidden">
+                                        <div class="py-3 px-2 rounded-xl border border-slate-200 text-center text-xs font-bold text-slate-600 peer-checked:border-botanical peer-checked:bg-botanical/10 peer-checked:text-botanical transition-all">
+                                            نوبت عصر
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-bold text-botanical mb-2">نام و نام خانوادگی</label>
+                                <input type="text" id="form-name" required placeholder="مثلاً: مریم حسینی" class="w-full px-4 py-3.5 rounded-xl bg-ivory border border-slate-200 text-sm focus:outline-none focus:border-botanical">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-botanical mb-2">شماره موبایل</label>
+                                <input type="tel" id="form-phone" required placeholder="۰۹۱۵۰۰۰۰۰۰۰" class="w-full px-4 py-3.5 rounded-xl bg-ivory border border-slate-200 text-sm focus:outline-none focus:border-botanical">
+                            </div>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 rounded-2xl bg-rosegold hover:bg-rosegold-dark text-botanical-dark font-extrabold text-base shadow-rosegold transition-all hover:-translate-y-0.5">
+                            ثبت درخواست نوبت آنلاین
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. LOCATION & FOOTER ==================== -->
+    <footer id="contact" class="bg-botanical-dark text-slate-200 pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+                <!-- Brand Info -->
+                <div class="lg:col-span-5 space-y-4">
+                    <h3 class="text-2xl font-black text-white">کلینیک دندانپزشکی دکتر ملیکا خزایی</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        ارائه خدمات تخصصی دندانپزشکی درمانی و زیبایی در قلب احمدآباد مشهد با رعایت بالاترین استانداردهای استریلیزاسیون و همکاری با بیمه‌های تکمیلی.
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-2">
+                        <a href="tel:05138449061" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-sm font-bold transition-colors">
+                            <i data-lucide="phone" class="w-4 h-4 text-rosegold-light"></i>
+                            <span dir="ltr">۰۵۱۳۸۴۴۹۰۶۱</span>
+                        </a>
+                        <a href="https://instagram.com/dr.melika.khazaei" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-rosegold hover:bg-rosegold-light text-botanical-dark text-sm font-extrabold transition-colors">
+                            <i data-lucide="instagram" class="w-4 h-4"></i>
+                            <span dir="ltr">@dr.melika.khazaei</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Location Card (Ahmadabad, Pasteur 6, Parseh Building) -->
+                <div class="lg:col-span-7 bg-white/5 rounded-3xl p-6 sm:p-8 border border-white/10">
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div>
+                            <div class="text-rosegold-light font-bold text-sm mb-2">نشانی کلینیک</div>
+                            <p class="text-white font-semibold text-sm leading-relaxed">
+                                مشهد، احمدآباد، پاستور ۶، ساختمان پارسه
+                            </p>
+                            <div class="text-rosegold-light font-bold text-sm mt-5 mb-2">ساعات کاری</div>
+                            <p class="text-slate-300 text-sm">شنبه تا پنج‌شنبه: ۹:۳۰ صبح الی ۲۰:۳۰ شب</p>
+                        </div>
+                        <div class="flex flex-col justify-between">
+                            <div class="text-rosegold-light font-bold text-sm mb-3">مسیریابی سریع به کلینیک</div>
+                            <div class="space-y-2.5">
+                                <a href="https://maps.google.com/?q=مشهد+احمدآباد+پاستور+6+ساختمان+پارسه" target="_blank" rel="noopener" class="block w-full text-center py-2.5 px-4 rounded-xl bg-white/10 hover:bg-rosegold hover:text-botanical-dark text-white text-xs font-bold transition-colors">
+                                    مسیریابی با گوگل‌مپ (Google Maps)
+                                </a>
+                                <a href="https://neshan.org/maps/search/مشهد%20احمدآباد%20پاستور%206" target="_blank" rel="noopener" class="block w-full text-center py-2.5 px-4 rounded-xl bg-white/10 hover:bg-rosegold hover:text-botanical-dark text-white text-xs font-bold transition-colors">
+                                    مسیریابی با نشان (Neshan)
+                                </a>
+                                <a href="https://balad.ir/search?query=مشهد+احمدآباد+پاستور+6" target="_blank" rel="noopener" class="block w-full text-center py-2.5 px-4 rounded-xl bg-white/10 hover:bg-rosegold hover:text-botanical-dark text-white text-xs font-bold transition-colors">
+                                    مسیریابی با بلد (Balad)
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 text-center text-xs text-slate-400">
+                © ۱۴۰۵ تمامی حقوق برای کلینیک دندانپزشکی دکتر ملیکا خزایی (مشهد) محفوظ است.
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== STICKY MOBILE BOTTOM BAR ==================== -->
+    <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 px-4 py-3 flex items-center gap-3 shadow-[0_-8px_25px_rgba(0,0,0,0.08)]">
+        <a href="tel:05138449061" class="flex-1 py-3 rounded-xl bg-botanical text-white font-bold text-sm text-center flex items-center justify-center gap-2">
+            <i data-lucide="phone-call" class="w-4 h-4"></i>
+            تماس مستقیم
+        </a>
+        <a href="#booking" class="flex-1 py-3 rounded-xl bg-rosegold text-botanical-dark font-extrabold text-sm text-center shadow-rosegold">
+            رزرو نوبت آنلاین
+        </a>
+    </div>
+
+    <!-- ==================== SERVICE DETAIL MODAL ==================== -->
+    <div id="service-modal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative border border-rosegold/30">
+            <button onclick="closeServiceModal()" aria-label="بستن" class="absolute top-5 left-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600 font-bold">✕</button>
+            <span class="text-xs font-extrabold text-rosegold-dark">جزئیات خدمت کلینیک</span>
+            <h3 id="modal-title" class="text-2xl font-black text-botanical mt-1 mb-3"></h3>
+            <p id="modal-desc" class="text-sm text-slate-600 leading-relaxed mb-5"></p>
+            <div class="bg-ivory rounded-2xl p-4 mb-6 border border-slate-100 space-y-2 text-sm">
+                <div><strong class="text-botanical">مدت زمان تقریبی:</strong> <span id="modal-duration" class="text-rosegold-dark font-bold"></span></div>
+                <ul id="modal-points" class="space-y-1.5 text-slate-700 pt-1"></ul>
+            </div>
+            <button onclick="bookSelectedService()" class="w-full py-3.5 rounded-2xl bg-botanical hover:bg-botanical-dark text-white font-bold text-sm transition-colors">
+                رزرو نوبت برای این خدمت
+            </button>
+        </div>
+    </div>
+
+    <!-- ==================== BOOKING CONFIRMATION MODAL ==================== -->
+    <div id="confirm-modal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-7 text-center shadow-2xl">
+            <div class="w-16 h-16 mx-auto rounded-full bg-botanical/10 text-botanical flex items-center justify-center mb-4">
+                <i data-lucide="check-circle-2" class="w-9 h-9"></i>
+            </div>
+            <h3 class="text-xl font-black text-botanical mb-2">نوبت شما با موفقیت ثبت شد</h3>
+            <p id="confirm-text" class="text-sm text-slate-600 leading-relaxed mb-5"></p>
+            <div class="bg-ivory rounded-2xl py-3 px-4 border border-rosegold/40 mb-5">
+                <div class="text-xs text-slate-500">کد پیگیری پذیرش</div>
+                <div id="confirm-code" class="text-xl font-black text-botanical tracking-widest mt-1" dir="ltr">MKH-2045</div>
+            </div>
+            <div class="flex flex-col gap-2.5">
+                <a href="tel:05138449061" class="w-full py-3 rounded-xl bg-botanical text-white font-bold text-sm hover:bg-botanical-dark transition-colors">
+                    تماس مستقیم با پذیرش (۰۵۱۳۸۴۴۹۰۶۱)
+                </a>
+                <button onclick="closeConfirmModal()" class="w-full py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition-colors">
+                    بستن
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // 1. Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+        // 2. Scroll Reveal Observer
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+        // 3. Services Filter Tabs
+        function filterServices(category) {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.className = 'filter-btn px-6 py-2.5 rounded-xl text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-rosegold transition-all';
+            });
+            document.getElementById('filter-' + category).className = 'filter-btn px-6 py-2.5 rounded-xl text-sm font-extrabold bg-botanical text-white shadow-md transition-all';
+
+            document.querySelectorAll('.service-card').forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
+        // 4. Service Modal Logic
+        const servicesData = {
+            laminate: {
+                title: 'لمینت سرامیکی',
+                desc: 'پوسته‌های سرامیکی فوق‌نازک IPS e.max که با اسکن سه‌بعدی داخل دهانی طراحی شده و لبخندی شفاف، طبیعی و مقاوم در برابر لکه ایجاد می‌کنند.',
+                duration: '۲ الی ۳ جلسه (حدود ۱۰ روز کاری)',
+                points: ['✓ حداقل تراش و حفظ سلامت مینای دندان', '✓ مقاوم در برابر تغییر رنگ چای و قهوه', '✓ طراحی اختصاصی متناسب با فرم صورت']
+            },
+            composite: {
+                title: 'کامپوزیت ونیر',
+                desc: 'اصلاح فرم، بستن فواصل دندانی و روشن‌سازی لبخند در یک جلسه با استفاده از کامپوزیت‌های نانو هیبرید سوئیسی و آلمانی.',
+                duration: 'تنها در ۱ جلسه',
+                points: ['✓ بدون نیاز به تراش دندان', '✓ قابلیت ترمیم و پالیش آسان', '✓ ظاهر کاملاً طبیعی و همرنگ دندان']
+            },
+            implant: {
+                title: 'ایمپلنت دیجیتال',
+                desc: 'جایگزینی دائمی دندان‌های از دست رفته با هدایت دیجیتال، بدون برش جراحی و بخیه همراه با روکش تمام‌سرامیک زیرکونیا.',
+                duration: 'کاشت در ۱ جلسه (۳۰ دقیقه)',
+                points: ['✓ بدون درد، تورم و خونریزی شدید', '✓ ضمانت اصالت پایه‌های سوئیسی و کره‌ای', '✓ بازگرداندن کامل زیبایی و قدرت جویدن']
+            },
+            endo: {
+                title: 'درمان ریشه تخصصی',
+                desc: 'عصب‌کشی دقیق و بدون درد با استفاده از دستگاه روتاری، اپکس‌فایندر و رادیوگرافی دیجیتال کم‌اشعه برای حفظ دندان طبیعی.',
+                duration: '۱ الی ۲ جلسه',
+                points: ['✓ بی‌حسی کامل و بدون درد', '✓ دقت بالا در پاکسازی کانال‌های ریشه', '✓ صدور فاکتور رسمی جهت بیمه تکمیلی']
+            },
+            ortho: {
+                title: 'ارتودنسی ثابت و نامرئی',
+                desc: 'مرتب‌سازی اصولی دندان‌ها و اصلاح روابط فکی برای نوجوانان و بزرگسالان با براکت‌های مدرن یا الاینرهای شفاف.',
+                duration: 'بسته به شرایط فک و دندان (۱۲ تا ۱۸ ماه)',
+                points: ['✓ برنامه‌ریزی دقیق با اسکن دیجیتال', '✓ بهبود همزمان زیبایی و سلامت لثه', '✓ ویزیت‌های منظم و بدون معطلی']
+            },
+            bleaching: {
+                title: 'بلیچینگ حرفه‌ای',
+                desc: 'سفید کردن تخصصی دندان‌ها در مطب با ژل‌های استاندارد اروپایی که چند درجه رنگ دندان‌ها را بدون آسیب به مینا روشن‌تر می‌کند.',
+                duration: '۱ جلسه (۶۰ دقیقه)',
+                points: ['✓ نتیجه فوری در همان جلسه اول', '✓ بدون ایجاد حساسیت شدید دندانی', '✓ کاملاً ایمن و تحت نظر پزشک']
+            }
+        };
+
+        let selectedModalService = '';
+        function openServiceModal(key) {
+            const s = servicesData[key];
+            if (!s) return;
+            selectedModalService = s.title;
+            document.getElementById('modal-title').textContent = s.title;
+            document.getElementById('modal-desc').textContent = s.desc;
+            document.getElementById('modal-duration').textContent = s.duration;
+            document.getElementById('modal-points').innerHTML = s.points.map(p => `<li>${p}</li>`).join('');
+            document.getElementById('service-modal').classList.remove('hidden');
+        }
+        function closeServiceModal() {
+            document.getElementById('service-modal').classList.add('hidden');
+        }
+        function bookSelectedService() {
+            closeServiceModal();
+            const select = document.getElementById('form-service');
+            for (let opt of select.options) {
+                if (opt.value === selectedModalService) {
+                    select.value = opt.value;
+                    break;
+                }
+            }
+            document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // 5. Before / After Interactive Slider
+        const cases = [
+            {
+                before: 'https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=80',
+                after: 'https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=95',
+                caption: 'اصلاح بدرنگی و نامنظمی دندان‌ها با ۸ واحد لمینت سرامیکی فوق‌نازک در ۲ جلسه'
+            },
+            {
+                before: 'https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1200&q=80',
+                after: 'https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1200&q=95',
+                caption: 'اصلاح طرح لبخند با کامپوزیت ونیر طبیعی و بستن فواصل بین دندانی در یک جلسه'
+            },
+            {
+                before: 'https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=1200&q=80',
+                after: 'https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=1200&q=95',
+                caption: 'بلیچینگ حرفه‌ای در کلینیک و روشن‌تر شدن دندان‌ها تا ۴ درجه بدون حساسیت'
+            }
+        ];
+
+        function switchCase(idx) {
+            const c = cases[idx];
+            document.getElementById('ba-before').src = c.before;
+            document.getElementById('ba-after').src = c.after;
+            document.getElementById('ba-caption').textContent = c.caption;
+            document.querySelectorAll('.case-btn').forEach((btn, i) => {
+                btn.className = i === idx
+                    ? 'case-btn px-5 py-2.5 rounded-xl text-sm font-extrabold bg-botanical text-white shadow-md transition-all'
+                    : 'case-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-rosegold transition-all';
+            });
+            setSlider(50);
+        }
+
+        const slider = document.getElementById('ba-slider');
+        const afterWrap = document.getElementById('ba-after-wrap');
+        const handle = document.getElementById('ba-handle');
+        let dragging = false;
+
+        function setSlider(pct) {
+            const clamped = Math.max(5, Math.min(95, pct));
+            handle.style.left = clamped + '%';
+            afterWrap.style.clipPath = `inset(0 0 0 ${clamped}%)`;
+        }
+        function moveSlider(clientX) {
+            const rect = slider.getBoundingClientRect();
+            setSlider(((clientX - rect.left) / rect.width) * 100);
+        }
+
+        slider.addEventListener('mousedown', e => { dragging = true; moveSlider(e.clientX); });
+        window.addEventListener('mousemove', e => { if (dragging) moveSlider(e.clientX); });
+        window.addEventListener('mouseup', () => { dragging = false; });
+
+        slider.addEventListener('touchstart', e => { dragging = true; moveSlider(e.touches[0].clientX); }, { passive: true });
+        window.addEventListener('touchmove', e => { if (dragging) moveSlider(e.touches[0].clientX); }, { passive: true });
+        window.addEventListener('touchend', () => { dragging = false; });
+
+        // 6. Booking Form Submission
+        function closeConfirmModal() {
+            document.getElementById('confirm-modal').classList.add('hidden');
+        }
+        document.getElementById('booking-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('form-name').value.trim();
+            const service = document.getElementById('form-service').value;
+            const day = document.getElementById('form-day').value;
+            const slot = document.querySelector('input[name="slot"]:checked').value;
+            const code = 'MKH-' + Math.floor(1000 + Math.random() * 9000);
+
+            document.getElementById('confirm-text').textContent = `${name} عزیز، درخواست نوبت «${service}» برای روز «${day}» (${slot}) در کلینیک دکتر ملیکا خزایی ثبت شد. همکاران پذیرش جهت تایید نهایی با شما تماس خواهند گرفت.`;
+            document.getElementById('confirm-code').textContent = code;
+            document.getElementById('confirm-modal').classList.remove('hidden');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
