@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مستر پولیش غلامی | احیای رنگ، صافکاری PDR و کاور PPF در مشهد</title>
+    <meta name="description" content="مرکز تخصصی دیتیلینگ، احیای رنگ ۳ مرحله‌ای، صافکاری بدون رنگ PDR، کاور محافظتی PPF و نانوسرامیک خودروهای لوکس در مشهد، بلوار سید رضی، نبش معلم ۳۵.">
+
+    <!-- Google Fonts: Vazirmatn (Persian) & Outfit (English Accents) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'sans-serif'],
+                        en: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        obsidian: {
+                            DEFAULT: '#070709',
+                            card: '#111116',
+                            elevated: '#181820',
+                        },
+                        crimson: {
+                            DEFAULT: '#E11D48',
+                            light: '#F43F5E',
+                            dark: '#BE123C',
+                        },
+                        titanium: {
+                            light: '#E4E4E7',
+                            muted: '#A1A1AA',
+                        }
+                    },
+                    boxShadow: {
+                        'crimson-glow': '0 0 32px rgba(225, 29, 72, 0.42)',
+                        'crimson-soft': '0 12px 35px -8px rgba(225, 29, 72, 0.28)',
+                        'carbon': '0 25px 55px -15px rgba(0, 0, 0, 0.75)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background-color: #070709;
+            color: #E4E4E7;
+            overflow-x: hidden;
+        }
+        /* Glassmorphism & Carbon Surfaces */
+        .glass-nav {
+            background: rgba(7, 7, 9, 0.82);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glass-panel {
+            background: rgba(17, 17, 22, 0.78);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glass-crimson {
+            background: linear-gradient(145deg, rgba(225, 29, 72, 0.14) 0%, rgba(17, 17, 22, 0.92) 100%);
+            border: 1px solid rgba(244, 63, 94, 0.42);
+        }
+        .bg-crimson-gradient {
+            background: linear-gradient(135deg, #F43F5E 0%, #E11D48 55%, #BE123C 100%);
+        }
+        .bg-crimson-gradient:hover {
+            background: linear-gradient(135deg, #FB7185 0%, #F43F5E 55%, #E11D48 100%);
+        }
+        .text-crimson-gradient {
+            background: linear-gradient(135deg, #FDA4AF 0%, #F43F5E 50%, #E11D48 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        /* Before / After Comparison Slider */
+        .ba-container {
+            position: relative;
+            overflow: hidden;
+            user-select: none;
+            touch-action: none;
+        }
+        .ba-after-wrapper {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+        }
+        .ba-handle {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: #F43F5E;
+            cursor: ew-resize;
+            z-index: 25;
+            box-shadow: 0 0 18px rgba(244, 63, 94, 0.9);
+        }
+        .ba-handle-knob {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 52px;
+            height: 52px;
+            border-radius: 9999px;
+            background: #070709;
+            border: 3px solid #F43F5E;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 28px rgba(225, 29, 72, 0.65);
+            transition: transform 0.2s ease;
+        }
+        .ba-handle:hover .ba-handle-knob {
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+        /* Unmistakable Dull / Swirl-Marked Before Effect */
+        .before-dull-img {
+            filter: saturate(0.25) brightness(0.62) contrast(0.8) sepia(0.18) blur(0.6px);
+        }
+        .swirl-overlay {
+            background-image:
+                repeating-radial-gradient(circle at 30% 40%, rgba(255,255,255,0.06) 0, rgba(255,255,255,0.06) 1px, transparent 1px, transparent 9px),
+                repeating-linear-gradient(125deg, rgba(255,255,255,0.05) 0, rgba(255,255,255,0.05) 1px, transparent 1px, transparent 14px);
+            mix-blend-mode: screen;
+            opacity: 0.75;
+        }
+        .after-gloss-img {
+            filter: saturate(1.28) brightness(1.08) contrast(1.14);
+        }
+        /* Scroll Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(26px);
+            transition: all 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-crimson/35 selection:text-white">
+
+    <!-- ==================== 1. STICKY GLASSMORPHIC NAVBAR ==================== -->
+    <header class="fixed top-0 inset-x-0 z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo with Shield/Spark Emblem -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-2xl bg-obsidian-card border border-crimson/45 flex items-center justify-center shadow-crimson-soft group-hover:scale-105 transition-transform">
+                        <svg class="w-7 h-7" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Shield Outline -->
+                            <path d="M24 5L39 11V23C39 33 32.5 40.5 24 43C15.5 40.5 9 33 9 23V11L24 5Z" stroke="#E4E4E7" stroke-width="2.2" stroke-linejoin="round"/>
+                            <!-- Crimson Spark -->
+                            <path d="M24 13L26.5 19.5L33 22L26.5 24.5L24 31L21.5 24.5L15 22L21.5 19.5L24 13Z" fill="#F43F5E"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="text-base sm:text-lg font-black text-white tracking-tight">مستر پولیش غلامی</div>
+                        <div class="text-[10px] font-en font-semibold tracking-widest text-titanium-muted uppercase">MR. POLISH GHOLAMI • MASHHAD</div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-titanium-muted">
+                    <a href="#services" class="hover:text-white transition-colors">خدمات تخصصی</a>
+                    <a href="#before-after" class="hover:text-white transition-colors">مقایسه قبل و بعد</a>
+                    <a href="#estimator" class="hover:text-white transition-colors">محاسبه‌گر هزینه</a>
+                    <a href="#gallery" class="hover:text-white transition-colors">گالری لوکس</a>
+                    <a href="#booking" class="hover:text-white transition-colors">آدرس و رزرو</a>
+                </nav>
+
+                <!-- Glowing VIP CTA -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="#booking" class="px-5 py-2.5 rounded-xl bg-crimson-gradient text-white font-extrabold text-sm shadow-crimson-glow transition-all hover:-translate-y-0.5">
+                        رزرو وقت VIP
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="mobile-menu-btn" aria-label="منو" class="lg:hidden p-2.5 rounded-xl bg-white/5 border border-white/10 text-white hover:border-crimson/50 transition-colors">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-obsidian-card border-t border-white/10 px-4 pt-3 pb-5 space-y-2 shadow-2xl">
+            <a href="#services" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-titanium-light hover:bg-white/5 hover:text-crimson-light">خدمات تخصصی</a>
+            <a href="#before-after" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-titanium-light hover:bg-white/5 hover:text-crimson-light">مقایسه قبل و بعد</a>
+            <a href="#estimator" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-titanium-light hover:bg-white/5 hover:text-crimson-light">محاسبه‌گر هزینه</a>
+            <a href="#gallery" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-titanium-light hover:bg-white/5 hover:text-crimson-light">گالری لوکس</a>
+            <a href="#booking" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-titanium-light hover:bg-white/5 hover:text-crimson-light">آدرس و رزرو</a>
+            <div class="pt-2">
+                <a href="#booking" class="mobile-link block w-full text-center py-3 rounded-xl bg-crimson-gradient text-white font-extrabold text-sm shadow-crimson-glow">
+                    رزرو وقت VIP
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 2. DRAMATIC HERO SECTION ==================== -->
+    <section class="relative min-h-screen flex items-center pt-28 pb-16 overflow-hidden">
+        <!-- Cinematic Dark Sports Car Background -->
+        <div class="absolute inset-0 z-0">
+            <img
+                src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=1920&q=85"
+                onerror="this.onerror=null;this.src='https://placehold.co/1920x1080/070709/E11D48?text=MR.+POLISH+GHOLAMI';"
+                alt="خودروی اسپرت لوکس پس از احیای رنگ در مستر پولیش غلامی مشهد"
+                class="w-full h-full object-cover object-center scale-105 opacity-45"
+            >
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/75 to-obsidian/65"></div>
+            <div class="absolute inset-0 bg-gradient-to-l from-obsidian/95 via-obsidian/60 to-transparent"></div>
+        </div>
+
+        <!-- Ambient Radial Glows -->
+        <div class="absolute top-1/4 right-0 w-[420px] h-[420px] bg-crimson/20 rounded-full blur-[130px] pointer-events-none"></div>
+        <div class="absolute bottom-0 left-10 w-80 h-80 bg-white/5 rounded-full blur-[110px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="max-w-3xl space-y-7">
+                <!-- Location Pill -->
+                <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/5 border border-crimson/40 backdrop-blur-md text-titanium-light text-xs sm:text-sm font-semibold">
+                    <span class="w-2 h-2 rounded-full bg-crimson-light animate-pulse"></span>
+                    مشهد، بلوار سید رضی، نبش معلم ۳۵ • مرکز تخصصی دیتیلینگ و PDR
+                </div>
+
+                <!-- Main Headline -->
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.2] tracking-tight text-white">
+                    بازگشت <span class="text-crimson-gradient">شکوه فابریک</span> خودروی شما
+                </h1>
+
+                <!-- Subheadline -->
+                <p class="text-titanium-muted text-base sm:text-lg leading-relaxed max-w-2xl">
+                    اجرای فوق‌تخصصی <strong>احیای رنگ ۳ مرحله‌ای</strong>، <strong>صافکاری بدون رنگ PDR</strong> با حفظ کامل ارزش خودرو و <strong>کاور محافظتی خودترمیم PPF</strong> در اتاق نور استاندارد دیتیلینگ.
+                </p>
+
+                <!-- Dual CTAs -->
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                    <a href="#estimator" class="px-8 py-4 rounded-2xl bg-crimson-gradient text-white font-extrabold text-sm sm:text-base shadow-crimson-glow transition-all hover:-translate-y-1">
+                        محاسبه آنلاین هزینه
+                    </a>
+                    <a href="#gallery" class="px-8 py-4 rounded-2xl glass-panel hover:bg-white/10 hover:border-crimson/45 text-white font-bold text-sm sm:text-base transition-all">
+                        مشاهده نمونه‌کارها
+                    </a>
+                </div>
+            </div>
+
+            <!-- 3 Floating Metric Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-14 lg:mt-20">
+                <div class="glass-panel rounded-2xl p-5 flex items-center gap-4 hover:border-crimson/40 transition-colors">
+                    <div class="w-12 h-12 rounded-xl bg-crimson/15 text-crimson-light flex items-center justify-center shrink-0">
+                        <i data-lucide="award" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <div class="font-extrabold text-white text-sm sm:text-base">بیش از ۱,۲۰۰ خودروی لوکس</div>
+                        <div class="text-xs text-titanium-muted mt-0.5">تجربه تخصصی روی برندهای آلمانی و ژاپنی</div>
+                    </div>
+                </div>
+
+                <div class="glass-panel rounded-2xl p-5 flex items-center gap-4 hover:border-crimson/40 transition-colors">
+                    <div class="w-12 h-12 rounded-xl bg-crimson/15 text-crimson-light flex items-center justify-center shrink-0">
+                        <i data-lucide="shield-check" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <div class="font-extrabold text-white text-sm sm:text-base">ضمانت‌نامه کتبی اصالت مواد</div>
+                        <div class="text-xs text-titanium-muted mt-0.5">متریال اورجینال Koch-Chemie، Rupes و XPEL</div>
+                    </div>
+                </div>
+
+                <div class="glass-panel rounded-2xl p-5 flex items-center gap-4 hover:border-crimson/40 transition-colors">
+                    <div class="w-12 h-12 rounded-xl bg-crimson/15 text-crimson-light flex items-center justify-center shrink-0">
+                        <i data-lucide="sun" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <div class="font-extrabold text-white text-sm sm:text-base">اتاق نور استاندارد دیتیلینگ</div>
+                        <div class="text-xs text-titanium-muted mt-0.5">نورپردازی تخصصی جهت تشخیص میکرونی خط‌وخش</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. SPECIALIZED SERVICES BENTO SECTION ==================== -->
+    <section id="services" class="py-20 lg:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+            <span class="text-crimson-light font-bold text-sm tracking-wide">تخصص، دقت و اصالت</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">خدمات تخصصی مستر پولیش غلامی</h2>
+            <p class="text-titanium-muted mt-3 text-sm sm:text-base">برای مشاهده جزئیات فنی، مراحل اجرا و افزودن مستقیم به محاسبه‌گر هزینه روی هر خدمت کلیک کنید.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+            <!-- Service 1: Paint Correction -->
+            <div onclick="openServiceModal('polish')" class="group cursor-pointer glass-panel rounded-[2rem] p-8 hover:border-crimson/60 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-14 h-14 rounded-2xl bg-crimson/15 text-crimson-light flex items-center justify-center group-hover:bg-crimson-gradient group-hover:text-white transition-all">
+                            <i data-lucide="sparkles" class="w-7 h-7"></i>
+                        </div>
+                        <span class="font-en text-xs font-bold tracking-widest text-titanium-muted uppercase">PAINT CORRECTION</span>
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-extrabold text-white mb-3">احیای رنگ ۳ مرحله‌ای و پولیش تخصصی</h3>
+                    <p class="text-sm text-titanium-muted leading-relaxed">حذف کامل هولوگرام‌های کارواش، آفتاب‌سوختگی و خط‌وخش‌های سطحی و نیمه‌عمیق بدون کاهش غیراصولی ضخامت کیلر رنگ فابریک.</p>
+                </div>
+                <div class="mt-6 pt-5 border-t border-white/10 flex items-center justify-between text-xs font-bold text-crimson-light">
+                    <span>مشاهده مشخصات فنی و قیمت</span>
+                    <span class="group-hover:-translate-x-1 transition-transform">←</span>
+                </div>
+            </div>
+
+            <!-- Service 2: PDR -->
+            <div onclick="openServiceModal('pdr')" class="group cursor-pointer glass-panel rounded-[2rem] p-8 hover:border-crimson/60 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-14 h-14 rounded-2xl bg-crimson/15 text-crimson-light flex items-center justify-center group-hover:bg-crimson-gradient group-hover:text-white transition-all">
+                            <i data-lucide="wrench" class="w-7 h-7"></i>
+                        </div>
+                        <span class="font-en text-xs font-bold tracking-widest text-titanium-muted uppercase">PAINTLESS DENT REPAIR</span>
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-extrabold text-white mb-3">صافکاری تخصصی PDR بدون رنگ</h3>
+                    <p class="text-sm text-titanium-muted leading-relaxed">رفع تخصصی قری، تگرگ‌خوردگی و ضربات بدنه بدون بتونه و رنگ‌آمیزی، با حفظ ۱۰۰٪ رنگ فابریک و جلوگیری از افت قیمت خودرو.</p>
+                </div>
+                <div class="mt-6 pt-5 border-t border-white/10 flex items-center justify-between text-xs font-bold text-crimson-light">
+                    <span>مشاهده مشخصات فنی و قیمت</span>
+                    <span class="group-hover:-translate-x-1 transition-transform">←</span>
+                </div>
+            </div>
+
+            <!-- Service 3: PPF -->
+            <div onclick="openServiceModal('ppf')" class="group cursor-pointer glass-panel rounded-[2rem] p-8 hover:border-crimson/60 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-14 h-14 rounded-2xl bg-crimson/15 text-crimson-light flex items-center justify-center group-hover:bg-crimson-gradient group-hover:text-white transition-all">
+                            <i data-lucide="shield" class="w-7 h-7"></i>
+                        </div>
+                        <span class="font-en text-xs font-bold tracking-widest text-titanium-muted uppercase">SELF-HEALING PPF</span>
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-extrabold text-white mb-3">کاور محافظتی PPF بادی‌فنس</h3>
+                    <p class="text-sm text-titanium-muted leading-relaxed">اجرای فیلم محافظتی پلی‌اورتان شفاف و خودترمیم‌شونده با حرارت؛ سپر مطلق بدنه در برابر سنگ‌خوردگی جاده و خط‌وخش‌های عمیق.</p>
+                </div>
+                <div class="mt-6 pt-5 border-t border-white/10 flex items-center justify-between text-xs font-bold text-crimson-light">
+                    <span>مشاهده مشخصات فنی و قیمت</span>
+                    <span class="group-hover:-translate-x-1 transition-transform">←</span>
+                </div>
+            </div>
+
+            <!-- Service 4: Ceramic Coating -->
+            <div onclick="openServiceModal('ceramic')" class="group cursor-pointer glass-panel rounded-[2rem] p-8 hover:border-crimson/60 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-14 h-14 rounded-2xl bg-crimson/15 text-crimson-light flex items-center justify-center group-hover:bg-crimson-gradient group-hover:text-white transition-all">
+                            <i data-lucide="gem" class="w-7 h-7"></i>
+                        </div>
+                        <span class="font-en text-xs font-bold tracking-widest text-titanium-muted uppercase">NANO CERAMIC</span>
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-extrabold text-white mb-3">نانوسرامیک بدنه و رینگ</h3>
+                    <p class="text-sm text-titanium-muted leading-relaxed">ایجاد پوشش شیشه‌ای با خاصیت آبگریزی شدید، مقاومت بالا در برابر اشعه UV و فضولات پرندگان همراه با براقیت عمیق و آینه‌ای.</p>
+                </div>
+                <div class="mt-6 pt-5 border-t border-white/10 flex items-center justify-between text-xs font-bold text-crimson-light">
+                    <span>مشاهده مشخصات فنی و قیمت</span>
+                    <span class="group-hover:-translate-x-1 transition-transform">←</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. INTERACTIVE BEFORE & AFTER SLIDER ==================== -->
+    <section id="before-after" class="py-20 bg-obsidian-card/70 border-y border-white/5 reveal">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-crimson-light font-bold text-sm">نتیجه واقعی در اتاق نور</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">مقایسه زنده قبل و بعد</h2>
+                <p class="text-titanium-muted mt-3 text-sm sm:text-base">اسلایدر میانی را به چپ و راست بکشید تا تفاوت سطح کدر و خط‌دار را با درخشش آینه‌ای مستر پولیش ببینید.</p>
+            </div>
+
+            <!-- 2 Selectable Presets -->
+            <div class="flex flex-wrap justify-center gap-3 mb-8">
+                <button onclick="switchPreset(0)" id="preset-0" class="preset-btn px-6 py-2.5 rounded-xl text-sm font-extrabold bg-crimson-gradient text-white shadow-crimson-soft transition-all">
+                    احیای رنگ و رفع هولوگرام
+                </button>
+                <button onclick="switchPreset(1)" id="preset-1" class="preset-btn px-6 py-2.5 rounded-xl text-sm font-bold bg-white/5 text-titanium-muted border border-white/10 hover:border-crimson/50 transition-all">
+                    نانوسرامیک و براقیت آینه‌ای
+                </button>
+            </div>
+
+            <!-- Comparison Slider Box -->
+            <div class="max-w-4xl mx-auto">
+                <div id="ba-slider" class="ba-container rounded-[2rem] shadow-carbon border-2 border-crimson/40 h-[310px] sm:h-[460px] bg-obsidian">
+                    <!-- Before Layer (Dull + Swirl Overlay) -->
+                    <div class="relative w-full h-full">
+                        <img
+                            id="ba-before-img"
+                            src="https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1400&q=85"
+                            onerror="this.onerror=null;this.src='https://placehold.co/1400x800/18181B/71717A?text=BEFORE';"
+                            alt="قبل از احیای رنگ"
+                            class="w-full h-full object-cover before-dull-img"
+                            draggable="false"
+                        >
+                        <div class="absolute inset-0 swirl-overlay pointer-events-none"></div>
+                    </div>
+                    <span class="absolute top-4 left-4 z-10 px-4 py-1.5 rounded-full bg-obsidian/85 backdrop-blur border border-white/15 text-xs font-bold text-titanium-light">
+                        قبل از احیای رنگ
+                    </span>
+
+                    <!-- After Layer (Ultra-Glossy Mirror Finish) -->
+                    <div id="ba-after-wrap" class="ba-after-wrapper" style="clip-path: inset(0 0 0 50%);">
+                        <img
+                            id="ba-after-img"
+                            src="https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1400&q=95"
+                            onerror="this.onerror=null;this.src='https://placehold.co/1400x800/070709/F43F5E?text=AFTER';"
+                            alt="بعد از احیای رنگ مستر پولیش"
+                            class="w-full h-full object-cover after-gloss-img"
+                            draggable="false"
+                        >
+                        <span class="absolute top-4 right-4 z-10 px-4 py-1.5 rounded-full bg-crimson-gradient text-white text-xs font-extrabold shadow-lg">
+                            بعد از احیای رنگ مستر پولیش
+                        </span>
+                    </div>
+
+                    <!-- Draggable Handle -->
+                    <div id="ba-handle" class="ba-handle" style="left: 50%;">
+                        <div class="ba-handle-knob">
+                            <i data-lucide="move-horizontal" class="w-5 h-5 text-white"></i>
+                        </div>
+                    </div>
+                </div>
+                <p id="ba-caption" class="mt-5 text-center text-sm sm:text-base text-titanium-light font-medium">
+                    حذف کامل خط‌وخش‌های دایره‌ای (Swirl Marks) و هولوگرام با پولیش ۳ مرحله‌ای Rupes و Koch-Chemie
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. SMART INTERACTIVE COST & TIME ESTIMATOR ==================== -->
+    <section id="estimator" class="py-20 lg:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="text-crimson-light font-bold text-sm">برآورد شفاف پیش از مراجعه</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">محاسبه‌گر هوشمند هزینه و زمان</h2>
+            <p class="text-titanium-muted mt-3 text-sm sm:text-base">کلاس خودرو و خدمات مورد نظرتان را انتخاب کنید تا بازه قیمت و زمان تقریبی در کارگاه به‌صورت آنی نمایش داده شود.</p>
+        </div>
+
+        <div class="glass-panel rounded-[2.2rem] p-6 sm:p-10 shadow-carbon grid lg:grid-cols-12 gap-10 items-start">
+            <!-- Controls -->
+            <div class="lg:col-span-7 space-y-8">
+                <!-- Step 1: Vehicle Class -->
+                <div>
+                    <label class="block text-sm font-bold text-white mb-3.5">۱. کلاس خودروی خود را انتخاب کنید:</label>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <button type="button" onclick="selectVehicle('sedan')" id="veh-sedan" class="veh-btn py-3.5 px-4 rounded-2xl border-2 border-crimson bg-crimson/15 text-white font-extrabold text-sm transition-all">
+                            سدان شهری
+                        </button>
+                        <button type="button" onclick="selectVehicle('crossover')" id="veh-crossover" class="veh-btn py-3.5 px-4 rounded-2xl border border-white/10 bg-white/5 text-titanium-muted font-bold text-sm hover:border-crimson/50 transition-all">
+                            کراس‌اوور
+                        </button>
+                        <button type="button" onclick="selectVehicle('suv')" id="veh-suv" class="veh-btn py-3.5 px-4 rounded-2xl border border-white/10 bg-white/5 text-titanium-muted font-bold text-sm hover:border-crimson/50 transition-all">
+                            شاسی‌بلند و لوکس
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Step 2: Multi-Select Services -->
+                <div>
+                    <label class="block text-sm font-bold text-white mb-3.5">۲. خدمات مورد نظر را انتخاب کنید (امکان انتخاب همزمان):</label>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                        <button type="button" onclick="toggleEstService('polish')" id="est-polish" class="est-srv-btn p-4 rounded-2xl border-2 border-crimson bg-crimson/15 text-right transition-all flex items-center justify-between">
+                            <div>
+                                <div class="font-extrabold text-white text-sm">احیای رنگ ۳ مرحله‌ای</div>
+                                <div class="text-[11px] text-titanium-muted mt-0.5">رفع هولوگرام و خط‌وخش</div>
+                            </div>
+                            <span class="check-dot w-6 h-6 rounded-full bg-crimson text-white flex items-center justify-center text-xs font-black">✓</span>
+                        </button>
+
+                        <button type="button" onclick="toggleEstService('pdr')" id="est-pdr" class="est-srv-btn p-4 rounded-2xl border border-white/10 bg-white/5 text-right hover:border-crimson/50 transition-all flex items-center justify-between">
+                            <div>
+                                <div class="font-extrabold text-titanium-light text-sm">صافکاری تخصصی PDR</div>
+                                <div class="text-[11px] text-titanium-muted mt-0.5">بدون رنگ و بتونه</div>
+                            </div>
+                            <span class="check-dot w-6 h-6 rounded-full border border-white/25 text-transparent flex items-center justify-center text-xs font-black">✓</span>
+                        </button>
+
+                        <button type="button" onclick="toggleEstService('ppf')" id="est-ppf" class="est-srv-btn p-4 rounded-2xl border border-white/10 bg-white/5 text-right hover:border-crimson/50 transition-all flex items-center justify-between">
+                            <div>
+                                <div class="font-extrabold text-titanium-light text-sm">کاور محافظتی PPF</div>
+                                <div class="text-[11px] text-titanium-muted mt-0.5">خودترمیم و ضد سنگ‌خوردگی</div>
+                            </div>
+                            <span class="check-dot w-6 h-6 rounded-full border border-white/25 text-transparent flex items-center justify-center text-xs font-black">✓</span>
+                        </button>
+
+                        <button type="button" onclick="toggleEstService('ceramic')" id="est-ceramic" class="est-srv-btn p-4 rounded-2xl border border-white/10 bg-white/5 text-right hover:border-crimson/50 transition-all flex items-center justify-between">
+                            <div>
+                                <div class="font-extrabold text-titanium-light text-sm">نانوسرامیک بدنه و رینگ</div>
+                                <div class="text-[11px] text-titanium-muted mt-0.5">آبگریزی شدید و درخشش آینه‌ای</div>
+                            </div>
+                            <span class="check-dot w-6 h-6 rounded-full border border-white/25 text-transparent flex items-center justify-center text-xs font-black">✓</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Live Dynamic Output -->
+            <div class="lg:col-span-5 glass-crimson rounded-3xl p-6 sm:p-8 space-y-6">
+                <div class="flex items-center justify-between pb-4 border-b border-white/10">
+                    <span class="text-xs font-bold text-titanium-light">نتیجه برآورد آنلاین</span>
+                    <span id="est-count-badge" class="px-3 py-1 rounded-full bg-crimson/25 text-crimson-light text-[11px] font-extrabold">۱ خدمت انتخاب شده</span>
+                </div>
+
+                <div>
+                    <div class="text-xs text-titanium-muted mb-1.5">بازه هزینه تقریبی:</div>
+                    <div id="est-price-out" class="text-2xl sm:text-3xl font-black text-white">۴.۵ تا ۶.۵ میلیون تومان</div>
+                </div>
+
+                <div class="bg-obsidian/65 rounded-2xl p-4 border border-white/10 flex items-center justify-between">
+                    <span class="text-xs text-titanium-muted">زمان تقریبی در کارگاه:</span>
+                    <span id="est-duration-out" class="text-sm font-extrabold text-crimson-light">۱ روز کاری</span>
+                </div>
+
+                <p class="text-[11px] text-titanium-muted leading-relaxed">
+                    * قیمت نهایی صافکاری PDR و احیای رنگ پس از بازدید حضوری زیر نور تخصصی در مجموعه (معلم ۳۵) اعلام می‌گردد.
+                </p>
+
+                <button type="button" onclick="sendEstimatorWhatsApp()" class="w-full py-4 px-5 rounded-2xl bg-crimson-gradient text-white font-extrabold text-sm shadow-crimson-glow transition-all hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i>
+                    ارسال استعلام به واتساپ
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. LUXURY CAR GALLERY WITH LIGHTBOX ==================== -->
+    <section id="gallery" class="py-20 bg-obsidian-card/50 border-y border-white/5 reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-crimson-light font-bold text-sm">نمونه‌کارهای اجرا شده</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">گالری خودروهای لوکس</h2>
+                <p class="text-titanium-muted mt-3 text-sm sm:text-base">برای مشاهده جزئیات پروژه، متریال مصرفی و تصویر بزرگ‌تر روی هر خودرو کلیک کنید.</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-3 mb-10">
+                <button onclick="filterGallery('all')" id="gal-all" class="gal-btn px-5 py-2.5 rounded-xl text-sm font-extrabold bg-crimson-gradient text-white shadow-crimson-soft transition-all">همه</button>
+                <button onclick="filterGallery('polish')" id="gal-polish" class="gal-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-white/5 text-titanium-muted border border-white/10 hover:border-crimson/50 transition-all">احیای رنگ</button>
+                <button onclick="filterGallery('pdr')" id="gal-pdr" class="gal-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-white/5 text-titanium-muted border border-white/10 hover:border-crimson/50 transition-all">صافکاری PDR</button>
+                <button onclick="filterGallery('ppf')" id="gal-ppf" class="gal-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-white/5 text-titanium-muted border border-white/10 hover:border-crimson/50 transition-all">کاور PPF</button>
+            </div>
+
+            <!-- 6 Luxury Car Cards Grid -->
+            <div id="gallery-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Cards injected cleanly via JS for lightbox sync -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. WHY MR. POLISH GHOLAMI? ==================== -->
+    <section class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="text-crimson-light font-bold text-sm">تمایز واقعی در اجرا</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">چرا مستر پولیش غلامی؟</h2>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="glass-panel rounded-3xl p-6 text-center hover:border-crimson/45 transition-colors">
+                <div class="w-14 h-14 mx-auto rounded-2xl bg-crimson/15 text-crimson-light flex items-center justify-center mb-4">
+                    <i data-lucide="flask-conical" class="w-7 h-7"></i>
+                </div>
+                <h3 class="font-extrabold text-white text-base mb-2">متریال اورجینال آلمان و آمریکا</h3>
+                <p class="text-xs sm:text-sm text-titanium-muted leading-relaxed">استفاده انحصاری از برندهای معتبر Rupes، Koch-Chemie و XPEL با ضمانت اصالت.</p>
+            </div>
+
+            <div class="glass-panel rounded-3xl p-6 text-center hover:border-crimson/45 transition-colors">
+                <div class="w-14 h-14 mx-auto rounded-2xl bg-crimson/15 text-crimson-light flex items-center justify-center mb-4">
+                    <i data-lucide="lightbulb" class="w-7 h-7"></i>
+                </div>
+                <h3 class="font-extrabold text-white text-base mb-2">اتاق نور تخصصی LED</h3>
+                <p class="text-xs sm:text-sm text-titanium-muted leading-relaxed">بررسی میکرونی سطح رنگ و موج بدنه زیر نور استاندارد دیتیلینگ پیش از تحویل.</p>
+            </div>
+
+            <div class="glass-panel rounded-3xl p-6 text-center hover:border-crimson/45 transition-colors">
+                <div class="w-14 h-14 mx-auto rounded-2xl bg-crimson/15 text-crimson-light flex items-center justify-center mb-4">
+                    <i data-lucide="shield-alert" class="w-7 h-7"></i>
+                </div>
+                <h3 class="font-extrabold text-white text-base mb-2">تضمین PDR بدون آسیب</h3>
+                <p class="text-xs sm:text-sm text-titanium-muted leading-relaxed">حفظ ۱۰۰٪ رنگ فابریک کارخانه بدون کوچک‌ترین موج یا آسیب به آستر بدنه.</p>
+            </div>
+
+            <div class="glass-panel rounded-3xl p-6 text-center hover:border-crimson/45 transition-colors">
+                <div class="w-14 h-14 mx-auto rounded-2xl bg-crimson/15 text-crimson-light flex items-center justify-center mb-4">
+                    <i data-lucide="map-pin" class="w-7 h-7"></i>
+                </div>
+                <h3 class="font-extrabold text-white text-base mb-2">دسترسی عالی در معلم و سید رضی</h3>
+                <p class="text-xs sm:text-sm text-titanium-muted leading-relaxed">موقعیت مکانی ایده‌آل در بلوار سید رضی، نبش معلم ۳۵ با فضای پذیرش اختصاصی.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. LOCATION & DIRECT WHATSAPP BOOKING ==================== -->
+    <section id="booking" class="py-20 bg-obsidian-card/60 border-t border-white/5 reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Quick Reservation Form -->
+                <div class="lg:col-span-7 glass-panel rounded-[2.2rem] p-8 sm:p-10 shadow-carbon">
+                    <span class="text-crimson-light font-bold text-xs tracking-wider">پذیرش با وقت قبلی</span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-white mt-1 mb-2">رزرو مستقیم وقت VIP</h2>
+                    <p class="text-sm text-titanium-muted mb-7">مشخصات خود را وارد کنید تا درخواست شما به‌صورت مستقیم برای واتساپ مستر پولیش غلامی ارسال شود.</p>
+
+                    <form id="quick-booking-form" class="space-y-5">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-titanium-light mb-2">نام و نام خانوادگی</label>
+                                <input type="text" id="qb-name" required placeholder="مثلاً: علیرضا محمدی" class="w-full px-4 py-3.5 rounded-xl bg-obsidian border border-white/10 text-white text-sm focus:outline-none focus:border-crimson">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-titanium-light mb-2">شماره تماس</label>
+                                <input type="tel" id="qb-phone" required placeholder="۰۹۱۵۰۰۰۰۰۰۰" class="w-full px-4 py-3.5 rounded-xl bg-obsidian border border-white/10 text-white text-sm focus:outline-none focus:border-crimson">
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-titanium-light mb-2">مدل خودرو</label>
+                                <input type="text" id="qb-car" required placeholder="مثلاً: بی‌ام‌و X4 / لندکروزر" class="w-full px-4 py-3.5 rounded-xl bg-obsidian border border-white/10 text-white text-sm focus:outline-none focus:border-crimson">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-titanium-light mb-2">خدمت مورد نظر</label>
+                                <select id="qb-service" class="w-full px-4 py-3.5 rounded-xl bg-obsidian border border-white/10 text-white text-sm focus:outline-none focus:border-crimson">
+                                    <option value="احیای رنگ ۳ مرحله‌ای و پولیش تخصصی">احیای رنگ ۳ مرحله‌ای و پولیش تخصصی</option>
+                                    <option value="صافکاری تخصصی PDR بدون رنگ">صافکاری تخصصی PDR بدون رنگ</option>
+                                    <option value="کاور محافظتی PPF بادی‌فنس">کاور محافظتی PPF بادی‌فنس</option>
+                                    <option value="نانوسرامیک بدنه و رینگ">نانوسرامیک بدنه و رینگ</option>
+                                    <option value="پکیج کامل (احیای رنگ + PDR + سرامیک)">پکیج کامل (احیای رنگ + PDR + سرامیک)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 rounded-2xl bg-crimson-gradient text-white font-extrabold text-base shadow-crimson-glow transition-all hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                            <i data-lucide="send" class="w-5 h-5"></i>
+                            ارسال درخواست رزرو به واتساپ
+                        </button>
+
+                        <!-- Sleek Confirmation Toast -->
+                        <div id="booking-toast" class="hidden rounded-2xl bg-emerald-500/10 border border-emerald-500/40 p-4 text-emerald-300 text-xs sm:text-sm font-bold flex items-center gap-2.5">
+                            <span class="w-6 h-6 rounded-full bg-emerald-500 text-obsidian flex items-center justify-center shrink-0 font-black">✓</span>
+                            <span>پیام رزرو شما آماده شد و پنجره واتساپ مستر پولیش غلامی باز گردید.</span>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Location & Routing Card -->
+                <div class="lg:col-span-5 glass-crimson rounded-[2.2rem] p-8 sm:p-10 flex flex-col justify-between space-y-8">
+                    <div>
+                        <span class="text-crimson-light font-bold text-xs tracking-wider">نشانی و ساعات کاری</span>
+                        <h3 class="text-2xl font-black text-white mt-2 mb-6">مستر پولیش غلامی</h3>
+
+                        <div class="space-y-5 text-sm">
+                            <div class="flex items-start gap-3.5">
+                                <span class="w-10 h-10 rounded-xl bg-crimson/20 text-crimson-light flex items-center justify-center shrink-0">
+                                    <i data-lucide="map-pin" class="w-5 h-5"></i>
+                                </span>
+                                <div>
+                                    <div class="font-bold text-white">آدرس کارگاه</div>
+                                    <div class="text-titanium-light mt-1 leading-relaxed">مشهد، بلوار سید رضی، نبش معلم ۳۵ (مستر پولیش غلامی)</div>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5">
+                                <span class="w-10 h-10 rounded-xl bg-crimson/20 text-crimson-light flex items-center justify-center shrink-0">
+                                    <i data-lucide="clock" class="w-5 h-5"></i>
+                                </span>
+                                <div>
+                                    <div class="font-bold text-white">ساعات کاری</div>
+                                    <div class="text-titanium-light mt-1">شنبه تا پنج‌شنبه: ۹:۰۰ الی ۲۰:۰۰</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Routing Buttons -->
+                    <div class="pt-5 border-t border-white/10">
+                        <div class="text-xs font-bold text-titanium-muted mb-3">مسیریابی سریع به معلم ۳۵:</div>
+                        <div class="grid grid-cols-3 gap-2.5">
+                            <a href="https://neshan.org/maps/search/مشهد%20سید%20رضی%20معلم%2035" target="_blank" rel="noopener" class="py-3 px-2 rounded-xl bg-obsidian/75 hover:bg-crimson text-white border border-white/10 text-xs font-extrabold text-center transition-colors">نشان</a>
+                            <a href="https://balad.ir/search?query=مشهد+سید+رضی+نبش+معلم+35" target="_blank" rel="noopener" class="py-3 px-2 rounded-xl bg-obsidian/75 hover:bg-crimson text-white border border-white/10 text-xs font-extrabold text-center transition-colors">بلد</a>
+                            <a href="https://maps.google.com/?q=مشهد+بلوار+سید+رضی+نبش+معلم+35" target="_blank" rel="noopener" class="py-3 px-2 rounded-xl bg-obsidian/75 hover:bg-crimson text-white border border-white/10 text-xs font-extrabold text-center transition-colors">گوگل‌مپ</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 9. FOOTER & FLOATING WHATSAPP ==================== -->
+    <footer class="bg-obsidian border-t border-white/10 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-right">
+            <div>
+                <div class="text-base font-black text-white">مستر پولیش غلامی</div>
+                <div class="text-xs text-titanium-muted mt-1">مشهد، بلوار سید رضی، نبش معلم ۳۵ • احیای رنگ، صافکاری PDR و کاور PPF</div>
+            </div>
+            <div class="text-xs text-titanium-muted">© ۱۴۰۵ تمامی حقوق محفوظ است.</div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/989150000000?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D9%88%D9%82%D8%AA%20%D8%A8%D8%AE%DB%8C%D8%B1.%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87%20%D9%88%20%D8%B1%D8%B2%D8%B1%D9%88%20%D9%88%D9%82%D8%AA%20%D8%AF%D8%B1%20%D9%85%D8%B3%D8%AA%D8%B1%20%D9%BE%D9%88%D9%84%DB%8C%D8%B4%20%D8%BA%D9%84%D8%A7%D9%85%DB%8C%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85." target="_blank" rel="noopener" aria-label="مشاوره واتساپ" class="fixed bottom-6 left-6 z-40 w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1EBE5D] text-white shadow-2xl flex items-center justify-center transition-transform hover:scale-110">
+        <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.984S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.109-1.344-5.141-4.5-5.297-4.703-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.625-.391.828-.391.203 0 .422.016.609.016.188 0 .453-.078.703.531.266.625.891 2.172.969 2.328.078.156.125.344.016.547-.109.203-.156.344-.313.516-.156.172-.328.391-.469.516-.156.141-.313.297-.141.594.172.297.781 1.297 1.688 2.109 1.156 1.031 2.141 1.359 2.438 1.516.297.156.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.688-.141.281.109 1.781.844 2.094 1 .313.156.516.234.594.359.078.125.078.734-.172 1.438z"/></svg>
+    </a>
+
+    <!-- ==================== SERVICE DETAIL MODAL ==================== -->
+    <div id="service-modal" class="hidden fixed inset-0 z-50 bg-obsidian/85 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="glass-panel rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative border border-crimson/40">
+            <button onclick="closeServiceModal()" aria-label="بستن" class="absolute top-5 left-5 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white font-bold">✕</button>
+            <span class="text-xs font-extrabold text-crimson-light">مشخصات فنی خدمت</span>
+            <h3 id="sm-title" class="text-2xl font-black text-white mt-1 mb-3"></h3>
+            <p id="sm-desc" class="text-sm text-titanium-muted leading-relaxed mb-5"></p>
+            <div class="bg-obsidian/80 rounded-2xl p-4 mb-6 border border-white/10">
+                <ul id="sm-specs" class="space-y-2 text-xs sm:text-sm text-titanium-light"></ul>
+            </div>
+            <button onclick="selectServiceAndScroll()" class="w-full py-3.5 rounded-2xl bg-crimson-gradient text-white font-extrabold text-sm shadow-crimson-glow transition-all">
+                محاسبه هزینه این خدمت ←
+            </button>
+        </div>
+    </div>
+
+    <!-- ==================== GALLERY LIGHTBOX MODAL ==================== -->
+    <div id="lightbox-modal" class="hidden fixed inset-0 z-50 bg-obsidian/92 backdrop-blur-lg flex items-center justify-center p-4">
+        <div class="glass-panel rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl border border-white/15 relative">
+            <button onclick="closeLightbox()" aria-label="بستن" class="absolute top-4 left-4 z-10 w-10 h-10 rounded-full bg-obsidian/80 hover:bg-crimson text-white flex items-center justify-center font-bold transition-colors">✕</button>
+            <img id="lb-img" src="" alt="" class="w-full h-[260px] sm:h-[420px] object-cover">
+            <div class="p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <span id="lb-tag" class="inline-block px-3 py-1 rounded-full bg-crimson/20 text-crimson-light text-xs font-extrabold mb-2"></span>
+                    <h3 id="lb-title" class="text-xl sm:text-2xl font-black text-white"></h3>
+                    <p id="lb-details" class="text-xs sm:text-sm text-titanium-muted mt-1"></p>
+                </div>
+                <a href="#booking" onclick="closeLightbox()" class="px-5 py-3 rounded-xl bg-crimson-gradient text-white font-extrabold text-xs sm:text-sm text-center shrink-0">
+                    رزرو مشابه این پروژه
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Placeholder WhatsApp number (replace with actual workshop number when live)
+        const WA_NUMBER = '989150000000';
+
+        // 1. Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+        // 2. Scroll Reveal Observer
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('active'); });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+        // 3. Service Detail Modal
+        const serviceDetails = {
+            polish: {
+                title: 'احیای رنگ ۳ مرحله‌ای و پولیش تخصصی',
+                desc: 'بازگرداندن شفافیت و عمق رنگ فابریک کارخانه با دستگاه‌های اوربیتال Rupes و پولیش‌های بدون فیلر آلمانی Koch-Chemie.',
+                specs: ['✓ ضخامت‌سنجی دقیق رنگ بدنه پیش از شروع کار', '✓ حذف ۹۵٪ خط‌وخش‌های کارواش، کدری و هولوگرام', '✓ زمان تقریبی اجرا: ۱ تا ۲ روز کاری']
+            },
+            pdr: {
+                title: 'صافکاری تخصصی PDR بدون رنگ',
+                desc: 'ترمیم قری‌ها، تگرگ‌خوردگی و ضربات پارکینگی با میله‌های تخصصی و نورپردازی موج‌گیر بدون کوچک‌ترین آسیب به رنگ فابریک.',
+                specs: ['✓ حفظ ۱۰۰٪ رنگ فابریک و جلوگیری از افت قیمت خودرو', '✓ بدون نیاز به بتونه، آستر و رنگ‌آمیزی', '✓ زمان تقریبی اجرا: ۲ ساعت تا ۱ روز کاری']
+            },
+            ppf: {
+                title: 'کاور محافظتی PPF بادی‌فنس',
+                desc: 'ضخیم‌ترین فیلم محافظتی شفاف TPU با قابلیت خودترمیم‌شوندگی در برابر حرارت آفتاب برای محافظت مطلق از بدنه.',
+                specs: ['✓ ضد سنگ‌خوردگی جاده و خط‌وخش‌های عمیق', '✓ لبه‌گیری مخفی بدون ایجاد خط کاتر روی رنگ', '✓ ضمانت عدم زردشدگی و بلندشدن (برند XPEL)']
+            },
+            ceramic: {
+                title: 'نانوسرامیک بدنه و رینگ',
+                desc: 'لایه محافظتی سرامیکی با پیوند مولکولی به کیلر رنگ، ایجاد آبگریزی شدید و درخشش آینه‌ای ماندگار.',
+                specs: ['✓ مقاوم در برابر اشعه UV، باران اسیدی و فضولات پرندگان', '✓ اجرای کامل در اتاق کلین‌روم و پخت با لامپ IR', '✓ ضمانت‌نامه کتبی اصالت مواد ۱ تا ۷ ساله']
+            }
+        };
+
+        let activeModalKey = 'polish';
+        function openServiceModal(key) {
+            const d = serviceDetails[key];
+            if (!d) return;
+            activeModalKey = key;
+            document.getElementById('sm-title').textContent = d.title;
+            document.getElementById('sm-desc').textContent = d.desc;
+            document.getElementById('sm-specs').innerHTML = d.specs.map(s => `<li>${s}</li>`).join('');
+            document.getElementById('service-modal').classList.remove('hidden');
+        }
+        function closeServiceModal() {
+            document.getElementById('service-modal').classList.add('hidden');
+        }
+        function selectServiceAndScroll() {
+            closeServiceModal();
+            if (!selectedServices.has(activeModalKey)) {
+                toggleEstService(activeModalKey);
+            }
+            document.getElementById('estimator').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // 4. Before / After Interactive Comparison Slider
+        const presets = [
+            {
+                img: 'https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1400&q=90',
+                caption: 'حذف کامل خط‌وخش‌های دایره‌ای (Swirl Marks) و هولوگرام با پولیش ۳ مرحله‌ای Rupes و Koch-Chemie'
+            },
+            {
+                img: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=90',
+                caption: 'اجرای نانوسرامیک فوق‌درخشان بدنه با عمق رنگ آینه‌ای و خاصیت آبگریزی شدید'
+            }
+        ];
+
+        function switchPreset(idx) {
+            document.getElementById('ba-before-img').src = presets[idx].img;
+            document.getElementById('ba-after-img').src = presets[idx].img;
+            document.getElementById('ba-caption').textContent = presets[idx].caption;
+            document.querySelectorAll('.preset-btn').forEach((btn, i) => {
+                btn.className = i === idx
+                    ? 'preset-btn px-6 py-2.5 rounded-xl text-sm font-extrabold bg-crimson-gradient text-white shadow-crimson-soft transition-all'
+                    : 'preset-btn px-6 py-2.5 rounded-xl text-sm font-bold bg-white/5 text-titanium-muted border border-white/10 hover:border-crimson/50 transition-all';
+            });
+            setSlider(50);
+        }
+
+        const slider = document.getElementById('ba-slider');
+        const afterWrap = document.getElementById('ba-after-wrap');
+        const handle = document.getElementById('ba-handle');
+        let dragging = false;
+
+        function setSlider(pct) {
+            const clamped = Math.max(5, Math.min(95, pct));
+            handle.style.left = clamped + '%';
+            afterWrap.style.clipPath = `inset(0 0 0 ${clamped}%)`;
+        }
+        function moveSlider(clientX) {
+            const rect = slider.getBoundingClientRect();
+            setSlider(((clientX - rect.left) / rect.width) * 100);
+        }
+
+        slider.addEventListener('mousedown', e => { dragging = true; moveSlider(e.clientX); });
+        window.addEventListener('mousemove', e => { if (dragging) moveSlider(e.clientX); });
+        window.addEventListener('mouseup', () => { dragging = false; });
+
+        slider.addEventListener('touchstart', e => { dragging = true; moveSlider(e.touches[0].clientX); }, { passive: true });
+        window.addEventListener('touchmove', e => { if (dragging) moveSlider(e.touches[0].clientX); }, { passive: true });
+        window.addEventListener('touchend', () => { dragging = false; });
+
+        // 5. Smart Cost & Time Estimator
+        const vehicleData = {
+            sedan: { label: 'سدان شهری', mult: 1.0 },
+            crossover: { label: 'کراس‌اوور', mult: 1.2 },
+            suv: { label: 'شاسی‌بلند و لوکس', mult: 1.4 }
+        };
+        const estCatalog = {
+            polish: { label: 'احیای رنگ ۳ مرحله‌ای', min: 4.5, max: 6.5, days: 1 },
+            pdr: { label: 'صافکاری تخصصی PDR', min: 2.5, max: 6.0, days: 1 },
+            ppf: { label: 'کاور محافظتی PPF', min: 45, max: 65, days: 3 },
+            ceramic: { label: 'نانوسرامیک بدنه و رینگ', min: 10, max: 16, days: 2 }
+        };
+
+        let currentVehicle = 'sedan';
+        const selectedServices = new Set(['polish']);
+
+        function toFaNum(n) {
+            return Number(n.toFixed(1)).toLocaleString('fa-IR');
+        }
+
+        function updateEstimator() {
+            const badge = document.getElementById('est-count-badge');
+            const priceOut = document.getElementById('est-price-out');
+            const durOut = document.getElementById('est-duration-out');
+
+            if (selectedServices.size === 0) {
+                badge.textContent = 'خدمتی انتخاب نشده';
+                priceOut.textContent = 'حداقل یک خدمت انتخاب کنید';
+                durOut.textContent = '—';
+                return;
+            }
+
+            const mult = vehicleData[currentVehicle].mult;
+            let totalMin = 0, totalMax = 0, totalDays = 0;
+            selectedServices.forEach(k => {
+                totalMin += estCatalog[k].min * mult;
+                totalMax += estCatalog[k].max * mult;
+                totalDays += estCatalog[k].days;
+            });
+
+            badge.textContent = `${selectedServices.size.toLocaleString('fa-IR')} خدمت انتخاب شده`;
+            priceOut.textContent = `${toFaNum(totalMin)} تا ${toFaNum(totalMax)} میلیون تومان`;
+            durOut.textContent = totalDays === 1 ? '۱ روز کاری' : `${Math.max(1, totalDays - 1).toLocaleString('fa-IR')} تا ${totalDays.toLocaleString('fa-IR')} روز کاری`;
+        }
+
+        function selectVehicle(key) {
+            currentVehicle = key;
+            document.querySelectorAll('.veh-btn').forEach(b => {
+                b.className = 'veh-btn py-3.5 px-4 rounded-2xl border border-white/10 bg-white/5 text-titanium-muted font-bold text-sm hover:border-crimson/50 transition-all';
+            });
+            document.getElementById('veh-' + key).className = 'veh-btn py-3.5 px-4 rounded-2xl border-2 border-crimson bg-crimson/15 text-white font-extrabold text-sm transition-all';
+            updateEstimator();
+        }
+
+        function toggleEstService(key) {
+            const btn = document.getElementById('est-' + key);
+            const dot = btn.querySelector('.check-dot');
+            if (selectedServices.has(key)) {
+                selectedServices.delete(key);
+                btn.className = 'est-srv-btn p-4 rounded-2xl border border-white/10 bg-white/5 text-right hover:border-crimson/50 transition-all flex items-center justify-between';
+                dot.className = 'check-dot w-6 h-6 rounded-full border border-white/25 text-transparent flex items-center justify-center text-xs font-black';
+            } else {
+                selectedServices.add(key);
+                btn.className = 'est-srv-btn p-4 rounded-2xl border-2 border-crimson bg-crimson/15 text-right transition-all flex items-center justify-between';
+                dot.className = 'check-dot w-6 h-6 rounded-full bg-crimson text-white flex items-center justify-center text-xs font-black';
+            }
+            updateEstimator();
+        }
+
+        function sendEstimatorWhatsApp() {
+            if (selectedServices.size === 0) return;
+            const srvList = Array.from(selectedServices).map(k => estCatalog[k].label).join(' + ');
+            const priceTxt = document.getElementById('est-price-out').textContent;
+            const msg = `سلام، وقت بخیر 🌹\nاز محاسبه‌گر هوشمند وب‌سایت مستر پولیش غلامی پیام می‌دهم:\n\n🚗 کلاس خودرو: ${vehicleData[currentVehicle].label}\n✨ خدمات انتخابی: ${srvList}\n💰 برآورد تقریبی: ${priceTxt}\n\nلطفاً برای بازدید حضوری و هماهنگی وقت راهنمایی بفرمایید.`;
+            window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+        }
+        updateEstimator();
+
+        // 6. Luxury Car Gallery & Lightbox
+        const galleryItems = [
+            {
+                id: 0, cat: 'polish', tag: 'احیای رنگ ۳ مرحله‌ای',
+                title: 'Porsche 911 Carrera',
+                details: 'احیای رنگ کامل و نانوسرامیک ۵ ساله • زمان: ۲ روز کاری • متریال: Rupes & Koch-Chemie',
+                img: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85'
+            },
+            {
+                id: 1, cat: 'ppf', tag: 'کاور محافظتی PPF',
+                title: 'BMW M4 Competition',
+                details: 'اجرای فول بادیفنس خودترمیم شفاف • زمان: ۴ روز کاری • متریال: XPEL Ultimate Plus',
+                img: 'https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=900&q=85'
+            },
+            {
+                id: 2, cat: 'pdr', tag: 'صافکاری تخصصی PDR',
+                title: 'Mercedes-Benz AMG GT',
+                details: 'رفع قری گلگیر و درب بدون رنگ و بتونه • زمان: ۵ ساعت • تضمین ۱۰۰٪ فابریک',
+                img: 'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=900&q=85'
+            },
+            {
+                id: 3, cat: 'ppf', tag: 'کاور محافظتی PPF',
+                title: 'Toyota Land Cruiser V8',
+                details: 'کاور بادیفنس نقاط حساس (کاپوت، سپر، چراغ) + سرامیک • زمان: ۳ روز کاری • متریال: XPEL',
+                img: 'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=900&q=85'
+            },
+            {
+                id: 4, cat: 'polish', tag: 'احیای رنگ ۳ مرحله‌ای',
+                title: 'Audi R8 V10',
+                details: 'رفع کامل هولوگرام و آفتاب‌سوختگی + سرامیک رینگ • زمان: ۲ روز کاری • متریال: Koch-Chemie',
+                img: 'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=900&q=85'
+            },
+            {
+                id: 5, cat: 'pdr', tag: 'صافکاری تخصصی PDR',
+                title: 'Lexus LX 570',
+                details: 'صافکاری PDR سقف و کاپوت (تگرگ‌خوردگی) + پولیش فینیش • زمان: ۱ روز کاری • متریال: Rupes',
+                img: 'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=900&q=85'
+            }
+        ];
+
+        function renderGallery(filter = 'all') {
+            const grid = document.getElementById('gallery-grid');
+            const filtered = filter === 'all' ? galleryItems : galleryItems.filter(i => i.cat === filter);
+            grid.innerHTML = filtered.map(item => `
+                <div onclick="openLightbox(${item.id})" class="group cursor-pointer relative rounded-3xl overflow-hidden border border-white/10 hover:border-crimson/60 shadow-carbon h-72 transition-all duration-300">
+                    <img src="${item.img}" onerror="this.onerror=null;this.src='https://placehold.co/900x600/111116/E11D48?text=${encodeURIComponent(item.title)}';" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/40 to-transparent opacity-90 group-hover:opacity-95 transition-opacity"></div>
+                    <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-crimson/85 backdrop-blur text-white text-[11px] font-extrabold">${item.tag}</span>
+                    <div class="absolute bottom-5 inset-x-5">
+                        <h3 class="font-en text-xl font-extrabold text-white tracking-wide">${item.title}</h3>
+                        <p class="text-xs text-titanium-light mt-1 line-clamp-2">${item.details}</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function filterGallery(cat) {
+            document.querySelectorAll('.gal-btn').forEach(b => {
+                b.className = 'gal-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-white/5 text-titanium-muted border border-white/10 hover:border-crimson/50 transition-all';
+            });
+            document.getElementById('gal-' + cat).className = 'gal-btn px-5 py-2.5 rounded-xl text-sm font-extrabold bg-crimson-gradient text-white shadow-crimson-soft transition-all';
+            renderGallery(cat);
+        }
+
+        function openLightbox(id) {
+            const item = galleryItems.find(i => i.id === id);
+            if (!item) return;
+            document.getElementById('lb-img').src = item.img;
+            document.getElementById('lb-tag').textContent = item.tag;
+            document.getElementById('lb-title').textContent = item.title;
+            document.getElementById('lb-details').textContent = item.details;
+            document.getElementById('lightbox-modal').classList.remove('hidden');
+        }
+        function closeLightbox() {
+            document.getElementById('lightbox-modal').classList.add('hidden');
+        }
+        renderGallery('all');
+
+        // 7. Quick Reservation Form
+        document.getElementById('quick-booking-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('qb-name').value.trim();
+            const phone = document.getElementById('qb-phone').value.trim();
+            const car = document.getElementById('qb-car').value.trim();
+            const service = document.getElementById('qb-service').value;
+
+            const msg = `سلام، وقت بخیر 🌹\nدرخواست رزرو وقت VIP از وب‌سایت مستر پولیش غلامی:\n\n👤 نام: ${name}\n📞 شماره تماس: ${phone}\n🚗 مدل خودرو: ${car}\n✨ خدمت مورد نظر: ${service}`;
+            window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+
+            document.getElementById('booking-toast').classList.remove('hidden');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
