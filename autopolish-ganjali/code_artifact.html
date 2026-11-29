@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتوپولیش گنجعلی | مرکز تخصصی کاور، بادیفنس، هیدروگرافی و دیتیلینگ مشهد</title>
+    <meta name="description" content="مرکز تخصصی دیتیلینگ، کاور بادیفنس (PPF)، کاور رنگی، هیدروگرافی کابین و سرامیک نانو اتوپولیش گنجعلی در مشهد، وکیل‌آباد، ابتدای جاده شاندیز، بعد از خیابان کاج.">
+
+    <!-- Google Fonts: Vazirmatn (300 to 900) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'sans-serif'],
+                    },
+                    colors: {
+                        titanium: {
+                            DEFAULT: '#090B0E',
+                            card: '#12151C',
+                            light: '#1A1F2A',
+                        },
+                        copper: {
+                            DEFAULT: '#F59E0B',
+                            forge: '#EA580C',
+                            light: '#FBBF24',
+                            dark: '#B45309',
+                        },
+                        offwhite: '#F8FAFC',
+                    },
+                    boxShadow: {
+                        'copper-glow': '0 0 32px rgba(245, 158, 11, 0.36)',
+                        'copper-soft': '0 12px 34px -8px rgba(234, 88, 12, 0.32)',
+                        'stealth': '0 25px 55px -15px rgba(0, 0, 0, 0.8)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background-color: #090B0E;
+            color: #F8FAFC;
+            overflow-x: hidden;
+        }
+
+        /* Subtle Carbon-Fiber Micro-Pattern */
+        .carbon-bg {
+            background-color: #090B0E;
+            background-image:
+                radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0),
+                radial-gradient(rgba(245, 158, 11, 0.025) 1px, transparent 0);
+            background-size: 16px 16px;
+            background-position: 0 0, 8px 8px;
+        }
+
+        /* Glassmorphism Utilities */
+        .glass-nav {
+            background: rgba(9, 11, 14, 0.84);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-bottom: 1px solid rgba(245, 158, 11, 0.14);
+        }
+        .glass-card {
+            background: rgba(18, 21, 28, 0.8);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glass-copper {
+            background: linear-gradient(145deg, rgba(245, 158, 11, 0.12) 0%, rgba(18, 21, 28, 0.92) 100%);
+            border: 1px solid rgba(245, 158, 11, 0.38);
+        }
+
+        /* Forged Copper / Amber Gradients */
+        .text-copper-gradient {
+            background: linear-gradient(135deg, #FDE68A 0%, #F59E0B 50%, #EA580C 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-copper-gradient {
+            background: linear-gradient(135deg, #F59E0B 0%, #EA580C 100%);
+        }
+        .bg-copper-gradient:hover {
+            background: linear-gradient(135deg, #FBBF24 0%, #F97316 100%);
+        }
+
+        /* Studio Dynamic Swatch Textures */
+        .tex-twill-carbon {
+            background-color: #111318;
+            background-image:
+                linear-gradient(45deg, #1d212b 25%, transparent 25%, transparent 75%, #1d212b 75%, #1d212b),
+                linear-gradient(45deg, #1d212b 25%, #0e1015 25%, #0e1015 75%, #1d212b 75%, #1d212b);
+            background-size: 14px 14px;
+            background-position: 0 0, 7px 7px;
+        }
+        .tex-forged-carbon {
+            background-color: #0d0f13;
+            background-image:
+                radial-gradient(ellipse at 20% 30%, rgba(255,255,255,0.12) 0%, transparent 45%),
+                radial-gradient(ellipse at 75% 65%, rgba(245,158,11,0.14) 0%, transparent 40%),
+                repeating-linear-gradient(115deg, rgba(255,255,255,0.05) 0px, rgba(255,255,255,0.05) 4px, transparent 4px, transparent 11px),
+                repeating-linear-gradient(25deg, rgba(0,0,0,0.6) 0px, rgba(0,0,0,0.6) 6px, transparent 6px, transparent 13px);
+        }
+        .tex-walnut-wood {
+            background: linear-gradient(135deg, #2b1409 0%, #5c2c12 35%, #3a190a 65%, #733918 100%);
+            background-image:
+                repeating-linear-gradient(12deg, rgba(0,0,0,0.22) 0px, rgba(0,0,0,0.22) 2px, transparent 2px, transparent 12px),
+                linear-gradient(135deg, #2b1409 0%, #633115 48%, #2e1307 100%);
+        }
+        .tex-brushed-titanium {
+            background:
+                repeating-linear-gradient(90deg, rgba(255,255,255,0.04) 0px, rgba(255,255,255,0.04) 1px, transparent 1px, transparent 3px),
+                linear-gradient(135deg, #2c3340 0%, #64748b 45%, #334155 75%, #1e293b 100%);
+        }
+
+        /* Before / After Comparison Slider */
+        .ba-container {
+            position: relative;
+            overflow: hidden;
+            user-select: none;
+            touch-action: none;
+        }
+        .ba-after-wrapper {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+        }
+        .ba-handle {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: #F59E0B;
+            cursor: ew-resize;
+            z-index: 25;
+            box-shadow: 0 0 18px rgba(245, 158, 11, 0.9);
+        }
+        .ba-handle-knob {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 52px;
+            height: 52px;
+            border-radius: 9999px;
+            background: #090B0E;
+            border: 3px solid #F59E0B;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 28px rgba(245, 158, 11, 0.6);
+            transition: transform 0.2s ease;
+        }
+        .ba-handle:hover .ba-handle-knob {
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+        .before-dull {
+            filter: saturate(0.25) brightness(0.62) contrast(0.8) sepia(0.18) blur(0.6px);
+        }
+        .before-swirls {
+            background-image:
+                repeating-radial-gradient(circle at 35% 45%, rgba(255,255,255,0.07) 0, rgba(255,255,255,0.07) 1px, transparent 1px, transparent 9px),
+                repeating-linear-gradient(130deg, rgba(255,255,255,0.05) 0, rgba(255,255,255,0.05) 1px, transparent 1px, transparent 13px);
+            mix-blend-mode: screen;
+            opacity: 0.75;
+        }
+        .after-gloss {
+            filter: saturate(1.3) brightness(1.08) contrast(1.14);
+        }
+
+        /* Scroll Reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: all 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="carbon-bg antialiased selection:bg-copper/30 selection:text-white">
+
+    <!-- ==================== 1. STICKY GLASSMORPHIC HEADER ==================== -->
+    <header class="fixed top-0 inset-x-0 z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-2xl bg-titanium-card border border-copper/45 flex items-center justify-center shadow-copper-soft group-hover:scale-105 transition-transform">
+                        <svg class="w-7 h-7" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M24 6L40 13V24C40 33.5 33 40.5 24 43C15 40.5 8 33.5 8 24V13L24 6Z" stroke="#F59E0B" stroke-width="2.3" stroke-linejoin="round"/>
+                            <path d="M16 26C19.5 21 24 18.5 32 19.5" stroke="#F8FAFC" stroke-width="2.2" stroke-linecap="round"/>
+                            <circle cx="24" cy="29" r="3" fill="#EA580C"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-1.5">
+                            <span class="text-base sm:text-lg font-black text-white tracking-tight">اتوپولیش گنجعلی</span>
+                            <span class="hidden sm:inline text-copper font-bold">|</span>
+                            <span class="hidden sm:inline text-xs font-extrabold tracking-widest text-copper-light">AUTOPOLISH VIP</span>
+                        </div>
+                        <div class="text-[10px] font-medium text-slate-400">کاور، بادیفنس و هیدروگرافی • ابتدای جاده شاندیز مشهد</div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-300">
+                    <a href="#services" class="hover:text-copper-light transition-colors">خدمات</a>
+                    <a href="#studio" class="hover:text-copper-light transition-colors">استودیو کاور و هیدروگرافی</a>
+                    <a href="#estimator" class="hover:text-copper-light transition-colors">محاسبه‌گر هزینه</a>
+                    <a href="#portfolio" class="hover:text-copper-light transition-colors">نمونه‌کارها</a>
+                    <a href="#contact" class="hover:text-copper-light transition-colors">تماس</a>
+                </nav>
+
+                <!-- Desktop Call + VIP CTA -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="tel:09362006544" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-offwhite text-xs sm:text-sm font-bold transition-colors">
+                        <i data-lucide="phone-call" class="w-4 h-4 text-copper"></i>
+                        <span dir="ltr">۰۹۳۶ ۲۰۰ ۶۵۴۴</span>
+                    </a>
+                    <a href="#estimator" class="px-5 py-2.5 rounded-xl bg-copper-gradient text-titanium font-extrabold text-sm shadow-copper-glow transition-all hover:-translate-y-0.5">
+                        رزرو وقت VIP
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger -->
+                <button id="mobile-menu-btn" aria-label="منو" class="lg:hidden p-2.5 rounded-xl bg-white/5 border border-white/10 text-white hover:border-copper/50 transition-colors">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-titanium-card border-t border-white/10 px-4 pt-3 pb-5 space-y-2 shadow-2xl">
+            <a href="#services" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-white/5 hover:text-copper-light">خدمات تخصصی</a>
+            <a href="#studio" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-white/5 hover:text-copper-light">استودیو کاور و هیدروگرافی</a>
+            <a href="#estimator" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-white/5 hover:text-copper-light">محاسبه‌گر هزینه</a>
+            <a href="#portfolio" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-white/5 hover:text-copper-light">نمونه‌کارها</a>
+            <a href="#contact" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-white/5 hover:text-copper-light">تماس و آدرس</a>
+            <div class="pt-2 grid grid-cols-2 gap-2.5">
+                <a href="tel:09362006544" class="mobile-link text-center py-3 rounded-xl bg-white/10 text-white font-bold text-xs">تماس مستقیم</a>
+                <a href="#estimator" class="mobile-link text-center py-3 rounded-xl bg-copper-gradient text-titanium font-extrabold text-xs shadow-copper-glow">رزرو وقت VIP</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 2. CINEMATIC HERO SECTION ==================== -->
+    <section class="relative min-h-screen flex items-center pt-28 pb-16 overflow-hidden">
+        <!-- Dark Luxury Automotive Background -->
+        <div class="absolute inset-0 z-0">
+            <img
+                src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1920&q=85"
+                onerror="this.onerror=null;this.src='https://placehold.co/1920x1080/090B0E/F59E0B?text=AUTOPOLISH+GANJALI';"
+                alt="خودروی لوکس در مرکز تخصصی اتوپولیش گنجعلی مشهد"
+                class="w-full h-full object-cover object-center scale-105 opacity-45"
+            >
+            <div class="absolute inset-0 bg-gradient-to-t from-titanium via-titanium/75 to-titanium/60"></div>
+            <div class="absolute inset-0 bg-gradient-to-l from-titanium/95 via-titanium/65 to-transparent"></div>
+        </div>
+
+        <!-- Ambient Copper Glows -->
+        <div class="absolute top-1/4 right-0 w-[440px] h-[440px] bg-copper/15 rounded-full blur-[130px] pointer-events-none"></div>
+        <div class="absolute bottom-10 left-10 w-80 h-80 bg-copper-forge/15 rounded-full blur-[110px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="max-w-3xl space-y-7">
+                <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/5 border border-copper/40 backdrop-blur-md text-copper-light text-xs sm:text-sm font-semibold">
+                    <span class="w-2 h-2 rounded-full bg-copper animate-pulse"></span>
+                    مشهد، وکیل‌آباد، ابتدای جاده شاندیز • اتوپولیش گنجعلی
+                </div>
+
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.2] tracking-tight text-white">
+                    هنر <span class="text-copper-gradient">محافظت و بازآفرینی</span> خودروهای لوکس
+                </h1>
+
+                <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+                    اجرای فوق‌تخصصی <strong>کاور بادیفنس (PPF خودترمیم)</strong>، <strong>کاور رنگی مات و متالیک</strong>، <strong>هیدروگرافی تریم کابین</strong> و <strong>سرامیک نانو</strong> با متریال اورجینال آلمان و آمریکا در ابتدای جاده شاندیز مشهد.
+                </p>
+
+                <!-- Dual CTAs -->
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                    <a href="#estimator" class="px-8 py-4 rounded-2xl bg-copper-gradient text-titanium font-extrabold text-sm sm:text-base shadow-copper-glow transition-all hover:-translate-y-1 flex items-center gap-2">
+                        <i data-lucide="calculator" class="w-5 h-5"></i>
+                        محاسبه آنلاین هزینه
+                    </a>
+                    <a href="https://wa.me/989362006544?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D9%88%D9%82%D8%AA%20%D8%A8%D8%AE%DB%8C%D8%B1.%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%DA%A9%D8%A7%D9%88%D8%B1%20%D9%88%20%D8%AF%DB%8C%D8%AA%DB%8C%D9%84%DB%8C%D9%86%DA%AF%20%D8%AF%D8%B1%20%D8%A7%D8%AA%D9%88%D9%BE%D9%88%D9%84%DB%8C%D8%B4%20%DA%AF%D9%86%D8%AC%D8%B9%D9%84%DB%8C%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85." target="_blank" rel="noopener" class="px-8 py-4 rounded-2xl glass-card hover:bg-white/10 hover:border-copper/50 text-white font-bold text-sm sm:text-base transition-all flex items-center gap-2">
+                        <i data-lucide="message-circle" class="w-5 h-5 text-copper-light"></i>
+                        مشاوره مستقیم واتساپ
+                    </a>
+                </div>
+            </div>
+
+            <!-- Floating Trust Stats Strip -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-14 lg:mt-20">
+                <div class="glass-card rounded-2xl p-5 flex items-center gap-3.5 hover:border-copper/45 transition-colors">
+                    <div class="w-11 h-11 rounded-xl bg-copper/15 text-copper flex items-center justify-center shrink-0">
+                        <i data-lucide="award" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <div class="font-black text-white text-sm sm:text-base">+۱۰ سال تجربه</div>
+                        <div class="text-xs text-slate-400">تخصص در خودروهای لوکس</div>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-2xl p-5 flex items-center gap-3.5 hover:border-copper/45 transition-colors">
+                    <div class="w-11 h-11 rounded-xl bg-copper/15 text-copper flex items-center justify-center shrink-0">
+                        <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <div class="font-black text-white text-sm sm:text-base">ضمانت ۵ تا ۷ ساله</div>
+                        <div class="text-xs text-slate-400">ضمانت‌نامه کتبی مجموعه</div>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-2xl p-5 flex items-center gap-3.5 hover:border-copper/45 transition-colors">
+                    <div class="w-11 h-11 rounded-xl bg-copper/15 text-copper flex items-center justify-center shrink-0">
+                        <i data-lucide="badge-check" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <div class="font-black text-white text-sm sm:text-base">متریال اورجینال</div>
+                        <div class="text-xs text-slate-400">برندهای آلمان و آمریکا</div>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-2xl p-5 flex items-center gap-3.5 hover:border-copper/45 transition-colors">
+                    <div class="w-11 h-11 rounded-xl bg-copper/15 text-copper flex items-center justify-center shrink-0">
+                        <i data-lucide="star" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <div class="font-black text-white text-sm sm:text-base">امتیاز ۵ از ۵</div>
+                        <div class="text-xs text-slate-400">رضایت کامل مشتریان</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. INTERACTIVE WRAP & HYDROGRAPHICS STUDIO ==================== -->
+    <section id="studio" class="py-20 lg:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="text-copper font-bold text-sm tracking-wide">شبیه‌ساز اختصاصی اتوپولیش گنجعلی</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">استودیو انتخاب رنگ کاور و بافت هیدروگرافی</h2>
+            <p class="text-slate-400 mt-3 text-sm sm:text-base">طرح و رنگ دلخواه خود را انتخاب کنید تا جلوه واقعی، ضخامت، دوام و جزئیات فنی آن را ببینید و مستقیم در واتساپ استعلام بگیرید.</p>
+        </div>
+
+        <!-- Studio Mode Tabs -->
+        <div class="flex flex-wrap justify-center gap-3 mb-10">
+            <button onclick="switchStudioTab('wrap')" id="st-tab-wrap" class="st-tab px-6 py-3 rounded-2xl text-sm font-extrabold bg-copper-gradient text-titanium shadow-copper-soft transition-all">
+                کاور بدنه (Car Wrap)
+            </button>
+            <button onclick="switchStudioTab('hydro')" id="st-tab-hydro" class="st-tab px-6 py-3 rounded-2xl text-sm font-bold bg-white/5 text-slate-300 border border-white/10 hover:border-copper/50 transition-all">
+                هیدروگرافی کابین (Hydrographics)
+            </button>
+        </div>
+
+        <div class="glass-card rounded-[2.2rem] p-6 sm:p-10 shadow-stealth border border-white/10 grid lg:grid-cols-12 gap-8 items-center">
+            <!-- Swatches Column -->
+            <div class="lg:col-span-5 space-y-4">
+                <div id="studio-swatch-title" class="text-sm font-bold text-copper-light mb-2">انتخاب رنگ و فینیش کاور بدنه:</div>
+                <div id="swatch-list" class="grid grid-cols-1 gap-3">
+                    <!-- Swatches rendered dynamically via JS -->
+                </div>
+            </div>
+
+            <!-- Live Visual Preview Card -->
+            <div class="lg:col-span-7">
+                <div class="rounded-[2rem] overflow-hidden border border-copper/35 shadow-2xl bg-titanium-card">
+                    <!-- Dynamic Sheen / Texture Surface -->
+                    <div id="studio-preview-surface" class="relative h-60 sm:h-72 flex flex-col justify-between p-6 transition-all duration-500">
+                        <div class="flex items-center justify-between">
+                            <span id="studio-badge" class="px-3.5 py-1 rounded-full bg-black/55 backdrop-blur border border-white/15 text-xs font-extrabold text-copper-light">کاور بدنه لوکس</span>
+                            <span id="studio-code" class="text-xs font-mono text-white/75 bg-black/40 px-3 py-1 rounded-lg" dir="ltr">AP-WRAP-01</span>
+                        </div>
+                        <div class="bg-black/50 backdrop-blur-md rounded-2xl p-4 border border-white/10">
+                            <h3 id="studio-name" class="text-xl sm:text-2xl font-black text-white">مشکی مات ساتن (Satin Black)</h3>
+                            <p id="studio-desc" class="text-xs sm:text-sm text-slate-200 mt-1">فینیش ابریشمی فوق‌العاده جذاب با انعکاس کنترل‌شده خطوط بدنه و مقاومت بالا در برابر خط‌وخش.</p>
+                        </div>
+                    </div>
+
+                    <!-- Specs + WhatsApp Inquiry -->
+                    <div class="p-6 bg-titanium-card space-y-5">
+                        <div class="grid grid-cols-3 gap-3 text-center">
+                            <div class="bg-titanium rounded-2xl p-3 border border-white/10">
+                                <div class="text-[11px] text-slate-400">ضخامت / ساختار</div>
+                                <div id="studio-spec" class="text-xs sm:text-sm font-extrabold text-white mt-1">۱۵۰ میکرون Cast</div>
+                            </div>
+                            <div class="bg-titanium rounded-2xl p-3 border border-white/10">
+                                <div class="text-[11px] text-slate-400">دوام و ماندگاری</div>
+                                <div id="studio-durability" class="text-xs sm:text-sm font-extrabold text-copper-light mt-1">۵ تا ۷ سال</div>
+                            </div>
+                            <div class="bg-titanium rounded-2xl p-3 border border-white/10">
+                                <div class="text-[11px] text-slate-400">ضمانت اجرا</div>
+                                <div class="text-xs sm:text-sm font-extrabold text-emerald-400 mt-1">کتبی و رسمی</div>
+                            </div>
+                        </div>
+
+                        <button type="button" onclick="inquireStudioWhatsApp()" class="w-full py-4 rounded-2xl bg-copper-gradient text-titanium font-extrabold text-sm shadow-copper-glow transition-all hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                            استعلام این طرح در واتساپ
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. SERVICES BENTO GRID ==================== -->
+    <section id="services" class="py-20 bg-titanium-card/55 border-y border-white/5 reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-copper font-bold text-sm">خدمات جامع خودروهای لوکس</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">تخصص‌های کلیدی اتوپولیش گنجعلی</h2>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- 1 -->
+                <div class="group glass-card rounded-3xl p-7 hover:border-copper/60 hover:-translate-y-1.5 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-copper/15 text-copper flex items-center justify-center mb-5 group-hover:bg-copper-gradient group-hover:text-titanium transition-all">
+                        <i data-lucide="shield" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-white mb-2.5">کاور محافظتی بادیفنس (PPF خودترمیم)</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">سپر شفاف پلی‌اورتان خودترمیم‌شونده در برابر سنگ‌خوردگی جاده، خط‌وخش عمیق و مالیدگی سپر با ضمانت عدم زردشدگی.</p>
+                </div>
+
+                <!-- 2 -->
+                <div class="group glass-card rounded-3xl p-7 hover:border-copper/60 hover:-translate-y-1.5 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-copper/15 text-copper flex items-center justify-center mb-5 group-hover:bg-copper-gradient group-hover:text-titanium transition-all">
+                        <i data-lucide="palette" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-white mb-2.5">کاورهای رنگی مات و براق</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">تغییر رنگ کاملاً اصولی و برگشت‌پذیر بدنه با رول‌های اورجینال آلمانی و آمریکایی بدون کوچک‌ترین آسیب به رنگ فابریک.</p>
+                </div>
+
+                <!-- 3 -->
+                <div class="group glass-card rounded-3xl p-7 hover:border-copper/60 hover:-translate-y-1.5 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-copper/15 text-copper flex items-center justify-center mb-5 group-hover:bg-copper-gradient group-hover:text-titanium transition-all">
+                        <i data-lucide="layers" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-white mb-2.5">هیدروگرافی و بازسازی تریم کابین</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">اجرای طرح‌های فیبر کربن، کربن فورج، چوب گردو و تیتانیوم روی قطعات داخلی کابین همراه با کیلر ضدخش کارخانه‌ای.</p>
+                </div>
+
+                <!-- 4 -->
+                <div class="group glass-card rounded-3xl p-7 hover:border-copper/60 hover:-translate-y-1.5 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-copper/15 text-copper flex items-center justify-center mb-5 group-hover:bg-copper-gradient group-hover:text-titanium transition-all">
+                        <i data-lucide="gem" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-white mb-2.5">نانو سرامیک بدنه و رینگ</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">پوشش شیشه‌ای فوق‌سخت با خاصیت آبگریزی شدید، مقاومت در برابر آفتاب‌سوختگی و درخشش عمیق بدنه و رینگ‌ها.</p>
+                </div>
+
+                <!-- 5 -->
+                <div class="group glass-card rounded-3xl p-7 hover:border-copper/60 hover:-translate-y-1.5 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-copper/15 text-copper flex items-center justify-center mb-5 group-hover:bg-copper-gradient group-hover:text-titanium transition-all">
+                        <i data-lucide="sparkles" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-white mb-2.5">احیای رنگ و پولیش چندمرحله‌ای</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">حذف کامل خط‌وخش‌های کارواش، کدری و هولوگرام زیر نور تخصصی دیتیلینگ بدون کاهش غیراصولی ضخامت کیلر.</p>
+                </div>
+
+                <!-- 6 -->
+                <div class="group glass-card rounded-3xl p-7 hover:border-copper/60 hover:-translate-y-1.5 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-copper/15 text-copper flex items-center justify-center mb-5 group-hover:bg-copper-gradient group-hover:text-titanium transition-all">
+                        <i data-lucide="wrench" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-white mb-2.5">صافکاری PDR و نقاشی تخصصی</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">ترمیم قری و ضربات بدنه بدون رنگ (PDR) و نقاشی کوره‌ای با کد رنگ دقیق کارخانه برای حفظ حداکثری ارزش خودرو.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. INTERACTIVE BEFORE & AFTER SLIDER ==================== -->
+    <section class="py-20 lg:py-28 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="text-copper font-bold text-sm">نتیجه واقعی زیر نور تخصصی</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">مقایسه قبل و بعد از احیای رنگ</h2>
+            <p class="text-slate-400 mt-3 text-sm sm:text-base">دسته میانی را با ماوس یا لمس انگشت به چپ و راست بکشید.</p>
+        </div>
+
+        <div class="max-w-4xl mx-auto">
+            <div id="ba-slider" class="ba-container rounded-[2rem] shadow-stealth border-2 border-copper/45 h-[300px] sm:h-[450px] bg-titanium">
+                <div class="relative w-full h-full">
+                    <img
+                        src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&w=1400&q=85"
+                        onerror="this.onerror=null;this.src='https://placehold.co/1400x800/12151C/94A3B8?text=BEFORE';"
+                        alt="قبل از احیای رنگ"
+                        class="w-full h-full object-cover before-dull"
+                        draggable="false"
+                    >
+                    <div class="absolute inset-0 before-swirls pointer-events-none"></div>
+                </div>
+                <span class="absolute top-4 left-4 z-10 px-4 py-1.5 rounded-full bg-titanium/85 backdrop-blur border border-white/15 text-xs font-bold text-slate-200">
+                    قبل از احیای رنگ
+                </span>
+
+                <div id="ba-after-wrap" class="ba-after-wrapper" style="clip-path: inset(0 0 0 50%);">
+                    <img
+                        src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&w=1400&q=95"
+                        onerror="this.onerror=null;this.src='https://placehold.co/1400x800/090B0E/F59E0B?text=AFTER';"
+                        alt="بعد از اجرا در اتوپولیش گنجعلی"
+                        class="w-full h-full object-cover after-gloss"
+                        draggable="false"
+                    >
+                    <span class="absolute top-4 right-4 z-10 px-4 py-1.5 rounded-full bg-copper-gradient text-titanium text-xs font-extrabold shadow-lg">
+                        بعد از اجرا در اتوپولیش گنجعلی
+                    </span>
+                </div>
+
+                <div id="ba-handle" class="ba-handle" style="left: 50%;">
+                    <div class="ba-handle-knob">
+                        <i data-lucide="move-horizontal" class="w-5 h-5 text-copper"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. SMART COST & TIME ESTIMATOR ==================== -->
+    <section id="estimator" class="py-20 bg-titanium-card/55 border-y border-white/5 reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-copper font-bold text-sm">پیش‌فاکتور آنلاین و سریع</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">محاسبه‌گر هوشمند هزینه و زمان</h2>
+                <p class="text-slate-400 mt-3 text-sm sm:text-base">کلاس خودرو و خدمات مورد نظرتان را انتخاب کنید تا بازه هزینه، زمان تحویل و ضمانت محاسبه و مستقیم به واتساپ ارسال شود.</p>
+            </div>
+
+            <div class="glass-card rounded-[2.2rem] p-6 sm:p-10 shadow-stealth grid lg:grid-cols-12 gap-10 items-start">
+                <!-- Controls -->
+                <div class="lg:col-span-7 space-y-8">
+                    <!-- Step 1: Vehicle Class -->
+                    <div>
+                        <label class="block text-sm font-bold text-copper-light mb-3.5">۱. کلاس خودروی خود را انتخاب کنید:</label>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <button type="button" onclick="selectVehicle('sedan')" id="veh-sedan" class="veh-btn py-4 px-4 rounded-2xl border-2 border-copper bg-copper/15 text-white font-extrabold text-sm transition-all">
+                                سدان / کوپه
+                            </button>
+                            <button type="button" onclick="selectVehicle('crossover')" id="veh-crossover" class="veh-btn py-4 px-4 rounded-2xl border border-white/10 bg-white/5 text-slate-300 font-bold text-sm hover:border-copper/50 transition-all">
+                                کراس‌اوور
+                            </button>
+                            <button type="button" onclick="selectVehicle('suv')" id="veh-suv" class="veh-btn py-4 px-4 rounded-2xl border border-white/10 bg-white/5 text-slate-300 font-bold text-sm hover:border-copper/50 transition-all">
+                                شاسی‌بلند لوکس
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Multi-Select Services -->
+                    <div>
+                        <label class="block text-sm font-bold text-copper-light mb-3.5">۲. خدمات مورد نظر را انتخاب کنید (امکان انتخاب همزمان):</label>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <button type="button" onclick="toggleEstService('ppf')" id="esrv-ppf" class="esrv-btn p-4 rounded-2xl border-2 border-copper bg-copper/15 text-right transition-all flex items-center justify-between">
+                                <div>
+                                    <div class="font-extrabold text-white text-sm">بادیفنس شفاف PPF</div>
+                                    <div class="text-[11px] text-slate-400 mt-0.5">خودترمیم ضد سنگ‌خوردگی</div>
+                                </div>
+                                <span class="esrv-dot w-6 h-6 rounded-full bg-copper text-titanium flex items-center justify-center text-xs font-black">✓</span>
+                            </button>
+
+                            <button type="button" onclick="toggleEstService('wrap')" id="esrv-wrap" class="esrv-btn p-4 rounded-2xl border border-white/10 bg-white/5 text-right hover:border-copper/50 transition-all flex items-center justify-between">
+                                <div>
+                                    <div class="font-extrabold text-slate-200 text-sm">کاور رنگی کامل</div>
+                                    <div class="text-[11px] text-slate-400 mt-0.5">مات، ساتن و متالیک</div>
+                                </div>
+                                <span class="esrv-dot w-6 h-6 rounded-full border border-white/25 text-transparent flex items-center justify-center text-xs font-black">✓</span>
+                            </button>
+
+                            <button type="button" onclick="toggleEstService('hydro')" id="esrv-hydro" class="esrv-btn p-4 rounded-2xl border border-white/10 bg-white/5 text-right hover:border-copper/50 transition-all flex items-center justify-between">
+                                <div>
+                                    <div class="font-extrabold text-slate-200 text-sm">هیدروگرافی تریم داخلی</div>
+                                    <div class="text-[11px] text-slate-400 mt-0.5">کربن، چوب و تیتانیوم</div>
+                                </div>
+                                <span class="esrv-dot w-6 h-6 rounded-full border border-white/25 text-transparent flex items-center justify-center text-xs font-black">✓</span>
+                            </button>
+
+                            <button type="button" onclick="toggleEstService('ceramic')" id="esrv-ceramic" class="esrv-btn p-4 rounded-2xl border border-white/10 bg-white/5 text-right hover:border-copper/50 transition-all flex items-center justify-between">
+                                <div>
+                                    <div class="font-extrabold text-slate-200 text-sm">سرامیک بدنه</div>
+                                    <div class="text-[11px] text-slate-400 mt-0.5">آبگریزی و درخشش آینه‌ای</div>
+                                </div>
+                                <span class="esrv-dot w-6 h-6 rounded-full border border-white/25 text-transparent flex items-center justify-center text-xs font-black">✓</span>
+                            </button>
+
+                            <button type="button" onclick="toggleEstService('polish')" id="esrv-polish" class="esrv-btn p-4 rounded-2xl border border-white/10 bg-white/5 text-right hover:border-copper/50 transition-all flex items-center justify-between">
+                                <div>
+                                    <div class="font-extrabold text-slate-200 text-sm">احیای رنگ و پولیش</div>
+                                    <div class="text-[11px] text-slate-400 mt-0.5">رفع هولوگرام و خط‌وخش</div>
+                                </div>
+                                <span class="esrv-dot w-6 h-6 rounded-full border border-white/25 text-transparent flex items-center justify-center text-xs font-black">✓</span>
+                            </button>
+
+                            <button type="button" onclick="toggleEstService('pdr')" id="esrv-pdr" class="esrv-btn p-4 rounded-2xl border border-white/10 bg-white/5 text-right hover:border-copper/50 transition-all flex items-center justify-between">
+                                <div>
+                                    <div class="font-extrabold text-slate-200 text-sm">صافکاری و نقاشی</div>
+                                    <div class="text-[11px] text-slate-400 mt-0.5">PDR بدون رنگ و کوره‌ای</div>
+                                </div>
+                                <span class="esrv-dot w-6 h-6 rounded-full border border-white/25 text-transparent flex items-center justify-center text-xs font-black">✓</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live Panel + Form -->
+                <div class="lg:col-span-5 glass-copper rounded-3xl p-6 sm:p-8 space-y-5">
+                    <div class="flex items-center justify-between pb-4 border-b border-white/10">
+                        <span class="text-xs font-bold text-slate-200">خلاصه پیش‌فاکتور تقریبی</span>
+                        <span id="est-count" class="px-3 py-1 rounded-full bg-copper/20 text-copper-light text-[11px] font-extrabold">۱ خدمت</span>
+                    </div>
+
+                    <div>
+                        <div class="text-xs text-slate-400 mb-1">بازه هزینه تقریبی:</div>
+                        <div id="est-price" class="text-2xl sm:text-3xl font-black text-copper-gradient">۴۵ تا ۶۵ میلیون تومان</div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-3">
+                        <div class="bg-titanium/75 rounded-2xl p-3.5 border border-white/10">
+                            <div class="text-[11px] text-slate-400">زمان در کارگاه</div>
+                            <div id="est-days" class="text-sm font-extrabold text-white mt-1">۳ تا ۴ روز کاری</div>
+                        </div>
+                        <div class="bg-titanium/75 rounded-2xl p-3.5 border border-white/10">
+                            <div class="text-[11px] text-slate-400">ضمانت کتبی</div>
+                            <div id="est-warranty" class="text-sm font-extrabold text-emerald-400 mt-1">۵ تا ۷ سال</div>
+                        </div>
+                    </div>
+
+                    <form id="estimator-form" class="space-y-3.5 pt-2">
+                        <input type="text" id="est-car-model" required placeholder="مدل دقیق خودرو (مثلاً: تیگو ۸ / بنز / لندکروزر)" class="w-full px-4 py-3 rounded-xl bg-titanium/85 border border-white/10 text-white text-sm focus:outline-none focus:border-copper">
+                        <div class="grid grid-cols-2 gap-3">
+                            <input type="text" id="est-cust-name" required placeholder="نام و نام خانوادگی" class="w-full px-4 py-3 rounded-xl bg-titanium/85 border border-white/10 text-white text-sm focus:outline-none focus:border-copper">
+                            <input type="tel" id="est-cust-phone" required placeholder="شماره تماس" class="w-full px-4 py-3 rounded-xl bg-titanium/85 border border-white/10 text-white text-sm focus:outline-none focus:border-copper">
+                        </div>
+                        <button type="submit" class="w-full py-4 rounded-2xl bg-copper-gradient text-titanium font-extrabold text-sm sm:text-base shadow-copper-glow transition-all hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                            <i data-lucide="send" class="w-5 h-5"></i>
+                            ارسال پیش‌فاکتور به واتساپ مجموعه
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. FILTERABLE PORTFOLIO GALLERY WITH LIGHTBOX ==================== -->
+    <section id="portfolio" class="py-20 lg:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="text-copper font-bold text-sm">پروژه‌های اجرا شده در مشهد</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">گالری نمونه‌کارهای اتوپولیش گنجعلی</h2>
+            <p class="text-slate-400 mt-3 text-sm sm:text-base">برای مشاهده جزئیات فنی هر پروژه روی تصویر آن کلیک کنید.</p>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-3 mb-10">
+            <button onclick="filterPortfolio('all')" id="pf-all" class="pf-btn px-5 py-2.5 rounded-xl text-sm font-extrabold bg-copper-gradient text-titanium shadow-copper-soft transition-all">همه</button>
+            <button onclick="filterPortfolio('wrap')" id="pf-wrap" class="pf-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-white/5 text-slate-300 border border-white/10 hover:border-copper/50 transition-all">کاور بدنه</button>
+            <button onclick="filterPortfolio('hydro')" id="pf-hydro" class="pf-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-white/5 text-slate-300 border border-white/10 hover:border-copper/50 transition-all">هیدروگرافی کابین</button>
+            <button onclick="filterPortfolio('ceramic')" id="pf-ceramic" class="pf-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-white/5 text-slate-300 border border-white/10 hover:border-copper/50 transition-all">سرامیک و احیا</button>
+        </div>
+
+        <div id="portfolio-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Rendered via JS -->
+        </div>
+    </section>
+
+    <!-- ==================== 8. LOCATION, HOURS & QUICK NAVIGATION FOOTER ==================== -->
+    <footer id="contact" class="bg-titanium-card/85 border-t border-white/10 pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-8 pb-12 border-b border-white/10">
+                <!-- Brand & Contact Info -->
+                <div class="lg:col-span-5 space-y-5">
+                    <h3 class="text-2xl font-black text-white">اتوپولیش گنجعلی <span class="text-copper">| AUTOPOLISH VIP</span></h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        مرکز تخصصی کاور محافظتی بادیفنس (PPF)، کاور رنگی، هیدروگرافی کابین و دیتیلینگ حرفه‌ای خودروهای لوکس در مشهد.
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-1">
+                        <a href="tel:09362006544" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-sm font-bold transition-colors">
+                            <i data-lucide="phone" class="w-4 h-4 text-copper"></i>
+                            <span dir="ltr">۰۹۳۶ ۲۰۰ ۶۵۴۴</span>
+                        </a>
+                        <a href="https://instagram.com/autopolish.vip" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-copper-gradient text-titanium text-sm font-extrabold transition-all">
+                            <i data-lucide="instagram" class="w-4 h-4"></i>
+                            <span dir="ltr">@autopolish.vip</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Address, Hours & Navigation -->
+                <div class="lg:col-span-7 glass-card rounded-3xl p-6 sm:p-8 border border-copper/25">
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div>
+                            <div class="text-copper-light font-bold text-xs mb-2">نشانی دقیق مجموعه</div>
+                            <p class="text-white font-semibold text-sm leading-relaxed">
+                                مشهد، وکیل‌آباد، ابتدای جاده شاندیز، دوربرگردان اول، بعد از خیابان کاج، جنب نمایندگی آرتابان موتور
+                            </p>
+                            <div class="text-copper-light font-bold text-xs mt-5 mb-2">ساعات کاری</div>
+                            <p class="text-slate-300 text-sm">شنبه تا چهارشنبه: ۸:۰۰ الی ۱۹:۰۰</p>
+                            <p class="text-slate-300 text-sm mt-0.5">پنج‌شنبه: ۸:۰۰ الی ۱۵:۰۰</p>
+                        </div>
+
+                        <div class="flex flex-col justify-between">
+                            <div class="text-copper-light font-bold text-xs mb-3">مسیریابی یک‌کلیکه به مجموعه</div>
+                            <div class="space-y-2.5">
+                                <a href="https://neshan.org/maps/search/مشهد%20جاده%20شاندیز%20کاج%20اتوپولیش%20گنجعلی" target="_blank" rel="noopener" class="block w-full text-center py-3 px-4 rounded-xl bg-copper/15 hover:bg-copper hover:text-titanium border border-copper/40 text-white text-xs font-extrabold transition-colors">
+                                    مسیریابی با نشان (Neshan)
+                                </a>
+                                <a href="https://balad.ir/search?query=مشهد+جاده+شاندیز+اتوپولیش+گنجعلی" target="_blank" rel="noopener" class="block w-full text-center py-3 px-4 rounded-xl bg-white/10 hover:bg-copper hover:text-titanium text-white text-xs font-extrabold transition-colors">
+                                    مسیریابی با بلد (Balad)
+                                </a>
+                                <a href="https://maps.google.com/?q=مشهد+وکیل+آباد+ابتدای+جاده+شاندیز+خیابان+کاج" target="_blank" rel="noopener" class="block w-full text-center py-3 px-4 rounded-xl bg-white/10 hover:bg-copper hover:text-titanium text-white text-xs font-extrabold transition-colors">
+                                    مسیریابی با گوگل‌مپ (Google Maps)
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 text-center text-xs text-slate-500">
+                © ۱۴۰۵ تمامی حقوق برای مرکز تخصصی دیتیلینگ، کاور و هیدروگرافی اتوپولیش گنجعلی محفوظ است.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Quick-Chat Button (Bottom Left) -->
+    <a href="https://wa.me/989362006544?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D9%88%D9%82%D8%AA%20%D8%A8%D8%AE%DB%8C%D8%B1.%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87%20%D8%AF%D8%B1%20%D8%A7%D8%AA%D9%88%D9%BE%D9%88%D9%84%DB%8C%D8%B4%20%DA%AF%D9%86%D8%AC%D8%B9%D9%84%DB%8C%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85." target="_blank" rel="noopener" aria-label="چت سریع واتساپ" class="fixed bottom-6 left-6 z-40 w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1EBE5D] text-white shadow-2xl flex items-center justify-center transition-transform hover:scale-110">
+        <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.984S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.109-1.344-5.141-4.5-5.297-4.703-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.625-.391.828-.391.203 0 .422.016.609.016.188 0 .453-.078.703.531.266.625.891 2.172.969 2.328.078.156.125.344.016.547-.109.203-.156.344-.313.516-.156.172-.328.391-.469.516-.156.141-.313.297-.141.594.172.297.781 1.297 1.688 2.109 1.156 1.031 2.141 1.359 2.438 1.516.297.156.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.688-.141.281.109 1.781.844 2.094 1 .313.156.516.234.594.359.078.125.078.734-.172 1.438z"/></svg>
+    </a>
+
+    <!-- ==================== LIGHTBOX MODAL ==================== -->
+    <div id="lightbox-modal" class="hidden fixed inset-0 z-50 bg-titanium/92 backdrop-blur-lg flex items-center justify-center p-4">
+        <div class="glass-card rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl border border-copper/35 relative">
+            <button onclick="closeLightbox()" aria-label="بستن" class="absolute top-4 left-4 z-10 w-10 h-10 rounded-full bg-titanium/85 hover:bg-copper hover:text-titanium text-white flex items-center justify-center font-bold transition-colors">✕</button>
+            <img id="lb-img" src="" alt="" class="w-full h-[260px] sm:h-[420px] object-cover">
+            <div class="p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <span id="lb-tag" class="inline-block px-3 py-1 rounded-full bg-copper/20 text-copper-light text-xs font-extrabold mb-2"></span>
+                    <h3 id="lb-title" class="text-xl font-black text-white"></h3>
+                    <p id="lb-specs" class="text-xs sm:text-sm text-slate-400 mt-1"></p>
+                </div>
+                <a href="#estimator" onclick="closeLightbox()" class="px-5 py-3 rounded-xl bg-copper-gradient text-titanium font-extrabold text-xs sm:text-sm text-center shrink-0">
+                    محاسبه هزینه مشابه
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        lucide.createIcons();
+        const WA_NUMBER = '989362006544';
+
+        // 1. Mobile Menu
+        const mBtn = document.getElementById('mobile-menu-btn');
+        const mMenu = document.getElementById('mobile-menu');
+        mBtn.addEventListener('click', () => mMenu.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mMenu.classList.add('hidden')));
+
+        // 2. Scroll Reveal
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('active'); });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // 3. Interactive Wrap & Hydrographics Studio
+        const studioData = {
+            wrap: [
+                {
+                    id: 'satin-black', name: 'مشکی مات ساتن (Satin Black)', code: 'AP-WR-01',
+                    desc: 'فینیش ابریشمی فوق‌العاده جذاب با انعکاس کنترل‌شده خطوط بدنه و مقاومت بالا در برابر خط‌وخش.',
+                    spec: '۱۵۰ میکرون Cast', durability: '۵ تا ۷ سال',
+                    swatchBg: 'linear-gradient(135deg, #1f242d 0%, #090b0e 100%)',
+                    surfaceStyle: 'background: linear-gradient(135deg, #272c38 0%, #0b0d12 55%, #1c2029 100%);',
+                    surfaceClass: ''
+                },
+                {
+                    id: 'nardo-grey', name: 'خاکستری ناردو (Nardo Grey)', code: 'AP-WR-02',
+                    desc: 'رنگ محبوب خودروهای اسپرت آلمانی با درخشش عمیق و جلوه‌ای مدرن و چشمگیر در نور روز و شب.',
+                    spec: '۱۴۵ میکرون Gloss', durability: '۵ تا ۷ سال',
+                    swatchBg: 'linear-gradient(135deg, #9ca3af 0%, #4b5563 100%)',
+                    surfaceStyle: 'background: linear-gradient(135deg, #9ca3af 0%, #6b7280 50%, #374151 100%);',
+                    surfaceClass: ''
+                },
+                {
+                    id: 'emerald-metallic', name: 'سبز زمردی متالیک (Emerald Metallic)', code: 'AP-WR-03',
+                    desc: 'رنگ خاص و اشرافی با ذرات متالیک ریز که زیر نور آفتاب عمق بی‌نظیری به بدنه می‌دهد.',
+                    spec: '۱۵۵ میکرون Metallic', durability: '۶ سال',
+                    swatchBg: 'linear-gradient(135deg, #10b981 0%, #064e3b 100%)',
+                    surfaceStyle: 'background: linear-gradient(135deg, #059669 0%, #065f46 48%, #022c22 100%);',
+                    surfaceClass: ''
+                },
+                {
+                    id: 'forged-copper', name: 'مسی فورج (Forged Copper)', code: 'AP-WR-04',
+                    desc: 'ترکیب خیره‌کننده نارنجی مسی و طلایی تیره؛ انتخابی منحصربه‌فرد برای خودروهای اسپرت و لوکس.',
+                    spec: '۱۵۵ میکرون Satin', durability: '۵ تا ۶ سال',
+                    swatchBg: 'linear-gradient(135deg, #f59e0b 0%, #9a3412 100%)',
+                    surfaceStyle: 'background: linear-gradient(135deg, #f59e0b 0%, #c2410c 52%, #431407 100%);',
+                    surfaceClass: ''
+                },
+                {
+                    id: 'midnight-chameleon', name: 'آبی نیمه‌شب آفتاب‌پرست (Chameleon Blue)', code: 'AP-WR-05',
+                    desc: 'تغییر طیف رنگی از آبی عمیق به بنفش و فیروزه‌ای در زوایای مختلف نور.',
+                    spec: '۱۶۰ میکرون Flip', durability: '۵ سال',
+                    swatchBg: 'linear-gradient(135deg, #2563eb 0%, #4c1d95 100%)',
+                    surfaceStyle: 'background: linear-gradient(135deg, #1d4ed8 0%, #312e81 45%, #581c87 100%);',
+                    surfaceClass: ''
+                }
+            ],
+            hydro: [
+                {
+                    id: 'twill-carbon', name: 'فیبر کربن جناغی (Twill Carbon)', code: 'AP-HY-01',
+                    desc: 'بافت کلاسیک و اسپرت فیبر کربن با عمق سه‌بعدی و پوشش کیلر براق ضدخش خودرویی.',
+                    spec: 'هیدروگرافی + کیلر ۲K', durability: 'ماندگاری دائمی',
+                    swatchBg: 'linear-gradient(135deg, #27272a 0%, #09090b 100%)',
+                    surfaceStyle: '',
+                    surfaceClass: 'tex-twill-carbon'
+                },
+                {
+                    id: 'forged-carbon', name: 'کربن فورج شده (Forged Carbon)', code: 'AP-HY-02',
+                    desc: 'طرح مدرن و کمیاب خودروهای سوپراسپرت (لامبورگینی) برای کنسول، فرمان و تریم درب‌ها.',
+                    spec: 'هیدروگرافی + کیلر مات/براق', durability: 'ماندگاری دائمی',
+                    swatchBg: 'linear-gradient(135deg, #3f3f46 0%, #18181b 100%)',
+                    surfaceStyle: '',
+                    surfaceClass: 'tex-forged-carbon'
+                },
+                {
+                    id: 'walnut-wood', name: 'طرح چوب گردو لوکس (Luxury Walnut)', code: 'AP-HY-03',
+                    desc: 'بازسازی و ارتقای تریم داخلی با طرح چوب گردوی اصیل و جلای شیشه‌ای کلاسیک.',
+                    spec: 'هیدروگرافی + کیلر UV', durability: 'ماندگاری دائمی',
+                    swatchBg: 'linear-gradient(135deg, #78350f 0%, #451a03 100%)',
+                    surfaceStyle: '',
+                    surfaceClass: 'tex-walnut-wood'
+                },
+                {
+                    id: 'brushed-titanium', name: 'تیتانیوم برس‌خورده (Brushed Titanium)', code: 'AP-HY-04',
+                    desc: 'بافت فلزی مینیمال و مدرن با جلوه صنعتی دقیق، ایده‌آل برای کابین‌های مدرن.',
+                    spec: 'هیدروگرافی + کیلر ساتن', durability: 'ماندگاری دائمی',
+                    swatchBg: 'linear-gradient(135deg, #64748b 0%, #1e293b 100%)',
+                    surfaceStyle: '',
+                    surfaceClass: 'tex-brushed-titanium'
+                }
+            ]
+        };
+
+        let currentStudioTab = 'wrap';
+        let currentSwatch = studioData.wrap[0];
+
+        function renderStudioSwatches() {
+            const list = document.getElementById('swatch-list');
+            const items = studioData[currentStudioTab];
+            document.getElementById('studio-swatch-title').textContent = currentStudioTab === 'wrap'
+                ? 'انتخاب رنگ و فینیش کاور بدنه:'
+                : 'انتخاب بافت هیدروگرافی تریم کابین:';
+
+            list.innerHTML = items.map((item, idx) => {
+                const isActive = item.id === currentSwatch.id;
+                return `
+                    <button type="button" onclick="selectSwatch(${idx})" class="w-full p-3.5 rounded-2xl border ${isActive ? 'border-copper bg-copper/15' : 'border-white/10 bg-white/5 hover:border-copper/45'} flex items-center gap-3.5 text-right transition-all">
+                        <span class="w-10 h-10 rounded-xl border border-white/25 shrink-0 shadow-md" style="background: ${item.swatchBg};"></span>
+                        <div class="flex-1 min-w-0">
+                            <div class="text-sm font-extrabold text-white truncate">${item.name}</div>
+                            <div class="text-[11px] text-slate-400 mt-0.5">${item.spec}</div>
+                        </div>
+                        ${isActive ? '<span class="text-copper font-black text-sm">✓</span>' : ''}
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function updateStudioPreview() {
+            const surface = document.getElementById('studio-preview-surface');
+            surface.className = 'relative h-60 sm:h-72 flex flex-col justify-between p-6 transition-all duration-500 ' + currentSwatch.surfaceClass;
+            surface.setAttribute('style', currentSwatch.surfaceStyle);
+            document.getElementById('studio-badge').textContent = currentStudioTab === 'wrap' ? 'کاور بدنه لوکس' : 'هیدروگرافی تریم کابین';
+            document.getElementById('studio-code').textContent = currentSwatch.code;
+            document.getElementById('studio-name').textContent = currentSwatch.name;
+            document.getElementById('studio-desc').textContent = currentSwatch.desc;
+            document.getElementById('studio-spec').textContent = currentSwatch.spec;
+            document.getElementById('studio-durability').textContent = currentSwatch.durability;
+        }
+
+        function switchStudioTab(tab) {
+            currentStudioTab = tab;
+            currentSwatch = studioData[tab][0];
+            document.querySelectorAll('.st-tab').forEach(b => {
+                b.className = 'st-tab px-6 py-3 rounded-2xl text-sm font-bold bg-white/5 text-slate-300 border border-white/10 hover:border-copper/50 transition-all';
+            });
+            document.getElementById('st-tab-' + tab).className = 'st-tab px-6 py-3 rounded-2xl text-sm font-extrabold bg-copper-gradient text-titanium shadow-copper-soft transition-all';
+            renderStudioSwatches();
+            updateStudioPreview();
+        }
+
+        function selectSwatch(idx) {
+            currentSwatch = studioData[currentStudioTab][idx];
+            renderStudioSwatches();
+            updateStudioPreview();
+        }
+
+        function inquireStudioWhatsApp() {
+            const catLabel = currentStudioTab === 'wrap' ? 'کاور بدنه' : 'هیدروگرافی کابین';
+            const msg = `سلام، وقت بخیر 🌹\nاز استودیو آنلاین وب‌سایت اتوپولیش گنجعلی پیام می‌دهم:\n\n🎨 دسته: ${catLabel}\n✨ طرح انتخابی: ${currentSwatch.name} (${currentSwatch.code})\n\nلطفاً هزینه و زمان اجرا برای خودروی بنده را راهنمایی بفرمایید.`;
+            window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+        }
+        renderStudioSwatches();
+        updateStudioPreview();
+
+        // 4. Before / After Interactive Slider
+        const slider = document.getElementById('ba-slider');
+        const afterWrap = document.getElementById('ba-after-wrap');
+        const handle = document.getElementById('ba-handle');
+        let dragging = false;
+
+        function setSlider(pct) {
+            const clamped = Math.max(5, Math.min(95, pct));
+            handle.style.left = clamped + '%';
+            afterWrap.style.clipPath = `inset(0 0 0 ${clamped}%)`;
+        }
+        function moveSlider(clientX) {
+            const rect = slider.getBoundingClientRect();
+            setSlider(((clientX - rect.left) / rect.width) * 100);
+        }
+        slider.addEventListener('mousedown', e => { dragging = true; moveSlider(e.clientX); });
+        window.addEventListener('mousemove', e => { if (dragging) moveSlider(e.clientX); });
+        window.addEventListener('mouseup', () => { dragging = false; });
+        slider.addEventListener('touchstart', e => { dragging = true; moveSlider(e.touches[0].clientX); }, { passive: true });
+        window.addEventListener('touchmove', e => { if (dragging) moveSlider(e.touches[0].clientX); }, { passive: true });
+        window.addEventListener('touchend', () => { dragging = false; });
+
+        // 5. Smart Cost & Time Estimator
+        const vehMap = {
+            sedan: { label: 'سدان / کوپه', mult: 1.0 },
+            crossover: { label: 'کراس‌اوور', mult: 1.2 },
+            suv: { label: 'شاسی‌بلند لوکس', mult: 1.4 }
+        };
+        const estCatalog = {
+            ppf: { label: 'بادیفنس شفاف PPF', min: 45, max: 65, days: 4, warranty: '۵ تا ۷ سال' },
+            wrap: { label: 'کاور رنگی کامل', min: 35, max: 52, days: 4, warranty: '۵ سال' },
+            hydro: { label: 'هیدروگرافی تریم داخلی', min: 4, max: 9, days: 2, warranty: 'ضمانت کیلر UV' },
+            ceramic: { label: 'سرامیک بدنه', min: 12, max: 18, days: 2, warranty: '۳ تا ۵ سال' },
+            polish: { label: 'احیای رنگ و پولیش', min: 5, max: 7.5, days: 1, warranty: 'تضمین رفع هولوگرام' },
+            pdr: { label: 'صافکاری و نقاشی', min: 3, max: 8, days: 2, warranty: 'تضمین فابریک' }
+        };
+
+        let activeVeh = 'sedan';
+        const selectedEst = new Set(['ppf']);
+
+        function toFa(n) {
+            return Number(n.toFixed(1)).toLocaleString('fa-IR');
+        }
+
+        function updateEstimator() {
+            const countEl = document.getElementById('est-count');
+            const priceEl = document.getElementById('est-price');
+            const daysEl = document.getElementById('est-days');
+            const warEl = document.getElementById('est-warranty');
+
+            if (selectedEst.size === 0) {
+                countEl.textContent = '۰ خدمت';
+                priceEl.textContent = 'حداقل یک خدمت انتخاب کنید';
+                daysEl.textContent = '—';
+                warEl.textContent = '—';
+                return;
+            }
+
+            const mult = vehMap[activeVeh].mult;
+            let minP = 0, maxP = 0, totalDays = 0;
+            selectedEst.forEach(k => {
+                minP += estCatalog[k].min * mult;
+                maxP += estCatalog[k].max * mult;
+                totalDays += estCatalog[k].days;
+            });
+
+            countEl.textContent = `${selectedEst.size.toLocaleString('fa-IR')} خدمت`;
+            priceEl.textContent = `${toFa(minP)} تا ${toFa(maxP)} میلیون تومان`;
+            daysEl.textContent = totalDays === 1 ? '۱ روز کاری' : `${Math.max(1, totalDays - 1).toLocaleString('fa-IR')} تا ${totalDays.toLocaleString('fa-IR')} روز کاری`;
+            warEl.textContent = selectedEst.has('ppf') || selectedEst.has('wrap') ? '۵ تا ۷ سال کتبی' : 'ضمانت‌نامه رسمی';
+        }
+
+        function selectVehicle(key) {
+            activeVeh = key;
+            document.querySelectorAll('.veh-btn').forEach(b => {
+                b.className = 'veh-btn py-4 px-4 rounded-2xl border border-white/10 bg-white/5 text-slate-300 font-bold text-sm hover:border-copper/50 transition-all';
+            });
+            document.getElementById('veh-' + key).className = 'veh-btn py-4 px-4 rounded-2xl border-2 border-copper bg-copper/15 text-white font-extrabold text-sm transition-all';
+            updateEstimator();
+        }
+
+        function toggleEstService(key) {
+            const btn = document.getElementById('esrv-' + key);
+            const dot = btn.querySelector('.esrv-dot');
+            if (selectedEst.has(key)) {
+                selectedEst.delete(key);
+                btn.className = 'esrv-btn p-4 rounded-2xl border border-white/10 bg-white/5 text-right hover:border-copper/50 transition-all flex items-center justify-between';
+                dot.className = 'esrv-dot w-6 h-6 rounded-full border border-white/25 text-transparent flex items-center justify-center text-xs font-black';
+            } else {
+                selectedEst.add(key);
+                btn.className = 'esrv-btn p-4 rounded-2xl border-2 border-copper bg-copper/15 text-right transition-all flex items-center justify-between';
+                dot.className = 'esrv-dot w-6 h-6 rounded-full bg-copper text-titanium flex items-center justify-center text-xs font-black';
+            }
+            updateEstimator();
+        }
+
+        document.getElementById('estimator-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            if (selectedEst.size === 0) return;
+            const car = document.getElementById('est-car-model').value.trim();
+            const name = document.getElementById('est-cust-name').value.trim();
+            const phone = document.getElementById('est-cust-phone').value.trim();
+            const srvList = Array.from(selectedEst).map(k => estCatalog[k].label).join(' + ');
+            const price = document.getElementById('est-price').textContent;
+
+            const msg = `سلام، وقت بخیر 🌹\nپیش‌فاکتور آنلاین از وب‌سایت اتوپولیش گنجعلی:\n\n👤 نام: ${name}\n📞 تماس: ${phone}\n🚗 خودرو: ${car} (${vehMap[activeVeh].label})\n✨ خدمات انتخابی: ${srvList}\n💰 برآورد تقریبی: ${price}\n\nلطفاً برای هماهنگی وقت بازدید راهنمایی بفرمایید.`;
+            window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+            this.reset();
+        });
+        updateEstimator();
+
+        // 6. Filterable Portfolio Gallery + Lightbox
+        const portfolioItems = [
+            {
+                id: 0, cat: 'wrap', tag: 'کاور بدنه',
+                title: 'کاور مشکی مات ساتن مرسدس بنز',
+                specs: 'اجرای کامل بدنه با رول Cast آلمانی • لبه‌گیری مخفی • ضمانت ۵ ساله',
+                img: 'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=900&q=85'
+            },
+            {
+                id: 1, cat: 'ceramic', tag: 'سرامیک و احیا',
+                title: 'احیای رنگ ۳ مرحله‌ای و سرامیک پورشه',
+                specs: 'رفع ۹۵٪ خط‌وخش و هولوگرام + اجرای ۲ لایه نانو سرامیک ۹H',
+                img: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85'
+            },
+            {
+                id: 2, cat: 'hydro', tag: 'هیدروگرافی کابین',
+                title: 'هیدروگرافی فیبر کربن تریم داخلی',
+                specs: 'اجرای بافت کربن جناغی روی کنسول میانی و رودری‌ها + کیلر ۲K ضدخش',
+                img: 'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=900&q=85'
+            },
+            {
+                id: 3, cat: 'wrap', tag: 'کاور بدنه',
+                title: 'بادیفنس شفاف PPF بی‌ام‌و سری ۴',
+                specs: 'کاور محافظتی خودترمیم کامل جلو و بدنه • ضخامت ۲۰۰ میکرون',
+                img: 'https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=900&q=85'
+            },
+            {
+                id: 4, cat: 'ceramic', tag: 'سرامیک و احیا',
+                title: 'نانو سرامیک بدنه و رینگ آئودی',
+                specs: 'آبگریزی فوق‌العاده بدنه و محافظت حرارتی رینگ‌های اسپرت',
+                img: 'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=900&q=85'
+            },
+            {
+                id: 5, cat: 'hydro', tag: 'هیدروگرافی کابین',
+                title: 'بازسازی تریم چوب گردو و کربن فورج',
+                specs: 'ترمیم قطعات آسیب‌دیده کابین و اجرای هیدروگرافی با جلای کارخانه‌ای',
+                img: 'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=85'
+            }
+        ];
+
+        function renderPortfolio(cat = 'all') {
+            const grid = document.getElementById('portfolio-grid');
+            const list = cat === 'all' ? portfolioItems : portfolioItems.filter(i => i.cat === cat);
+            grid.innerHTML = list.map(item => `
+                <div onclick="openLightbox(${item.id})" class="group cursor-pointer relative rounded-3xl overflow-hidden border border-white/10 hover:border-copper/60 shadow-stealth h-72 transition-all duration-300">
+                    <img src="${item.img}" onerror="this.onerror=null;this.src='https://placehold.co/900x600/12151C/F59E0B?text=AUTOPOLISH';" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-titanium via-titanium/35 to-transparent"></div>
+                    <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-copper/90 text-titanium text-[11px] font-extrabold">${item.tag}</span>
+                    <div class="absolute bottom-5 inset-x-5">
+                        <h3 class="text-lg font-black text-white">${item.title}</h3>
+                        <p class="text-xs text-slate-300 mt-1 line-clamp-2">${item.specs}</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function filterPortfolio(cat) {
+            document.querySelectorAll('.pf-btn').forEach(b => {
+                b.className = 'pf-btn px-5 py-2.5 rounded-xl text-sm font-bold bg-white/5 text-slate-300 border border-white/10 hover:border-copper/50 transition-all';
+            });
+            document.getElementById('pf-' + cat).className = 'pf-btn px-5 py-2.5 rounded-xl text-sm font-extrabold bg-copper-gradient text-titanium shadow-copper-soft transition-all';
+            renderPortfolio(cat);
+        }
+
+        function openLightbox(id) {
+            const item = portfolioItems.find(i => i.id === id);
+            if (!item) return;
+            document.getElementById('lb-img').src = item.img;
+            document.getElementById('lb-tag').textContent = item.tag;
+            document.getElementById('lb-title').textContent = item.title;
+            document.getElementById('lb-specs').textContent = item.specs;
+            document.getElementById('lightbox-modal').classList.remove('hidden');
+        }
+        function closeLightbox() {
+            document.getElementById('lightbox-modal').classList.add('hidden');
+        }
+        renderPortfolio('all');
+    </script>
+</body>
+</html>
