@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سالن زیبایی پوپر | Pouper Luxury • بلوار سجاد مشهد</title>
+    <meta name="description" content="سالن زیبایی پوپر (Pouper Luxury) در بلوار سجاد مشهد، بهارستان ۱۸، نیلوفر ۱۶. میکاپ و عروس VIP، رنگ و لایت، ناخن و پدیکور اسپا، مژه، ابرو و فیشال تخصصی.">
+
+    <!-- Google Fonts: Vazirmatn & Cormorant Garamond / Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Playfair+Display:wght@500;600;700&family=Vazirmatn:wght@200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'sans-serif'],
+                        serif: ['Cormorant Garamond', 'Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        alabaster: '#FAF8F5',
+                        champagne: {
+                            bg: '#EFE9E1',
+                            DEFAULT: '#C6A27E',
+                            dark: '#A98460',
+                            light: '#DFC5AA',
+                        },
+                        taupe: {
+                            DEFAULT: '#B89685',
+                            dark: '#967463',
+                        },
+                        espresso: {
+                            DEFAULT: '#1E1B18',
+                            soft: '#2C2723',
+                        }
+                    },
+                    boxShadow: {
+                        'editorial': '0 24px 60px -18px rgba(30, 27, 24, 0.09)',
+                        'taupe': '0 14px 36px -10px rgba(184, 150, 133, 0.42)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background-color: #FAF8F5;
+            color: #1E1B18;
+            overflow-x: hidden;
+        }
+
+        /* Refined Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF8F5;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C6A27E;
+            border-radius: 9999px;
+        }
+
+        /* Glassmorphism Header */
+        .glass-header {
+            background: rgba(250, 248, 245, 0.84);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-bottom: 1px solid rgba(198, 162, 126, 0.22);
+        }
+
+        /* Floating Selection Bar */
+        .glass-bar {
+            background: rgba(30, 27, 24, 0.94);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(198, 162, 126, 0.35);
+        }
+
+        /* Editorial Arch & Pill Shapes */
+        .editorial-arch {
+            border-radius: 220px 220px 24px 24px;
+        }
+
+        /* Scroll Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: all 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="pb-24 antialiased selection:bg-champagne/25 selection:text-espresso">
+
+    <!-- ==================== 1. STICKY MINIMALIST HEADER ==================== -->
+    <header class="fixed top-0 inset-x-0 z-50 glass-header transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Mark -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-full bg-espresso text-champagne-light flex items-center justify-center border border-champagne/50 group-hover:scale-105 transition-transform">
+                        <span class="font-serif text-xl font-semibold tracking-wider">P</span>
+                    </div>
+                    <div class="leading-tight">
+                        <div class="flex items-center gap-2">
+                            <span class="font-serif text-base sm:text-lg font-bold tracking-[0.18em] text-espresso uppercase">POUPER LUXURY</span>
+                            <span class="hidden sm:inline text-champagne font-light">|</span>
+                            <span class="hidden sm:inline text-sm font-bold text-espresso/85">سالن زیبایی پوپر</span>
+                        </div>
+                        <div class="text-[10px] text-taupe-dark font-medium mt-0.5">بلوار سجاد، بهارستان ۱۸ • مشهد</div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-espresso/80">
+                    <a href="#services" class="hover:text-champagne-dark transition-colors">لاین‌های زیبایی</a>
+                    <a href="#bridal" class="hover:text-champagne-dark transition-colors">پکیج عروس</a>
+                    <a href="#lookbook" class="hover:text-champagne-dark transition-colors">گالری ژورنالی</a>
+                    <a href="#booking" class="hover:text-champagne-dark transition-colors">رزرو نوبت</a>
+                </nav>
+
+                <!-- Quick WhatsApp Booking Button -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="https://wa.me/989151011707?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D9%88%D9%82%D8%AA%20%D8%A8%D8%AE%DB%8C%D8%B1.%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%B1%D8%B2%D8%B1%D9%88%20%D9%86%D9%88%D8%A8%D8%AA%20%D8%AF%D8%B1%20%D8%B3%D8%A7%D9%84%D9%86%20%D8%B2%DB%8C%D8%A8%D8%A7%DB%8C%DB%8C%20%D9%BE%D9%88%D9%BE%D8%B1%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85." target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-espresso hover:bg-espresso-soft text-alabaster text-xs sm:text-sm font-semibold shadow-editorial transition-all hover:-translate-y-0.5">
+                        <i data-lucide="message-circle" class="w-4 h-4 text-champagne-light"></i>
+                        رزرو سریع واتساپ
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Toggle -->
+                <button id="mobile-menu-btn" aria-label="منو" class="lg:hidden p-2.5 rounded-full bg-champagne-bg text-espresso hover:bg-champagne/30 transition-colors">
+                    <i data-lucide="menu" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-alabaster border-t border-champagne/25 px-4 pt-3 pb-5 space-y-1.5 shadow-xl">
+            <a href="#services" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-medium text-espresso hover:bg-champagne-bg">لاین‌های زیبایی</a>
+            <a href="#bridal" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-medium text-espresso hover:bg-champagne-bg">پکیج عروس</a>
+            <a href="#lookbook" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-medium text-espresso hover:bg-champagne-bg">گالری ژورنالی</a>
+            <a href="#booking" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-medium text-espresso hover:bg-champagne-bg">رزرو نوبت</a>
+            <div class="pt-2">
+                <a href="https://wa.me/989151011707" target="_blank" rel="noopener" class="mobile-link block w-full text-center py-3 rounded-full bg-espresso text-champagne-light text-sm font-bold">
+                    رزرو سریع واتساپ
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 2. EDITORIAL HERO SECTION ==================== -->
+    <section class="relative pt-28 pb-16 lg:pt-36 lg:pb-24 overflow-hidden">
+        <!-- Subtle Organic Background Accent -->
+        <div class="absolute top-20 -left-32 w-96 h-96 rounded-full bg-champagne-bg blur-[90px] opacity-80 pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                <!-- Editorial Copy -->
+                <div class="lg:col-span-6 space-y-7">
+                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-champagne-bg/90 border border-champagne/35 text-espresso/85 text-xs font-semibold">
+                        <span class="w-1.5 h-1.5 rounded-full bg-champagne-dark"></span>
+                        بلوار سجاد، بهارستان ۱۸ • مشهد
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl lg:text-[52px] font-black text-espresso leading-[1.28] tracking-tight">
+                        ظرافتِ بی‌تکلف؛<br>
+                        تجربه‌ای متفاوت از <span class="text-champagne-dark">زیبایی لوکس</span>
+                    </h1>
+
+                    <p class="text-espresso/70 text-base sm:text-lg leading-relaxed max-w-xl font-light">
+                        در بوتیک‌سالن <strong>پوپر لاکچری</strong>، هر جزئیات با الهام از استایل مینیمال پاریسی، متریال اورجینال اروپایی و آرامش کامل طراحی شده است تا زیبایی اصیل شما بدرخشد.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <a href="#services" class="px-7 py-4 rounded-full bg-espresso hover:bg-espresso-soft text-alabaster font-bold text-sm shadow-editorial transition-all hover:-translate-y-0.5">
+                            مشاهده منوی خدمات و رزرو
+                        </a>
+                        <a href="#bridal" class="px-7 py-4 rounded-full bg-transparent hover:bg-champagne-bg border border-espresso/25 text-espresso font-bold text-sm transition-all">
+                            مشاوره عروس VIP
+                        </a>
+                    </div>
+
+                    <!-- Minimalist Signature Line -->
+                    <div class="pt-6 border-t border-champagne/30 flex items-center gap-6 text-xs text-espresso/65">
+                        <div><strong class="text-espresso font-extrabold block text-sm">متریال اورجینال</strong>برندهای لوکس اروپا</div>
+                        <div class="h-7 w-[1px] bg-champagne/35"></div>
+                        <div><strong class="text-espresso font-extrabold block text-sm">سوئیت اختصاصی</strong>پذیرش با وقت قبلی</div>
+                        <div class="h-7 w-[1px] bg-champagne/35"></div>
+                        <div><strong class="text-espresso font-extrabold block text-sm">مشاوره شخصی</strong>پیش از هر اجرا</div>
+                    </div>
+                </div>
+
+                <!-- High-Fashion Minimalist Photography -->
+                <div class="lg:col-span-6 relative flex justify-center lg:justify-end">
+                    <div class="relative w-full max-w-md lg:max-w-lg">
+                        <!-- Thin Champagne Arch Border -->
+                        <div class="absolute -inset-3 editorial-arch border border-champagne/45 pointer-events-none"></div>
+
+                        <div class="relative editorial-arch overflow-hidden shadow-editorial bg-champagne-bg">
+                            <img
+                                src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=950&q=85"
+                                onerror="this.onerror=null;this.src='https://placehold.co/950x1150/EFE9E1/1E1B18?text=POUPER+LUXURY';"
+                                alt="زیبایی مینیمال و لوکس در سالن زیبایی پوپر مشهد"
+                                class="w-full h-[420px] sm:h-[530px] object-cover"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-espresso/55 via-transparent to-transparent"></div>
+                            <div class="absolute bottom-6 inset-x-6 flex items-end justify-between text-white">
+                                <div>
+                                    <div class="font-serif text-xs tracking-[0.3em] text-champagne-light uppercase">POUPER LUXURY</div>
+                                    <div class="text-xs font-medium text-alabaster/90 mt-1">میکاپ • رنگ و لایت • اسپا</div>
+                                </div>
+                                <span class="px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-[11px] font-semibold">
+                                    بلوار سجاد
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. INTERACTIVE BEAUTY LINES MENU ==================== -->
+    <section id="services" class="py-20 lg:py-28 bg-champagne-bg/45 border-y border-champagne/20 reveal">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="font-serif text-xs tracking-[0.28em] text-taupe-dark uppercase block mb-2">CURATED SERVICES</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-espresso">منوی تعاملی لاین‌های زیبایی</h2>
+                <p class="text-espresso/70 mt-3 text-sm sm:text-base font-light">خدمات دلخواه خود را انتخاب کنید تا به لیست رزرو شما اضافه شده و یکجا به واتساپ سالن ارسال شود.</p>
+            </div>
+
+            <!-- Category Tabs -->
+            <div class="flex flex-wrap justify-center gap-2.5 mb-12">
+                <button type="button" onclick="switchCategory('bridal')" id="cat-bridal" class="cat-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-espresso text-alabaster shadow-sm transition-all">
+                    میکاپ و عروس VIP
+                </button>
+                <button type="button" onclick="switchCategory('hair')" id="cat-hair" class="cat-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-alabaster text-espresso/75 border border-champagne/35 hover:border-espresso/40 transition-all">
+                    رنگ، لایت و تراپی مو
+                </button>
+                <button type="button" onclick="switchCategory('nail')" id="cat-nail" class="cat-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-alabaster text-espresso/75 border border-champagne/35 hover:border-espresso/40 transition-all">
+                    ناخن و پدیکور اسپا
+                </button>
+                <button type="button" onclick="switchCategory('skin')" id="cat-skin" class="cat-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-alabaster text-espresso/75 border border-champagne/35 hover:border-espresso/40 transition-all">
+                    مژه، ابرو و فیشال
+                </button>
+            </div>
+
+            <!-- Interactive Service Cards Grid -->
+            <div id="services-container" class="grid md:grid-cols-2 gap-5">
+                <!-- Rendered via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. EXCLUSIVE BRIDAL LOUNGE BANNER ==================== -->
+    <section id="bridal" class="py-20 lg:py-28 bg-espresso text-alabaster relative overflow-hidden reveal">
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-champagne/15 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="font-serif text-xs tracking-[0.3em] text-champagne-light uppercase block">PRIVATE BRIDAL LOUNGE</span>
+                    <h2 class="text-3xl sm:text-4xl lg:text-[42px] font-black text-white leading-snug">
+                        بخش ویژه <span class="text-champagne-light">عروس VIP</span> پوپر لاکچری
+                    </h2>
+                    <p class="text-alabaster/75 text-sm sm:text-base leading-relaxed max-w-2xl font-light">
+                        روز مراسم شما شایسته آرامش مطلق و ظرافتی ماندگار است. در سوئیت اختصاصی عروس پوپر، از جلسه مشاوره و تست اولیه تا اجرای میکاپ‌های لایت اروپایی و شینیون‌های ژورنالی، همه‌چیز منحصراً برای شما طراحی می‌شود.
+                    </p>
+
+                    <div class="grid sm:grid-cols-3 gap-4 pt-2">
+                        <div class="bg-espresso-soft/90 rounded-2xl p-4 border border-champagne/25">
+                            <i data-lucide="crown" class="w-5 h-5 text-champagne-light mb-2"></i>
+                            <div class="text-sm font-bold text-white">سوئیت اختصاصی عروس</div>
+                            <div class="text-xs text-alabaster/60 mt-1">فضای آرام و خصوصی روز مراسم</div>
+                        </div>
+                        <div class="bg-espresso-soft/90 rounded-2xl p-4 border border-champagne/25">
+                            <i data-lucide="sparkles" class="w-5 h-5 text-champagne-light mb-2"></i>
+                            <div class="text-sm font-bold text-white">جلسه مشاوره اختصاصی</div>
+                            <div class="text-xs text-alabaster/60 mt-1">هماهنگی کامل با لباس و فرم چهره</div>
+                        </div>
+                        <div class="bg-espresso-soft/90 rounded-2xl p-4 border border-champagne/25">
+                            <i data-lucide="heart" class="w-5 h-5 text-champagne-light mb-2"></i>
+                            <div class="text-sm font-bold text-white">استایلینگ شخصی‌سازی‌شده</div>
+                            <div class="text-xs text-alabaster/60 mt-1">میکاپ ضدآب با متریال لوکس اروپا</div>
+                        </div>
+                    </div>
+
+                    <div class="pt-3">
+                        <a href="https://wa.me/989151011707?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D9%88%D9%82%D8%AA%20%D8%A8%D8%AE%DB%8C%D8%B1%20%F0%9F%8C%B9%0A%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87%20%D8%B9%D8%B1%D9%88%D8%B3%20VIP%20%D8%AF%D8%B1%20%D8%B3%D8%A7%D9%84%D9%86%20%D8%B2%DB%8C%D8%A8%D8%A7%DB%8C%DB%8C%20%D9%BE%D9%88%D9%BE%D8%B1%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85." target="_blank" rel="noopener" class="inline-flex items-center gap-2.5 px-8 py-4 rounded-full bg-champagne hover:bg-champagne-light text-espresso font-extrabold text-sm shadow-taupe transition-all hover:-translate-y-0.5">
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                            درخواست مشاوره عروس در واتساپ
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5">
+                    <div class="rounded-[2rem] overflow-hidden border border-champagne/35 shadow-2xl">
+                        <img
+                            src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85"
+                            onerror="this.onerror=null;this.src='https://placehold.co/900x1000/2C2723/C6A27E?text=BRIDAL+LOUNGE';"
+                            alt="میکاپ و شینیون عروس VIP در سالن زیبایی پوپر"
+                            class="w-full h-[360px] sm:h-[430px] object-cover"
+                        >
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. EDITORIAL LOOKBOOK GALLERY ==================== -->
+    <section id="lookbook" class="py-20 lg:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+            <div>
+                <span class="font-serif text-xs tracking-[0.28em] text-taupe-dark uppercase block mb-2">LOOKBOOK</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-espresso">گالری ژورنالی پوپر</h2>
+            </div>
+
+            <!-- Filter Pills -->
+            <div class="flex flex-wrap gap-2">
+                <button onclick="filterGallery('all')" id="gal-all" class="gal-pill px-4 py-2 rounded-full text-xs font-bold bg-espresso text-alabaster transition-all">همه</button>
+                <button onclick="filterGallery('makeup')" id="gal-makeup" class="gal-pill px-4 py-2 rounded-full text-xs font-medium bg-champagne-bg text-espresso/80 hover:bg-champagne/30 transition-all">میکاپ و عروس</button>
+                <button onclick="filterGallery('hair')" id="gal-hair" class="gal-pill px-4 py-2 rounded-full text-xs font-medium bg-champagne-bg text-espresso/80 hover:bg-champagne/30 transition-all">رنگ و مو</button>
+                <button onclick="filterGallery('nail')" id="gal-nail" class="gal-pill px-4 py-2 rounded-full text-xs font-medium bg-champagne-bg text-espresso/80 hover:bg-champagne/30 transition-all">ناخن مینیمال</button>
+            </div>
+        </div>
+
+        <div id="lookbook-grid" class="grid grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+            <!-- Rendered via JS -->
+        </div>
+    </section>
+
+    <!-- ==================== 6. THE POUPER STANDARD ==================== -->
+    <section class="py-20 bg-champagne-bg/45 border-y border-champagne/20 reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="font-serif text-xs tracking-[0.28em] text-taupe-dark uppercase block mb-2">THE POUPER STANDARD</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-espresso">چرا پوپر لاکچری؟</h2>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-alabaster rounded-3xl p-7 border border-champagne/25 hover:border-champagne transition-colors">
+                    <span class="font-serif text-3xl font-semibold text-champagne">01</span>
+                    <h3 class="text-lg font-extrabold text-espresso mt-4 mb-2">متریال اورجینال اروپایی</h3>
+                    <p class="text-sm text-espresso/70 leading-relaxed font-light">استفاده انحصاری از برندهای معتبر و اصیل جهانی برای حفظ کامل سلامت پوست و مو.</p>
+                </div>
+
+                <div class="bg-alabaster rounded-3xl p-7 border border-champagne/25 hover:border-champagne transition-colors">
+                    <span class="font-serif text-3xl font-semibold text-champagne">02</span>
+                    <h3 class="text-lg font-extrabold text-espresso mt-4 mb-2">فضای آرام و VIP</h3>
+                    <p class="text-sm text-espresso/70 leading-relaxed font-light">محیطی مینیمال، دنج و کاملاً استریل در بلوار سجاد برای تجربه‌ای سرشار از آرامش.</p>
+                </div>
+
+                <div class="bg-alabaster rounded-3xl p-7 border border-champagne/25 hover:border-champagne transition-colors">
+                    <span class="font-serif text-3xl font-semibold text-champagne">03</span>
+                    <h3 class="text-lg font-extrabold text-espresso mt-4 mb-2">تیم متخصص و مجرب</h3>
+                    <p class="text-sm text-espresso/70 leading-relaxed font-light">همراهی آرتیست‌های حرفه‌ای و به‌روز در هر لاین زیبایی با تسلط بر ترندهای روز اروپا.</p>
+                </div>
+
+                <div class="bg-alabaster rounded-3xl p-7 border border-champagne/25 hover:border-champagne transition-colors">
+                    <span class="font-serif text-3xl font-semibold text-champagne">04</span>
+                    <h3 class="text-lg font-extrabold text-espresso mt-4 mb-2">مشاوره تخصصی پیش از اجرا</h3>
+                    <p class="text-sm text-espresso/70 leading-relaxed font-light">بررسی دقیق جنس مو، تناژ پوست و سلیقه شخصی شما پیش از شروع هر خدمت زیبایی.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. SMART DIRECT WHATSAPP RESERVATION FORM ==================== -->
+    <section id="booking" class="py-20 lg:py-28 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="bg-white rounded-[2.2rem] shadow-editorial border border-champagne/30 overflow-hidden grid lg:grid-cols-12">
+            <!-- Selected Services Summary Panel -->
+            <div class="lg:col-span-5 bg-espresso text-alabaster p-8 sm:p-10 flex flex-col justify-between">
+                <div>
+                    <span class="font-serif text-xs tracking-[0.25em] text-champagne-light uppercase block mb-2">RESERVATION</span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-white mb-3">رزرو هوشمند واتساپ</h2>
+                    <p class="text-xs sm:text-sm text-alabaster/70 leading-relaxed font-light mb-6">
+                        خدمات انتخاب‌شده از منو در زیر نمایش داده می‌شوند. پس از تکمیل فرم، پیام رزرو شما به‌صورت مرتب برای واتساپ سالن آماده می‌شود.
+                    </p>
+
+                    <div class="space-y-3">
+                        <div class="text-xs font-bold text-champagne-light">خدمات انتخاب‌شده شما:</div>
+                        <div id="selected-services-chips" class="flex flex-wrap gap-2 min-h-[42px]">
+                            <!-- Rendered via JS -->
+                        </div>
+                    </div>
+
+                    <!-- Quick Add Suggestions -->
+                    <div class="mt-6 pt-5 border-t border-white/10">
+                        <div class="text-[11px] text-alabaster/60 mb-2.5">افزودن سریع:</div>
+                        <div class="flex flex-wrap gap-2">
+                            <button type="button" onclick="quickAddService('میکاپ VIP و همراه')" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-champagne hover:text-espresso text-[11px] font-semibold transition-colors">+ میکاپ VIP</button>
+                            <button type="button" onclick="quickAddService('بالیاژ و آمبره ژورنالی')" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-champagne hover:text-espresso text-[11px] font-semibold transition-colors">+ رنگ و لایت</button>
+                            <button type="button" onclick="quickAddService('پدیکور VIP و اسپا')" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-champagne hover:text-espresso text-[11px] font-semibold transition-colors">+ پدیکور اسپا</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-8 pt-5 border-t border-white/10 text-xs text-alabaster/65">
+                    شماره واتساپ پذیرش: <span class="text-champagne-light font-bold" dir="ltr">0915 101 1707</span>
+                </div>
+            </div>
+
+            <!-- Form Panel -->
+            <div class="lg:col-span-7 p-8 sm:p-10">
+                <form id="wa-reservation-form" class="space-y-5">
+                    <div>
+                        <label class="block text-xs font-bold text-espresso mb-2">نام و نام خانوادگی</label>
+                        <input type="text" id="res-name" required placeholder="مثلاً: نیلوفر کریمی" class="w-full px-4 py-3.5 rounded-xl bg-alabaster border border-champagne/35 text-sm focus:outline-none focus:border-espresso">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-espresso mb-2">بازه زمانی دلخواه</label>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                            <label class="cursor-pointer">
+                                <input type="radio" name="timeSlot" value="صبح (۱۰ تا ۱۴)" checked class="peer hidden">
+                                <div class="py-3 px-2 rounded-xl border border-champagne/35 text-center text-xs font-bold text-espresso/75 peer-checked:border-espresso peer-checked:bg-espresso peer-checked:text-alabaster transition-all">
+                                    صبح ۱۰ تا ۱۴
+                                </div>
+                            </label>
+                            <label class="cursor-pointer">
+                                <input type="radio" name="timeSlot" value="عصر (۱۴ تا ۱۹)" class="peer hidden">
+                                <div class="py-3 px-2 rounded-xl border border-champagne/35 text-center text-xs font-bold text-espresso/75 peer-checked:border-espresso peer-checked:bg-espresso peer-checked:text-alabaster transition-all">
+                                    عصر ۱۴ تا ۱۹
+                                </div>
+                            </label>
+                            <label class="cursor-pointer">
+                                <input type="radio" name="timeSlot" value="آخر هفته" class="peer hidden">
+                                <div class="py-3 px-2 rounded-xl border border-champagne/35 text-center text-xs font-bold text-espresso/75 peer-checked:border-espresso peer-checked:bg-espresso peer-checked:text-alabaster transition-all">
+                                    آخر هفته
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-espresso mb-2">توضیحات اختیاری</label>
+                        <textarea id="res-notes" rows="3" placeholder="تاریخ دقیق مد نظر، قد مو یا هر نکته دیگر..." class="w-full px-4 py-3.5 rounded-xl bg-alabaster border border-champagne/35 text-sm focus:outline-none focus:border-espresso"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full py-4 rounded-full bg-espresso hover:bg-espresso-soft text-champagne-light font-extrabold text-sm sm:text-base shadow-editorial transition-all hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                        <i data-lucide="message-circle" class="w-5 h-5"></i>
+                        ارسال درخواست رزرو به واتساپ پوپر
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. CONTACT & LOCATION CARD ==================== -->
+    <section class="pb-20 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="bg-champagne-bg/65 rounded-[2.2rem] p-8 sm:p-10 border border-champagne/35 grid md:grid-cols-12 gap-8 items-center">
+            <div class="md:col-span-7 space-y-4">
+                <span class="font-serif text-xs tracking-[0.28em] text-taupe-dark uppercase block">VISIT US</span>
+                <h3 class="text-2xl font-black text-espresso">سالن زیبایی پوپر | بلوار سجاد</h3>
+
+                <div class="space-y-3 text-sm text-espresso/85 pt-1">
+                    <div class="flex items-start gap-2.5">
+                        <i data-lucide="map-pin" class="w-4 h-4 text-champagne-dark shrink-0 mt-1"></i>
+                        <span>مشهد، بلوار سجاد، بهارستان ۱۸، نیلوفر ۱۶</span>
+                    </div>
+                    <div class="flex items-center gap-2.5">
+                        <i data-lucide="clock" class="w-4 h-4 text-champagne-dark shrink-0"></i>
+                        <span>همه‌روزه ۱۰ الی ۲۰ (با تعیین وقت قبلی)</span>
+                    </div>
+                    <div class="flex items-center gap-2.5">
+                        <i data-lucide="phone" class="w-4 h-4 text-champagne-dark shrink-0"></i>
+                        <a href="tel:09151011707" class="font-extrabold hover:text-champagne-dark transition-colors" dir="ltr">0915 101 1707</a>
+                    </div>
+                    <div class="flex items-center gap-2.5">
+                        <i data-lucide="instagram" class="w-4 h-4 text-champagne-dark shrink-0"></i>
+                        <a href="https://instagram.com/pouperluxury" target="_blank" rel="noopener" class="font-extrabold hover:text-champagne-dark transition-colors" dir="ltr">@pouperluxury</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="md:col-span-5 flex flex-col gap-3">
+                <a href="https://maps.google.com/?q=مشهد+بلوار+سجاد+بهارستان+18+نیلوفر+16" target="_blank" rel="noopener" class="w-full py-3.5 px-5 rounded-full bg-espresso hover:bg-espresso-soft text-alabaster text-xs sm:text-sm font-bold text-center transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="map" class="w-4 h-4 text-champagne-light"></i>
+                    مسیریابی در گوگل‌مپ
+                </a>
+                <a href="https://neshan.org/maps/search/مشهد%20بلوار%20سجاد%20بهارستان%2018%20نیلوفر%2016" target="_blank" rel="noopener" class="w-full py-3.5 px-5 rounded-full bg-alabaster hover:bg-white border border-espresso/20 text-espresso text-xs sm:text-sm font-bold text-center transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="navigation" class="w-4 h-4 text-champagne-dark"></i>
+                    مسیریابی در نشان
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 9. CLEAN MINIMALIST FOOTER ==================== -->
+    <footer class="border-t border-champagne/25 py-8 text-center">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-espresso/60">
+            <div class="font-serif tracking-[0.22em] uppercase text-espresso font-semibold">POUPER LUXURY • MASHHAD</div>
+            <div>© ۱۴۰۵ تمامی حقوق برای سالن زیبایی پوپر محفوظ است.</div>
+        </div>
+    </footer>
+
+    <!-- ==================== LIVE FLOATING SELECTION BAR ==================== -->
+    <div id="floating-cart-bar" class="hidden fixed bottom-4 inset-x-4 sm:inset-x-auto sm:left-1/2 sm:-translate-x-1/2 z-40 glass-bar text-alabaster rounded-full px-5 py-3 shadow-2xl flex items-center justify-between gap-5 max-w-lg w-auto">
+        <div class="flex items-center gap-2.5 text-xs sm:text-sm">
+            <span id="cart-count-badge" class="w-7 h-7 rounded-full bg-champagne text-espresso font-black flex items-center justify-center text-xs">۰</span>
+            <span class="font-medium">خدمت انتخاب شده</span>
+        </div>
+        <a href="#booking" class="px-5 py-2 rounded-full bg-champagne hover:bg-champagne-light text-espresso font-extrabold text-xs transition-colors whitespace-nowrap">
+            تکمیل رزرو واتساپ ←
+        </a>
+    </div>
+
+    <!-- ==================== LIGHTBOX MODAL ==================== -->
+    <div id="lightbox-modal" class="hidden fixed inset-0 z-50 bg-espresso/90 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="bg-alabaster rounded-[2rem] max-w-2xl w-full overflow-hidden shadow-2xl border border-champagne/40 relative">
+            <button onclick="closeLightbox()" aria-label="بستن" class="absolute top-4 left-4 z-10 w-9 h-9 rounded-full bg-espresso/85 hover:bg-champagne hover:text-espresso text-white flex items-center justify-center font-bold transition-colors">✕</button>
+            <img id="lb-img" src="" alt="" class="w-full h-[300px] sm:h-[440px] object-cover">
+            <div class="p-6 flex items-center justify-between gap-4">
+                <div>
+                    <span id="lb-cat" class="text-[11px] font-bold text-taupe-dark"></span>
+                    <h3 id="lb-title" class="text-lg font-black text-espresso mt-0.5"></h3>
+                </div>
+                <a href="#booking" onclick="closeLightbox()" class="px-5 py-2.5 rounded-full bg-espresso text-champagne-light text-xs font-bold">
+                    رزرو نوبت
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        lucide.createIcons();
+        const WA_NUMBER = '989151011707';
+
+        // 1. Mobile Menu
+        const mBtn = document.getElementById('mobile-menu-btn');
+        const mMenu = document.getElementById('mobile-menu');
+        mBtn.addEventListener('click', () => mMenu.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mMenu.classList.add('hidden')));
+
+        // 2. Scroll Reveal Observer
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('active'); });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+        // 3. Interactive Beauty Lines Menu Data
+        const menuData = {
+            bridal: [
+                { name: 'پکیج کامل عروس VIP', desc: 'میکاپ لایت اروپایی، شینیون تخصصی، آماده‌سازی پوست و سوئیت اختصاصی.', time: '۴ تا ۵ ساعت' },
+                { name: 'میکاپ VIP و همراه', desc: 'پوست‌سازی مخملی و ضدآب با متریال لوکس Dior و Charlotte Tilbury.', time: '۹۰ دقیقه' },
+                { name: 'شینیون ژورنالی و اروپایی', desc: 'شینیون‌های خطی، مینیمال و کرلی‌های ماندگار متناسب با استایل لباس.', time: '۶۰ دقیقه' },
+                { name: 'مشاوره و تست عروس', desc: 'بررسی تخصصی سبک میکاپ و هماهنگی با تاج، تور و فرم چهره.', time: '۴۵ دقیقه' }
+            ],
+            hair: [
+                { name: 'بالیاژ و آمبره ژورنالی', desc: 'تکنیک‌های روز روسی و ایرتاچ همراه با پلکس‌تراپی بدون آسیب به مو.', time: '۳ تا ۴ ساعت' },
+                { name: 'پروتئین و کراتین احیا', desc: 'احیای عمیق، صافی ابریشمی و رفع وزی مو با مواد فاقد فرمالدهید.', time: '۳ ساعت' },
+                { name: 'کوتاهی ژورنالی و براشینگ', desc: 'کوپ تخصصی متناسب با فرم صورت همراه با براشینگ حرفه‌ای.', time: '۶۰ دقیقه' },
+                { name: 'رنگساژ و گلوسینگ مو', desc: 'تثبیت و درخشش مجدد رنگ مو با فرمولاسیون بدون آمونیاک.', time: '۶۰ دقیقه' }
+            ],
+            nail: [
+                { name: 'کاشت و ژلیش مینیمال', desc: 'مانیکور روسی دقیق همراه با طراحی‌های ظریف، فرنچ و نچرال.', time: '۹۰ دقیقه' },
+                { name: 'لمینت و استحکام‌سازی ناخن', desc: 'تقویت و فرم‌دهی طبیعی ناخن‌های ظریف با ماندگاری بالا.', time: '۶۰ دقیقه' },
+                { name: 'پدیکور VIP و اسپا', desc: 'کف‌سابی تخصصی، اسکراب معطر، ماسک آبرسان و ماساژ ریلکسیشن پا.', time: '۷۵ دقیقه' },
+                { name: 'ترمیم ناخن و دیزاین', desc: 'ترمیم ظریف و بدون لیفت با جدیدترین رنگ‌های فصلی.', time: '۷۵ دقیقه' }
+            ],
+            skin: [
+                { name: 'فیشال تخصصی و آبرسانی', desc: 'پاکسازی عمیق، لایه‌برداری ملایم و درخشش فوری پوست با برندهای اروپایی.', time: '۷۵ دقیقه' },
+                { name: 'اکستنشن مژه کلاسیک و والیوم', desc: 'اجرای فوق‌ظریف با تارهای ابریشمی سبک و بدون آسیب به مژه طبیعی.', time: '۹۰ دقیقه' },
+                { name: 'لیفت و لمینت مژه و ابرو', desc: 'حالت‌دهی طبیعی، تقویت با کراتین و ظاهر مرتب و نچرال.', time: '۶۰ دقیقه' },
+                { name: 'میکروبلیدینگ و فیبروز ابرو', desc: 'طراحی خطوط کاملاً مویی و طبیعی با پیگمنت‌های ارگانیک.', time: '۹۰ دقیقه' }
+            ]
+        };
+
+        let activeCategory = 'bridal';
+        const selectedServices = new Set();
+
+        function renderMenu() {
+            const container = document.getElementById('services-container');
+            const items = menuData[activeCategory];
+            container.innerHTML = items.map(item => {
+                const isSelected = selectedServices.has(item.name);
+                return `
+                    <div class="bg-alabaster rounded-3xl p-6 border ${isSelected ? 'border-espresso shadow-editorial' : 'border-champagne/30'} hover:border-champagne transition-all flex flex-col justify-between gap-5">
+                        <div>
+                            <div class="flex items-start justify-between gap-3">
+                                <h3 class="text-lg font-extrabold text-espresso">${item.name}</h3>
+                                <span class="px-2.5 py-1 rounded-full bg-champagne-bg text-[11px] font-semibold text-espresso/75 shrink-0">${item.time}</span>
+                            </div>
+                            <p class="text-sm text-espresso/70 mt-2 leading-relaxed font-light">${item.desc}</p>
+                        </div>
+                        <div class="flex justify-end">
+                            <button type="button" onclick="toggleService('${item.name}')" class="px-5 py-2.5 rounded-full text-xs font-bold transition-all ${isSelected ? 'bg-espresso text-champagne-light' : 'bg-champagne-bg/80 hover:bg-champagne/40 text-espresso'}">
+                                ${isSelected ? 'انتخاب شد ✓' : 'انتخاب برای رزرو'}
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function switchCategory(cat) {
+            activeCategory = cat;
+            document.querySelectorAll('.cat-tab').forEach(btn => {
+                btn.className = 'cat-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-alabaster text-espresso/75 border border-champagne/35 hover:border-espresso/40 transition-all';
+            });
+            document.getElementById('cat-' + cat).className = 'cat-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-espresso text-alabaster shadow-sm transition-all';
+            renderMenu();
+        }
+
+        function toggleService(name) {
+            if (selectedServices.has(name)) {
+                selectedServices.delete(name);
+            } else {
+                selectedServices.add(name);
+            }
+            renderMenu();
+            updateSelectionUI();
+        }
+
+        function quickAddService(name) {
+            selectedServices.add(name);
+            renderMenu();
+            updateSelectionUI();
+        }
+
+        function updateSelectionUI() {
+            const bar = document.getElementById('floating-cart-bar');
+            const countBadge = document.getElementById('cart-count-badge');
+            const chips = document.getElementById('selected-services-chips');
+            const count = selectedServices.size;
+
+            countBadge.textContent = count.toLocaleString('fa-IR');
+            bar.classList.toggle('hidden', count === 0);
+
+            if (count === 0) {
+                chips.innerHTML = `<span class="text-xs text-alabaster/50 font-light">هنوز خدمتی انتخاب نشده است (می‌توانید از منو یا گزینه‌های پایین انتخاب کنید).</span>`;
+            } else {
+                chips.innerHTML = Array.from(selectedServices).map(name => `
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-champagne/20 border border-champagne/50 text-champagne-light text-xs font-semibold">
+                        ${name}
+                        <button type="button" onclick="toggleService('${name}')" class="hover:text-white font-bold">✕</button>
+                    </span>
+                `).join('');
+            }
+        }
+
+        renderMenu();
+        updateSelectionUI();
+
+        // 4. Editorial Lookbook Gallery & Lightbox
+        const lookbook = [
+            { id: 0, cat: 'makeup', catLabel: 'میکاپ و عروس', title: 'میکاپ لایت و مینیمال عروس', img: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=85' },
+            { id: 1, cat: 'hair', catLabel: 'رنگ و مو', title: 'بالیاژ نچرال و براشینگ ابریشمی', img: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=85' },
+            { id: 2, cat: 'nail', catLabel: 'ناخن مینیمال', title: 'طراحی نود و فرنچ ظریف', img: 'https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=85' },
+            { id: 3, cat: 'makeup', catLabel: 'میکاپ و عروس', title: 'شینیون خطی و استایل اروپایی', img: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=85' },
+            { id: 4, cat: 'hair', catLabel: 'رنگ و مو', title: 'احیا و پروتئین‌تراپی مو', img: 'https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=800&q=85' },
+            { id: 5, cat: 'nail', catLabel: 'ناخن مینیمال', title: 'پدیکور اسپا و مانیکور روسی', img: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=85' }
+        ];
+
+        function renderGallery(filter = 'all') {
+            const grid = document.getElementById('lookbook-grid');
+            const list = filter === 'all' ? lookbook : lookbook.filter(i => i.cat === filter);
+            grid.innerHTML = list.map(item => `
+                <div onclick="openLightbox(${item.id})" class="group cursor-pointer relative rounded-3xl overflow-hidden border border-champagne/30 bg-champagne-bg h-56 sm:h-72 shadow-sm hover:shadow-editorial transition-all">
+                    <img src="${item.img}" onerror="this.onerror=null;this.src='https://placehold.co/800x800/EFE9E1/1E1B18?text=POUPER';" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-espresso/75 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
+                    <div class="absolute bottom-4 inset-x-4 text-white">
+                        <span class="text-[10px] font-semibold text-champagne-light block">${item.catLabel}</span>
+                        <div class="text-xs sm:text-sm font-bold mt-0.5">${item.title}</div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function filterGallery(cat) {
+            document.querySelectorAll('.gal-pill').forEach(p => {
+                p.className = 'gal-pill px-4 py-2 rounded-full text-xs font-medium bg-champagne-bg text-espresso/80 hover:bg-champagne/30 transition-all';
+            });
+            document.getElementById('gal-' + cat).className = 'gal-pill px-4 py-2 rounded-full text-xs font-bold bg-espresso text-alabaster transition-all';
+            renderGallery(cat);
+        }
+
+        function openLightbox(id) {
+            const item = lookbook.find(x => x.id === id);
+            if (!item) return;
+            document.getElementById('lb-img').src = item.img;
+            document.getElementById('lb-cat').textContent = item.catLabel;
+            document.getElementById('lb-title').textContent = item.title;
+            document.getElementById('lightbox-modal').classList.remove('hidden');
+        }
+        function closeLightbox() {
+            document.getElementById('lightbox-modal').classList.add('hidden');
+        }
+        renderGallery('all');
+
+        // 5. Smart Direct WhatsApp Reservation Form
+        document.getElementById('wa-reservation-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('res-name').value.trim();
+            const timeSlot = document.querySelector('input[name="timeSlot"]:checked').value;
+            const notes = document.getElementById('res-notes').value.trim();
+            const srvList = selectedServices.size > 0
+                ? Array.from(selectedServices).join('، ')
+                : 'مشاوره و رزرو نوبت زیبایی';
+
+            let msg = `سلام و وقت بخیر 🌹\nدرخواست رزرو نوبت از وب‌سایت سالن زیبایی پوپر (Pouper Luxury):\n\n👤 نام: ${name}\n✨ خدمات انتخابی: ${srvList}\n🕒 بازه زمانی دلخواه: ${timeSlot}`;
+            if (notes) msg += `\n📝 توضیحات: ${notes}`;
+
+            window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
