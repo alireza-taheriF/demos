@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>کلینیک تخصصی پوست، مو و زیبایی اسپادانا | بلوار سجاد مشهد</title>
+    <meta name="description" content="کلینیک تخصصی پوست، مو و زیبایی اسپادانا در بلوار سجاد مشهد. کاشت مو و ابرو، تزریق ژل و بوتاکس، لیزر موهای زائد، بلفاروپلاستی و جوان‌سازی تخصصی پوست با استانداردهای بین‌المللی.">
+
+    <!-- Google Fonts: Vazirmatn (300 to 900) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'sans-serif'],
+                    },
+                    colors: {
+                        alabaster: '#FAF8F5',
+                        sand: {
+                            DEFAULT: '#F1ECE4',
+                            dark: '#E4DDD2',
+                        },
+                        obsidian: {
+                            DEFAULT: '#161514',
+                            deep: '#0E0D0C',
+                            emerald: '#121D1A',
+                        },
+                        champagne: {
+                            DEFAULT: '#C6A35A',
+                            light: '#E5CCA0',
+                            dark: '#A3823D',
+                        }
+                    },
+                    boxShadow: {
+                        'luxury': '0 24px 60px -15px rgba(22, 21, 20, 0.10)',
+                        'gold-glow': '0 12px 35px -6px rgba(198, 163, 90, 0.42)',
+                        'dark-luxury': '0 30px 70px -15px rgba(0, 0, 0, 0.55)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Base & Custom Gold Scrollbar */
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background-color: #FAF8F5;
+            color: #161514;
+            overflow-x: hidden;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #161514;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #E5CCA0, #C6A35A);
+            border-radius: 9999px;
+        }
+
+        /* Glassmorphism Utilities */
+        .glass-nav {
+            background: rgba(250, 248, 245, 0.84);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-bottom: 1px solid rgba(198, 163, 90, 0.18);
+        }
+
+        .glass-dark {
+            background: rgba(22, 21, 20, 0.72);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(229, 204, 160, 0.22);
+        }
+
+        .glass-light {
+            background: rgba(255, 255, 255, 0.78);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(198, 163, 90, 0.22);
+        }
+
+        /* Editorial Gradients & Ambient Glow */
+        .hero-bg {
+            background: linear-gradient(135deg, #0E0D0C 0%, #161514 48%, #121D1A 100%);
+        }
+
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #F3E0BC 0%, #E5CCA0 45%, #C6A35A 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .bg-gold-gradient {
+            background: linear-gradient(135deg, #E5CCA0 0%, #C6A35A 60%, #AE8B42 100%);
+        }
+        .bg-gold-gradient:hover {
+            background: linear-gradient(135deg, #EED8B2 0%, #D2B068 60%, #BA964B 100%);
+        }
+
+        @keyframes ambientFloat {
+            0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.22; }
+            50% { transform: translate(-20px, 16px) scale(1.08); opacity: 0.34; }
+        }
+        .animate-ambient {
+            animation: ambientFloat 9s ease-in-out infinite;
+        }
+
+        /* Before / After Interactive Comparison Slider */
+        .ba-container {
+            position: relative;
+            overflow: hidden;
+            user-select: none;
+            touch-action: none;
+        }
+        .ba-after-wrapper {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+        }
+        .ba-handle {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: #E5CCA0;
+            cursor: ew-resize;
+            z-index: 25;
+            box-shadow: 0 0 18px rgba(198, 163, 90, 0.85);
+        }
+        .ba-handle-knob {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 50px;
+            height: 50px;
+            border-radius: 9999px;
+            background: #161514;
+            border: 3px solid #E5CCA0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+            transition: transform 0.2s ease;
+        }
+        .ba-handle:hover .ba-handle-knob {
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+
+        /* Tasteful Skincare Contrast */
+        .skin-before {
+            filter: saturate(0.75) brightness(0.92) contrast(0.94) sepia(0.08);
+        }
+        .skin-after {
+            filter: saturate(1.12) brightness(1.08) contrast(1.05);
+        }
+
+        /* Scroll Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: all 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-champagne/30 selection:text-obsidian">
+
+    <!-- ==================== 1. STICKY GLASS NAVIGATION BAR ==================== -->
+    <header class="fixed top-0 inset-x-0 z-50 glass-nav transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Gold Monogram Brand Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-2xl bg-obsidian flex items-center justify-center border border-champagne/50 shadow-md group-hover:scale-105 transition-transform">
+                        <span class="text-gold-gradient font-black text-lg tracking-widest">E</span>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-base sm:text-lg font-black text-obsidian tracking-tight">اسپادانا</span>
+                            <span class="text-champagne font-light">|</span>
+                            <span class="text-xs font-extrabold tracking-[0.2em] text-champagne-dark">ESPADANA</span>
+                        </div>
+                        <div class="text-[10px] font-medium text-stone-500">کلینیک تخصصی پوست، مو و زیبایی • بلوار سجاد</div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-stone-700">
+                    <a href="#services" class="hover:text-champagne-dark transition-colors">خدمات تخصصی</a>
+                    <a href="#wizard" class="hover:text-champagne-dark transition-colors">مشاوره هوشمند</a>
+                    <a href="#before-after" class="hover:text-champagne-dark transition-colors">نتایج قبل و بعد</a>
+                    <a href="#standard" class="hover:text-champagne-dark transition-colors">درباره کلینیک</a>
+                    <a href="#contact" class="hover:text-champagne-dark transition-colors">تماس و مسیریابی</a>
+                </nav>
+
+                <!-- Desktop Gold VIP CTA -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="#wizard" class="px-5 py-2.5 rounded-xl bg-gold-gradient text-obsidian font-extrabold text-sm shadow-gold-glow transition-all hover:-translate-y-0.5">
+                        رزرو مشاوره VIP
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="mobile-menu-btn" aria-label="منو" class="lg:hidden p-2.5 rounded-xl bg-sand text-obsidian hover:bg-sand-dark transition-colors">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-alabaster border-t border-champagne/20 px-4 pt-3 pb-5 space-y-2 shadow-2xl">
+            <a href="#services" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-stone-700 hover:bg-sand hover:text-obsidian">خدمات تخصصی</a>
+            <a href="#wizard" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-stone-700 hover:bg-sand hover:text-obsidian">مشاوره هوشمند</a>
+            <a href="#before-after" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-stone-700 hover:bg-sand hover:text-obsidian">نتایج قبل و بعد</a>
+            <a href="#standard" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-stone-700 hover:bg-sand hover:text-obsidian">درباره کلینیک</a>
+            <a href="#contact" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-stone-700 hover:bg-sand hover:text-obsidian">تماس و مسیریابی</a>
+            <div class="pt-2">
+                <a href="#wizard" class="mobile-link block w-full text-center py-3 rounded-xl bg-gold-gradient text-obsidian font-extrabold text-sm shadow-gold-glow">
+                    رزرو مشاوره VIP
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 2. EDITORIAL HERO SECTION ==================== -->
+    <section class="relative pt-28 pb-16 lg:pt-36 lg:pb-24 hero-bg text-white overflow-hidden">
+        <!-- Animated Gold Ambient Glows -->
+        <div class="absolute -top-20 -right-20 w-[440px] h-[440px] bg-champagne/25 rounded-full blur-[130px] animate-ambient pointer-events-none"></div>
+        <div class="absolute bottom-0 left-10 w-80 h-80 bg-champagne-light/15 rounded-full blur-[110px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Left/Right Copy Column -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/5 border border-champagne/40 text-champagne-light text-xs sm:text-sm font-medium">
+                        <span class="w-2 h-2 rounded-full bg-champagne animate-pulse"></span>
+                        کلینیک تخصصی پوست، مو و زیبایی اسپادانا • بلوار سجاد مشهد
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl lg:text-[54px] font-black leading-[1.24] tracking-tight">
+                        تجربه‌ای <span class="text-gold-gradient">فراتر از زیبایی</span>؛<br class="hidden sm:block">
+                        در قلب بلوار سجاد
+                    </h1>
+
+                    <p class="text-stone-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+                        تلفیق دانش پزشکان متخصص پوست و مو، فناوری‌های روز دنیا در <strong>کاشت مو و ابرو، لیزر و جوان‌سازی</strong> و مراقبت‌های شخصی‌سازی‌شده قبل و بعد از درمان در فضایی آرام و لوکس.
+                    </p>
+
+                    <!-- Dual CTAs -->
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <a href="#wizard" class="px-8 py-4 rounded-2xl bg-gold-gradient text-obsidian font-extrabold text-sm sm:text-base shadow-gold-glow transition-all hover:-translate-y-0.5 flex items-center gap-2">
+                            <i data-lucide="sparkles" class="w-5 h-5"></i>
+                            شروع مشاوره هوشمند
+                        </a>
+                        <a href="#services" class="px-8 py-4 rounded-2xl glass-dark hover:bg-white/10 hover:border-champagne/50 text-white font-bold text-sm sm:text-base transition-all">
+                            مشاهده خدمات تخصصی
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Editorial Visual Card -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative rounded-[2.2rem] overflow-hidden border border-champagne/35 shadow-dark-luxury">
+                        <img
+                            src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=950&q=85"
+                            onerror="this.onerror=null;this.src='https://placehold.co/950x1100/161514/E5CCA0?text=ESPADANA+CLINIC';"
+                            alt="مراقبت تخصصی پوست و زیبایی در کلینیک اسپادانا مشهد"
+                            class="w-full h-[380px] sm:h-[480px] object-cover"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/20 to-transparent"></div>
+
+                        <!-- Floating Glass Badge -->
+                        <div class="absolute bottom-5 inset-x-5 glass-dark rounded-2xl p-4 flex items-center justify-between">
+                            <div>
+                                <div class="text-xs font-bold text-champagne-light">پذیرش و مشاوره تخصصی</div>
+                                <div class="text-sm font-extrabold text-white mt-0.5">شنبه تا پنجشنبه • ۹ تا ۲۱</div>
+                            </div>
+                            <a href="tel:09152400890" class="px-4 py-2 rounded-xl bg-champagne text-obsidian text-xs font-extrabold hover:bg-champagne-light transition-colors" dir="ltr">
+                                0915 240 0890
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4-Item Trust Bar -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-14 pt-8 border-t border-white/10">
+                <div class="glass-dark rounded-2xl p-4 flex items-center gap-3.5">
+                    <div class="w-11 h-11 rounded-xl bg-champagne/15 text-champagne-light flex items-center justify-center shrink-0">
+                        <i data-lucide="award" class="w-5 h-5"></i>
+                    </div>
+                    <div class="text-xs sm:text-sm font-extrabold text-white">+۱۰ سال تجربه تخصصی</div>
+                </div>
+                <div class="glass-dark rounded-2xl p-4 flex items-center gap-3.5">
+                    <div class="w-11 h-11 rounded-xl bg-champagne/15 text-champagne-light flex items-center justify-center shrink-0">
+                        <i data-lucide="cpu" class="w-5 h-5"></i>
+                    </div>
+                    <div class="text-xs sm:text-sm font-extrabold text-white">تجهیزات روز دنیا</div>
+                </div>
+                <div class="glass-dark rounded-2xl p-4 flex items-center gap-3.5">
+                    <div class="w-11 h-11 rounded-xl bg-champagne/15 text-champagne-light flex items-center justify-center shrink-0">
+                        <i data-lucide="heart-handshake" class="w-5 h-5"></i>
+                    </div>
+                    <div class="text-xs sm:text-sm font-extrabold text-white">پیگیری کامل قبل و بعد از درمان</div>
+                </div>
+                <div class="glass-dark rounded-2xl p-4 flex items-center gap-3.5">
+                    <div class="w-11 h-11 rounded-xl bg-champagne/15 text-champagne-light flex items-center justify-center shrink-0">
+                        <i data-lucide="stethoscope" class="w-5 h-5"></i>
+                    </div>
+                    <div class="text-xs sm:text-sm font-extrabold text-white">پزشکان متخصص پوست و مو</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. INTERACTIVE SERVICES SHOWCASE ==================== -->
+    <section id="services" class="py-20 lg:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="text-champagne-dark font-extrabold text-sm tracking-wide">خدمات تخصصی کلینیک اسپادانا</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-obsidian mt-2">زیبایی اصیل با استانداردهای پزشکی</h2>
+            <p class="text-stone-600 mt-3 text-sm sm:text-base">دسته‌بندی مورد نظر را انتخاب کنید و برای مشاهده جزئیات کامل، مدت زمان جلسه و رزرو مستقیم واتساپ روی هر کارت کلیک نمایید.</p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap justify-center gap-2.5 mb-12">
+            <button onclick="filterServices('all')" id="tab-all" class="srv-tab px-5 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold bg-obsidian text-champagne-light shadow-md transition-all">همه خدمات</button>
+            <button onclick="filterServices('hair')" id="tab-hair" class="srv-tab px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-sand text-stone-700 hover:bg-sand-dark transition-all">کاشت مو و ابرو</button>
+            <button onclick="filterServices('inject')" id="tab-inject" class="srv-tab px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-sand text-stone-700 hover:bg-sand-dark transition-all">جوان‌سازی و تزریقات</button>
+            <button onclick="filterServices('laser')" id="tab-laser" class="srv-tab px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-sand text-stone-700 hover:bg-sand-dark transition-all">لیزر موهای زائد</button>
+            <button onclick="filterServices('surgery')" id="tab-surgery" class="srv-tab px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-sand text-stone-700 hover:bg-sand-dark transition-all">جراحی‌های سرپایی زیبایی</button>
+            <button onclick="filterServices('skin')" id="tab-skin" class="srv-tab px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-sand text-stone-700 hover:bg-sand-dark transition-all">پاکسازی و درمان پوست</button>
+        </div>
+
+        <!-- 6 Service Cards Grid -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- 1. کاشت مو و ابرو -->
+            <div data-cat="hair" onclick="openServiceModal('hair')" class="srv-card group cursor-pointer bg-sand/70 hover:bg-white rounded-[2rem] p-7 border border-champagne/20 hover:border-champagne shadow-sm hover:shadow-luxury hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-14 h-14 rounded-2xl bg-obsidian text-champagne-light flex items-center justify-center group-hover:bg-gold-gradient group-hover:text-obsidian transition-all">
+                            <i data-lucide="sparkles" class="w-7 h-7"></i>
+                        </div>
+                        <span class="text-[11px] font-extrabold px-3 py-1 rounded-full bg-champagne/15 text-champagne-dark">تراکم حداکثری</span>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-obsidian mb-2.5">کاشت مو و ابرو با متدهای روز</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">طراحی خط رویش کاملاً طبیعی متناسب با آناتومی چهره، تراکم بالا و بدون جای اسکار با متدهای پیشرفته.</p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-champagne/15 flex items-center justify-between text-xs font-extrabold text-champagne-dark">
+                    <span>مشاهده جزئیات و رزرو</span>
+                    <span class="group-hover:-translate-x-1 transition-transform">←</span>
+                </div>
+            </div>
+
+            <!-- 2. تزریق ژل، فیلر و بوتاکس -->
+            <div data-cat="inject" onclick="openServiceModal('filler')" class="srv-card group cursor-pointer bg-sand/70 hover:bg-white rounded-[2rem] p-7 border border-champagne/20 hover:border-champagne shadow-sm hover:shadow-luxury hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-14 h-14 rounded-2xl bg-obsidian text-champagne-light flex items-center justify-center group-hover:bg-gold-gradient group-hover:text-obsidian transition-all">
+                            <i data-lucide="feather" class="w-7 h-7"></i>
+                        </div>
+                        <span class="text-[11px] font-extrabold px-3 py-1 rounded-full bg-champagne/15 text-champagne-dark">برندهای اورجینال</span>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-obsidian mb-2.5">تزریق ژل، فیلر و بوتاکس</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">کانتورینگ، زاویه‌سازی طبیعی و رفع خطوط اخم و پیشانی با فیلرهای دارای تاییدیه وزارت بهداشت.</p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-champagne/15 flex items-center justify-between text-xs font-extrabold text-champagne-dark">
+                    <span>مشاهده جزئیات و رزرو</span>
+                    <span class="group-hover:-translate-x-1 transition-transform">←</span>
+                </div>
+            </div>
+
+            <!-- 3. لیزر موهای زائد -->
+            <div data-cat="laser" onclick="openServiceModal('laser')" class="srv-card group cursor-pointer bg-sand/70 hover:bg-white rounded-[2rem] p-7 border border-champagne/20 hover:border-champagne shadow-sm hover:shadow-luxury hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-14 h-14 rounded-2xl bg-obsidian text-champagne-light flex items-center justify-center group-hover:bg-gold-gradient group-hover:text-obsidian transition-all">
+                            <i data-lucide="zap" class="w-7 h-7"></i>
+                        </div>
+                        <span class="text-[11px] font-extrabold px-3 py-1 rounded-full bg-champagne/15 text-champagne-dark">بدون درد</span>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-obsidian mb-2.5">لیزر موهای زائد</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">استفاده از دستگاه‌های پیشرفته با سیستم خنک‌کننده قوی، بدون درد و مناسب برای انواع تایپ‌های پوستی.</p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-champagne/15 flex items-center justify-between text-xs font-extrabold text-champagne-dark">
+                    <span>مشاهده جزئیات و رزرو</span>
+                    <span class="group-hover:-translate-x-1 transition-transform">←</span>
+                </div>
+            </div>
+
+            <!-- 4. بلفاروپلاستی و ساکشن غبغب -->
+            <div data-cat="surgery" onclick="openServiceModal('blepharo')" class="srv-card group cursor-pointer bg-sand/70 hover:bg-white rounded-[2rem] p-7 border border-champagne/20 hover:border-champagne shadow-sm hover:shadow-luxury hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-14 h-14 rounded-2xl bg-obsidian text-champagne-light flex items-center justify-center group-hover:bg-gold-gradient group-hover:text-obsidian transition-all">
+                            <i data-lucide="eye" class="w-7 h-7"></i>
+                        </div>
+                        <span class="text-[11px] font-extrabold px-3 py-1 rounded-full bg-champagne/15 text-champagne-dark">جراحی ظریف سرپایی</span>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-obsidian mb-2.5">بلفاروپلاستی و ساکشن غبغب</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">رفع افتادگی پلک و تخلیه دقیق چربی غبغب با بی‌حسی موضعی، بخیه‌های نامرئی و کمترین دوره نقاهت.</p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-champagne/15 flex items-center justify-between text-xs font-extrabold text-champagne-dark">
+                    <span>مشاهده جزئیات و رزرو</span>
+                    <span class="group-hover:-translate-x-1 transition-transform">←</span>
+                </div>
+            </div>
+
+            <!-- 5. مزوتراپی، کربوکسی‌تراپی و میکرونیدلینگ -->
+            <div data-cat="inject" onclick="openServiceModal('meso')" class="srv-card group cursor-pointer bg-sand/70 hover:bg-white rounded-[2rem] p-7 border border-champagne/20 hover:border-champagne shadow-sm hover:shadow-luxury hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-14 h-14 rounded-2xl bg-obsidian text-champagne-light flex items-center justify-center group-hover:bg-gold-gradient group-hover:text-obsidian transition-all">
+                            <i data-lucide="droplets" class="w-7 h-7"></i>
+                        </div>
+                        <span class="text-[11px] font-extrabold px-3 py-1 rounded-full bg-champagne/15 text-champagne-dark">جوان‌سازی عمیق</span>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-obsidian mb-2.5">مزوتراپی، کربوکسی‌تراپی و میکرونیدلینگ</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">تحریک کلاژن‌سازی، رفع تیرگی زیر چشم، درمان لک‌های پوستی و تقویت ریشه مو با کوکتل‌های اروپایی.</p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-champagne/15 flex items-center justify-between text-xs font-extrabold text-champagne-dark">
+                    <span>مشاهده جزئیات و رزرو</span>
+                    <span class="group-hover:-translate-x-1 transition-transform">←</span>
+                </div>
+            </div>
+
+            <!-- 6. فیشیال و درمان تخصصی آکنه و اسکار -->
+            <div data-cat="skin" onclick="openServiceModal('facial')" class="srv-card group cursor-pointer bg-sand/70 hover:bg-white rounded-[2rem] p-7 border border-champagne/20 hover:border-champagne shadow-sm hover:shadow-luxury hover:-translate-y-2 transition-all duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-14 h-14 rounded-2xl bg-obsidian text-champagne-light flex items-center justify-center group-hover:bg-gold-gradient group-hover:text-obsidian transition-all">
+                            <i data-lucide="sun" class="w-7 h-7"></i>
+                        </div>
+                        <span class="text-[11px] font-extrabold px-3 py-1 rounded-full bg-champagne/15 text-champagne-dark">پاکسازی چندمرحله‌ای</span>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-obsidian mb-2.5">فیشیال و درمان تخصصی آکنه و اسکار</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">لایه‌برداری ملایم، آبرسانی عمیق و پروتکل‌های تخصصی کنترل آکنه و محو کردن جای جوش و منافذ باز.</p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-champagne/15 flex items-center justify-between text-xs font-extrabold text-champagne-dark">
+                    <span>مشاهده جزئیات و رزرو</span>
+                    <span class="group-hover:-translate-x-1 transition-transform">←</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. INTERACTIVE BEFORE / AFTER SHOWCASE ==================== -->
+    <section id="before-after" class="py-20 bg-sand/60 border-y border-champagne/20 reveal">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-champagne-dark font-extrabold text-sm">نتایج طبیعی و ظریف</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-obsidian mt-2">مقایسه نتایج قبل و بعد از درمان</h2>
+                <p class="text-stone-600 mt-3 text-sm sm:text-base">دسته میانی را به چپ و راست بکشید تا شفافیت، لیفت طبیعی و طراوت پوست را مشاهده کنید.</p>
+            </div>
+
+            <!-- 2 Showcase Switcher Tabs -->
+            <div class="flex flex-wrap justify-center gap-3 mb-8">
+                <button onclick="switchBA(0)" id="ba-btn-0" class="ba-tab px-6 py-2.5 rounded-xl text-sm font-extrabold bg-obsidian text-champagne-light shadow-md transition-all">
+                    جوان‌سازی و شفافیت پوست
+                </button>
+                <button onclick="switchBA(1)" id="ba-btn-1" class="ba-tab px-6 py-2.5 rounded-xl text-sm font-bold bg-white text-stone-700 border border-champagne/30 hover:border-champagne transition-all">
+                    کانتورینگ و لیفت طبیعی
+                </button>
+            </div>
+
+            <!-- Draggable Slider Box -->
+            <div class="max-w-4xl mx-auto">
+                <div id="ba-slider" class="ba-container rounded-[2.2rem] shadow-luxury border-2 border-champagne/50 h-[310px] sm:h-[460px] bg-obsidian">
+                    <!-- Before -->
+                    <img
+                        id="ba-before-img"
+                        src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=1300&q=85"
+                        onerror="this.onerror=null;this.src='https://placehold.co/1300x800/E4DDD2/161514?text=Before';"
+                        alt="قبل از درمان"
+                        class="w-full h-full object-cover skin-before"
+                        draggable="false"
+                    >
+                    <span class="absolute top-4 left-4 z-10 px-4 py-1.5 rounded-full bg-obsidian/80 backdrop-blur text-xs font-bold text-white">
+                        قبل از درمان
+                    </span>
+
+                    <!-- After -->
+                    <div id="ba-after-wrap" class="ba-after-wrapper" style="clip-path: inset(0 0 0 50%);">
+                        <img
+                            id="ba-after-img"
+                            src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=1300&q=95"
+                            onerror="this.onerror=null;this.src='https://placehold.co/1300x800/161514/E5CCA0?text=After';"
+                            alt="بعد از درمان در کلینیک اسپادانا"
+                            class="w-full h-full object-cover skin-after"
+                            draggable="false"
+                        >
+                        <span class="absolute top-4 right-4 z-10 px-4 py-1.5 rounded-full bg-gold-gradient text-obsidian text-xs font-extrabold shadow-md">
+                            بعد از درمان (اسپادانا)
+                        </span>
+                    </div>
+
+                    <!-- Handle -->
+                    <div id="ba-handle" class="ba-handle" style="left: 50%;">
+                        <div class="ba-handle-knob">
+                            <i data-lucide="move-horizontal" class="w-5 h-5 text-champagne-light"></i>
+                        </div>
+                    </div>
+                </div>
+                <p id="ba-caption" class="mt-5 text-center text-sm sm:text-base text-stone-700 font-semibold">
+                    پروتکل ترکیبی فیشیال VIP و مزوتراپی روشن‌کننده جهت افزایش شفافیت و آبرسانی عمیق پوست
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. SMART 3-STEP AESTHETIC CONSULTATION WIZARD ==================== -->
+    <section id="wizard" class="py-20 lg:py-28 hero-bg text-white relative overflow-hidden reveal">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[560px] h-[260px] bg-champagne/15 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-champagne-light font-bold text-sm">رزرو هوشمند و بدون معطلی</span>
+                <h2 class="text-3xl sm:text-4xl font-black mt-2">مشاوره هوشمند و رزرو سریع VIP</h2>
+                <p class="text-stone-300 mt-3 text-sm sm:text-base">در ۳ مرحله کوتاه نیاز زیبایی خود را مشخص کنید تا درخواست شما به‌صورت مرتب به واتساپ کلینیک اسپادانا ارسال شود.</p>
+            </div>
+
+            <!-- Dark Luxury Glass Wizard Card -->
+            <div class="glass-dark rounded-[2.2rem] p-6 sm:p-10 shadow-dark-luxury">
+                <!-- Progress Indicator -->
+                <div class="flex items-center justify-between mb-8 pb-6 border-b border-white/10">
+                    <div class="flex items-center gap-2.5">
+                        <span id="step-dot-1" class="w-8 h-8 rounded-full bg-gold-gradient text-obsidian font-black text-sm flex items-center justify-center">۱</span>
+                        <span class="text-xs sm:text-sm font-bold text-white hidden sm:inline">انتخاب خدمات</span>
+                    </div>
+                    <div class="flex-1 h-[2px] bg-white/10 mx-3"></div>
+                    <div class="flex items-center gap-2.5">
+                        <span id="step-dot-2" class="w-8 h-8 rounded-full bg-white/10 text-stone-400 font-black text-sm flex items-center justify-center">۲</span>
+                        <span class="text-xs sm:text-sm font-bold text-stone-400 hidden sm:inline">زمان و نوع مشاوره</span>
+                    </div>
+                    <div class="flex-1 h-[2px] bg-white/10 mx-3"></div>
+                    <div class="flex items-center gap-2.5">
+                        <span id="step-dot-3" class="w-8 h-8 rounded-full bg-white/10 text-stone-400 font-black text-sm flex items-center justify-center">۳</span>
+                        <span class="text-xs sm:text-sm font-bold text-stone-400 hidden sm:inline">ارسال به واتساپ</span>
+                    </div>
+                </div>
+
+                <!-- STEP 1: Select Desired Service(s) -->
+                <div id="wizard-step-1" class="space-y-6">
+                    <div>
+                        <h3 class="text-lg font-extrabold text-champagne-light mb-1">مرحله ۱: کدام خدمات مد نظر شماست؟</h3>
+                        <p class="text-xs text-stone-400">می‌توانید یک یا چند مورد را همزمان انتخاب کنید.</p>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <button type="button" onclick="toggleWizardService(this, 'کاشت مو و ابرو')" class="wiz-srv py-3.5 px-4 rounded-2xl border-2 border-champagne bg-champagne/15 text-champagne-light font-extrabold text-sm text-right flex items-center justify-between transition-all">
+                            <span>کاشت مو و ابرو</span><span class="w-check text-xs">✓</span>
+                        </button>
+                        <button type="button" onclick="toggleWizardService(this, 'تزریق ژل، فیلر و بوتاکس')" class="wiz-srv py-3.5 px-4 rounded-2xl border border-white/15 bg-white/5 text-stone-200 font-bold text-sm text-right hover:border-champagne/60 flex items-center justify-between transition-all">
+                            <span>تزریق ژل، فیلر و بوتاکس</span><span class="w-check text-xs opacity-0">✓</span>
+                        </button>
+                        <button type="button" onclick="toggleWizardService(this, 'لیزر موهای زائد')" class="wiz-srv py-3.5 px-4 rounded-2xl border border-white/15 bg-white/5 text-stone-200 font-bold text-sm text-right hover:border-champagne/60 flex items-center justify-between transition-all">
+                            <span>لیزر موهای زائد</span><span class="w-check text-xs opacity-0">✓</span>
+                        </button>
+                        <button type="button" onclick="toggleWizardService(this, 'بلفاروپلاستی و ساکشن غبغب')" class="wiz-srv py-3.5 px-4 rounded-2xl border border-white/15 bg-white/5 text-stone-200 font-bold text-sm text-right hover:border-champagne/60 flex items-center justify-between transition-all">
+                            <span>بلفاروپلاستی و ساکشن غبغب</span><span class="w-check text-xs opacity-0">✓</span>
+                        </button>
+                        <button type="button" onclick="toggleWizardService(this, 'مزوتراپی و میکرونیدلینگ')" class="wiz-srv py-3.5 px-4 rounded-2xl border border-white/15 bg-white/5 text-stone-200 font-bold text-sm text-right hover:border-champagne/60 flex items-center justify-between transition-all">
+                            <span>مزوتراپی و میکرونیدلینگ</span><span class="w-check text-xs opacity-0">✓</span>
+                        </button>
+                        <button type="button" onclick="toggleWizardService(this, 'فیشیال و درمان آکنه')" class="wiz-srv py-3.5 px-4 rounded-2xl border border-white/15 bg-white/5 text-stone-200 font-bold text-sm text-right hover:border-champagne/60 flex items-center justify-between transition-all">
+                            <span>فیشیال و درمان آکنه</span><span class="w-check text-xs opacity-0">✓</span>
+                        </button>
+                    </div>
+                    <div id="step1-error" class="hidden text-xs text-rose-400 font-bold">لطفاً حداقل یک خدمت را انتخاب کنید.</div>
+                    <div class="flex justify-end pt-2">
+                        <button type="button" onclick="goWizardStep(2)" class="px-8 py-3.5 rounded-2xl bg-gold-gradient text-obsidian font-extrabold text-sm shadow-gold-glow transition-all">
+                            مرحله بعد ←
+                        </button>
+                    </div>
+                </div>
+
+                <!-- STEP 2: Preferred Time & Consultation Type -->
+                <div id="wizard-step-2" class="hidden space-y-7">
+                    <div>
+                        <h3 class="text-lg font-extrabold text-champagne-light mb-3">مرحله ۲: زمان و نوع مشاوره دلخواه شما</h3>
+                        <label class="block text-xs font-bold text-stone-300 mb-2.5">بازه زمانی ترجیحی:</label>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <button type="button" onclick="selectWizTime(this, 'صبح (۹ تا ۱۳)')" class="wiz-time py-3.5 px-3 rounded-2xl border-2 border-champagne bg-champagne/15 text-champagne-light font-extrabold text-xs sm:text-sm transition-all">صبح ۹ تا ۱۳</button>
+                            <button type="button" onclick="selectWizTime(this, 'عصر (۱۳ تا ۱۷)')" class="wiz-time py-3.5 px-3 rounded-2xl border border-white/15 bg-white/5 text-stone-300 font-bold text-xs sm:text-sm hover:border-champagne/60 transition-all">عصر ۱۳ تا ۱۷</button>
+                            <button type="button" onclick="selectWizTime(this, 'شب (۱۷ تا ۲۱)')" class="wiz-time py-3.5 px-3 rounded-2xl border border-white/15 bg-white/5 text-stone-300 font-bold text-xs sm:text-sm hover:border-champagne/60 transition-all">شب ۱۷ تا ۲۱</button>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-stone-300 mb-2.5">نحوه انجام مشاوره:</label>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <button type="button" onclick="selectWizType(this, 'حضوری در بلوار سجاد')" class="wiz-type py-4 px-4 rounded-2xl border-2 border-champagne bg-champagne/15 text-champagne-light font-extrabold text-sm transition-all">حضوری در بلوار سجاد</button>
+                            <button type="button" onclick="selectWizType(this, 'آنلاین در واتساپ')" class="wiz-type py-4 px-4 rounded-2xl border border-white/15 bg-white/5 text-stone-300 font-bold text-sm hover:border-champagne/60 transition-all">آنلاین در واتساپ</button>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-between pt-2">
+                        <button type="button" onclick="goWizardStep(1)" class="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm transition-colors">
+                            → بازگشت
+                        </button>
+                        <button type="button" onclick="goWizardStep(3)" class="px-8 py-3.5 rounded-2xl bg-gold-gradient text-obsidian font-extrabold text-sm shadow-gold-glow transition-all">
+                            مرحله نهایی ←
+                        </button>
+                    </div>
+                </div>
+
+                <!-- STEP 3: Name, Note & Submit to WhatsApp -->
+                <div id="wizard-step-3" class="hidden space-y-6">
+                    <div>
+                        <h3 class="text-lg font-extrabold text-champagne-light mb-1">مرحله ۳: اطلاعات تماس شما</h3>
+                        <p class="text-xs text-stone-400">نام خود را وارد کنید تا خلاصه مشاوره مستقیماً به واتساپ کلینیک اسپادانا ارسال شود.</p>
+                    </div>
+
+                    <form id="wizard-final-form" class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold text-stone-300 mb-2">نام و نام خانوادگی</label>
+                            <input type="text" id="wiz-name" required placeholder="مثلاً: نیلوفر رضایی" class="w-full px-4 py-3.5 rounded-xl bg-obsidian/80 border border-white/15 text-white text-sm focus:outline-none focus:border-champagne">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-stone-300 mb-2">توضیحات یا سوال اضافه (اختیاری)</label>
+                            <textarea id="wiz-note" rows="3" placeholder="اگر سوال خاصی درباره جلسات یا شرایط پوست و مو دارید بنویسید..." class="w-full px-4 py-3 rounded-xl bg-obsidian/80 border border-white/15 text-white text-sm focus:outline-none focus:border-champagne"></textarea>
+                        </div>
+
+                        <div class="flex items-center justify-between gap-3 pt-2">
+                            <button type="button" onclick="goWizardStep(2)" class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm transition-colors">
+                                → بازگشت
+                            </button>
+                            <button type="submit" class="flex-1 py-4 px-6 rounded-2xl bg-gold-gradient text-obsidian font-extrabold text-sm sm:text-base shadow-gold-glow transition-all hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                                <i data-lucide="message-circle" class="w-5 h-5"></i>
+                                ارسال درخواست به واتساپ کلینیک
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. THE ESPADANA CARE STANDARD (3-STEP TIMELINE) ==================== -->
+    <section id="standard" class="py-20 lg:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+            <span class="text-champagne-dark font-extrabold text-sm">تفاوت تجربه در اسپادانا</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-obsidian mt-2">استاندارد مراقبت اسپادانا</h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-7 relative">
+            <!-- Step 1 -->
+            <div class="bg-white rounded-[2rem] p-8 shadow-luxury border border-champagne/25 relative">
+                <div class="w-12 h-12 rounded-2xl bg-obsidian text-champagne-light font-black text-xl flex items-center justify-center mb-6">۱</div>
+                <h3 class="text-xl font-extrabold text-obsidian mb-3">مشاوره دقیق و سفارشی‌سازی درمان</h3>
+                <p class="text-sm text-stone-600 leading-relaxed">آنالیز تخصصی پوست و مو توسط پزشک و طراحی پروتکل درمانی منحصربه‌فرد متناسب با ویژگی‌های فردی شما.</p>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="bg-white rounded-[2rem] p-8 shadow-luxury border border-champagne/25 relative">
+                <div class="w-12 h-12 rounded-2xl bg-gold-gradient text-obsidian font-black text-xl flex items-center justify-center mb-6 shadow-gold-glow">۲</div>
+                <h3 class="text-xl font-extrabold text-obsidian mb-3">اجرا با تجهیزات استاندارد بین‌المللی</h3>
+                <p class="text-sm text-stone-600 leading-relaxed">انجام کلیه خدمات با دستگاه‌های دارای تاییدیه جهانی و متریال ۱۰۰٪ اورجینال در محیطی کاملاً استریل و آرام.</p>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="bg-white rounded-[2rem] p-8 shadow-luxury border border-champagne/25 relative">
+                <div class="w-12 h-12 rounded-2xl bg-obsidian text-champagne-light font-black text-xl flex items-center justify-center mb-6">۳</div>
+                <h3 class="text-xl font-extrabold text-obsidian mb-3">پیگیری و مراقبت‌های اختصاصی پس از درمان</h3>
+                <p class="text-sm text-stone-600 leading-relaxed">همراهی مستمر تیم پزشکی پس از انجام کاشت، تزریق یا جراحی تا رسیدن به بهترین و ماندگارترین نتیجه ممکن.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. FAQ ACCORDION ==================== -->
+    <section class="py-20 bg-sand/60 border-t border-champagne/20 reveal">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-champagne-dark font-extrabold text-sm">پاسخ به سوالات شما</span>
+                <h2 class="text-3xl font-black text-obsidian mt-2">سوالات متداول مراجعین</h2>
+            </div>
+
+            <div class="space-y-3.5">
+                <div class="bg-white rounded-2xl border border-champagne/25 overflow-hidden shadow-sm">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-5 text-right flex items-center justify-between gap-4 font-extrabold text-obsidian hover:text-champagne-dark transition-colors text-sm sm:text-base">
+                        <span>آیا کاشت مو و ابرو در کلینیک اسپادانا دارای خط رویش طبیعی است؟</span>
+                        <span class="faq-icon text-champagne-dark text-2xl font-light transition-transform duration-300">+</span>
+                    </button>
+                    <div class="faq-body hidden px-6 pb-5 pt-3 text-sm text-stone-600 leading-relaxed border-t border-sand">
+                        بله؛ در کلینیک اسپادانا طراحی خط رویش بر اساس آناتومی صورت و جهت خواب طبیعی تارهای مو و ابرو انجام می‌شود تا نتیجه‌ای کاملاً طبیعی و پرتراکم بدون حالت مصنوعی حاصل شود.
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-champagne/25 overflow-hidden shadow-sm">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-5 text-right flex items-center justify-between gap-4 font-extrabold text-obsidian hover:text-champagne-dark transition-colors text-sm sm:text-base">
+                        <span>لیزر موهای زائد درد دارد و معمولاً چند جلسه نیاز است؟</span>
+                        <span class="faq-icon text-champagne-dark text-2xl font-light transition-transform duration-300">+</span>
+                    </button>
+                    <div class="faq-body hidden px-6 pb-5 pt-3 text-sm text-stone-600 leading-relaxed border-t border-sand">
+                        دستگاه‌های کلینیک مجهز به سیستم خنک‌کننده قدرتمند هستند و جلسه لیزر کاملاً بدون درد و سوختگی انجام می‌شود. معمولاً بین ۶ تا ۸ جلسه (بسته به ضخامت مو و تایپ پوستی) برای نتیجه کامل توصیه می‌شود.
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-champagne/25 overflow-hidden shadow-sm">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-5 text-right flex items-center justify-between gap-4 font-extrabold text-obsidian hover:text-champagne-dark transition-colors text-sm sm:text-base">
+                        <span>از اصالت برندهای ژل، فیلر و بوتاکس چطور مطمئن شویم؟</span>
+                        <span class="faq-icon text-champagne-dark text-2xl font-light transition-transform duration-300">+</span>
+                    </button>
+                    <div class="faq-body hidden px-6 pb-5 pt-3 text-sm text-stone-600 leading-relaxed border-t border-sand">
+                        تمامی فیلرها و بوتاکس‌های مصرفی دارای لیبل اصالت و تاییدیه وزارت بهداشت هستند و پک محصول در حضور خود مراجعه‌کننده باز می‌شود.
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-champagne/25 overflow-hidden shadow-sm">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-5 text-right flex items-center justify-between gap-4 font-extrabold text-obsidian hover:text-champagne-dark transition-colors text-sm sm:text-base">
+                        <span>نحوه رزرو نوبت مشاوره حضوری یا آنلاین چگونه است؟</span>
+                        <span class="faq-icon text-champagne-dark text-2xl font-light transition-transform duration-300">+</span>
+                    </button>
+                    <div class="faq-body hidden px-6 pb-5 pt-3 text-sm text-stone-600 leading-relaxed border-t border-sand">
+                        شما می‌توانید از طریق ویزارد مشاوره هوشمند در همین صفحه، ارسال پیام در واتساپ (۰۹۱۵۲۴۰۰۸۹۰) یا تماس مستقیم با تلفن ثابت کلینیک (۰۵۱۳۷۶۸۰۶۷۵) نوبت خود را رزرو کنید.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. CONTACT, HOURS & SMART NAVIGATION HUB FOOTER ==================== -->
+    <footer id="contact" class="bg-obsidian text-stone-300 pt-16 pb-10 border-t border-champagne/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+                <!-- Brand & Direct Contact -->
+                <div class="lg:col-span-5 space-y-5">
+                    <div>
+                        <h3 class="text-2xl font-black text-white">کلینیک تخصصی اسپادانا</h3>
+                        <div class="text-xs font-bold tracking-[0.2em] text-champagne mt-1">ESPADANA AESTHETIC CLINIC</div>
+                    </div>
+                    <p class="text-sm text-stone-400 leading-relaxed">
+                        ارائه‌دهنده تخصصی‌ترین خدمات پوست، مو، زیبایی و لیزر در بلوار سجاد مشهد با همراهی پزشکان مجرب و پیگیری کامل قبل و بعد از درمان.
+                    </p>
+
+                    <div class="flex flex-wrap gap-3 pt-1">
+                        <a href="tel:09152400890" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-sm font-bold transition-colors">
+                            <i data-lucide="smartphone" class="w-4 h-4 text-champagne-light"></i>
+                            <span dir="ltr">0915 240 0890</span>
+                        </a>
+                        <a href="tel:05137680675" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-sm font-bold transition-colors">
+                            <i data-lucide="phone" class="w-4 h-4 text-champagne-light"></i>
+                            <span dir="ltr">051 3768 0675</span>
+                        </a>
+                        <a href="https://instagram.com/clinic.spadana" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gold-gradient text-obsidian text-sm font-extrabold transition-all">
+                            <i data-lucide="instagram" class="w-4 h-4"></i>
+                            <span dir="ltr">@clinic.spadana</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Address, Hours & Navigation Hub -->
+                <div class="lg:col-span-7 glass-dark rounded-3xl p-6 sm:p-8">
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div>
+                            <div class="text-champagne-light font-bold text-xs mb-2">نشانی کلینیک</div>
+                            <p class="text-white font-semibold text-sm leading-relaxed">
+                                مشهد، بلوار سجاد، سجاد ۱۱، بزرگمهر شمالی ۲، پلاک ۳۱
+                            </p>
+                            <div class="text-champagne-light font-bold text-xs mt-5 mb-2">ساعات کاری</div>
+                            <p class="text-stone-300 text-sm">شنبه تا پنجشنبه، ۹ صبح تا ۹ شب</p>
+                        </div>
+
+                        <div class="flex flex-col justify-between">
+                            <div class="text-champagne-light font-bold text-xs mb-3">مسیریابی هوشمند به کلینیک</div>
+                            <div class="space-y-2.5">
+                                <a href="https://balad.ir/search?query=مشهد+بلوار+سجاد+بزرگمهر+شمالی+2" target="_blank" rel="noopener" class="block w-full text-center py-2.5 px-4 rounded-xl bg-white/10 hover:bg-champagne hover:text-obsidian text-white text-xs font-extrabold transition-colors">
+                                    مسیریابی با بلد (Balad)
+                                </a>
+                                <a href="https://neshan.org/maps/search/مشهد%20بلوار%20سجاد%20بزرگمهر%20شمالی%202" target="_blank" rel="noopener" class="block w-full text-center py-2.5 px-4 rounded-xl bg-white/10 hover:bg-champagne hover:text-obsidian text-white text-xs font-extrabold transition-colors">
+                                    مسیریابی با نشان (Neshan)
+                                </a>
+                                <a href="https://maps.google.com/?q=مشهد+بلوار+سجاد+سجاد+11+بزرگمهر+شمالی+2" target="_blank" rel="noopener" class="block w-full text-center py-2.5 px-4 rounded-xl bg-white/10 hover:bg-champagne hover:text-obsidian text-white text-xs font-extrabold transition-colors">
+                                    مسیریابی با گوگل‌مپ (Google Maps)
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 text-center text-xs text-stone-500">
+                © ۱۴۰۵ تمامی حقوق برای کلینیک تخصصی پوست، مو و زیبایی اسپادانا (بلوار سجاد مشهد) محفوظ است.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Pulsing WhatsApp Consultation Button (Bottom Left) -->
+    <a href="https://wa.me/989152400890?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D9%88%D9%82%D8%AA%20%D8%A8%D8%AE%DB%8C%D8%B1.%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87%20%D9%88%20%D8%B1%D8%B2%D8%B1%D9%88%20%D9%86%D9%88%D8%A8%D8%AA%20%D8%AF%D8%B1%20%DA%A9%D9%84%DB%8C%D9%86%DB%8C%DA%A9%20%D8%A7%D8%B3%D9%BE%D8%A7%D8%AF%D8%A7%D9%86%D8%A7%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85." target="_blank" rel="noopener" aria-label="مشاوره واتساپ" class="fixed bottom-6 left-6 z-40 group">
+        <span class="absolute inset-0 rounded-full bg-[#25D366] animate-ping opacity-35"></span>
+        <span class="relative w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1EBE5D] text-white shadow-2xl flex items-center justify-center transition-transform group-hover:scale-110">
+            <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.984S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.109-1.344-5.141-4.5-5.297-4.703-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.625-.391.828-.391.203 0 .422.016.609.016.188 0 .453-.078.703.531.266.625.891 2.172.969 2.328.078.156.125.344.016.547-.109.203-.156.344-.313.516-.156.172-.328.391-.469.516-.156.141-.313.297-.141.594.172.297.781 1.297 1.688 2.109 1.156 1.031 2.141 1.359 2.438 1.516.297.156.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.688-.141.281.109 1.781.844 2.094 1 .313.156.516.234.594.359.078.125.078.734-.172 1.438z"/></svg>
+        </span>
+    </a>
+
+    <!-- ==================== SERVICE DETAIL MODAL ==================== -->
+    <div id="service-modal" class="hidden fixed inset-0 z-50 bg-obsidian/80 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="bg-alabaster rounded-[2rem] max-w-lg w-full p-6 sm:p-8 shadow-2xl relative border border-champagne/45">
+            <button onclick="closeServiceModal()" aria-label="بستن" class="absolute top-5 left-5 w-9 h-9 rounded-full bg-sand hover:bg-sand-dark flex items-center justify-center text-obsidian font-bold">✕</button>
+            <span class="text-xs font-extrabold text-champagne-dark">جزئیات خدمت تخصصی</span>
+            <h3 id="sm-title" class="text-2xl font-black text-obsidian mt-1 mb-3"></h3>
+            <p id="sm-desc" class="text-sm text-stone-600 leading-relaxed mb-5"></p>
+            <div class="bg-sand/70 rounded-2xl p-4 mb-6 border border-champagne/25 space-y-2.5 text-sm">
+                <div><strong class="text-obsidian">مدت زمان تقریبی جلسه:</strong> <span id="sm-time" class="text-champagne-dark font-bold"></span></div>
+                <div><strong class="text-obsidian">نکته مراقبتی پس از درمان:</strong> <span id="sm-care" class="text-stone-700"></span></div>
+            </div>
+            <a id="sm-wa-link" href="#" target="_blank" rel="noopener" class="w-full py-4 rounded-2xl bg-gold-gradient text-obsidian font-extrabold text-sm shadow-gold-glow transition-all flex items-center justify-center gap-2">
+                <i data-lucide="message-circle" class="w-5 h-5"></i>
+                رزرو مشاوره این خدمت در واتساپ
+            </a>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT INTERACTIVITY ==================== -->
+    <script>
+        lucide.createIcons();
+        const WA_NUMBER = '989152400890';
+
+        // 1. Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+        // 2. Scroll Reveal Observer
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('active'); });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+        // 3. Services Filter Tabs & Detail Modal
+        function filterServices(cat) {
+            document.querySelectorAll('.srv-tab').forEach(b => {
+                b.className = 'srv-tab px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-sand text-stone-700 hover:bg-sand-dark transition-all';
+            });
+            document.getElementById('tab-' + cat).className = 'srv-tab px-5 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold bg-obsidian text-champagne-light shadow-md transition-all';
+            document.querySelectorAll('.srv-card').forEach(card => {
+                card.classList.toggle('hidden', cat !== 'all' && card.dataset.cat !== cat);
+            });
+        }
+
+        const serviceModalData = {
+            hair: {
+                title: 'کاشت مو و ابرو با متدهای روز',
+                desc: 'کاشت پرتراکم مو و ابرو با طراحی خط رویش کاملاً طبیعی، بدون نیاز به جراحی سنگین و با بالاترین درصد ماندگاری گرافت‌ها زیر نظر تیم مجرب.',
+                time: '۱ روز کاری (۵ تا ۷ ساعت)',
+                care: 'پشتیبانی و شستشوی تخصصی پس از کاشت + پیگیری منظم رشد موها توسط تیم کلینیک.'
+            },
+            filler: {
+                title: 'تزریق ژل، فیلر و بوتاکس',
+                desc: 'فرم‌دهی ظریف لب، گونه، خط خنده و زاویه فک به همراه بوتاکس جهت رفع چین‌وچروک‌ها با برندهای معتبر دارای تاییدیه وزارت بهداشت.',
+                time: '۳۰ الی ۴۵ دقیقه',
+                care: 'پرهیز از گرمای شدید و ماساژ ناحیه تزریق تا ۲۴ ساعت؛ نتیجه نهایی کاملاً طبیعی.'
+            },
+            laser: {
+                title: 'لیزر موهای زائد',
+                desc: 'حذف ایمن و سریع موهای زائد با دستگاه‌های پیشرفته مجهز به کولینگ قوی، کاملاً بدون درد و مناسب برای انواع تیپ‌های پوستی.',
+                time: '۱۵ الی ۴۵ دقیقه (بسته به ناحیه)',
+                care: 'استفاده از ضدآفتاب و کرم ترمیم‌کننده پس از جلسه و رعایت فواصل منظم جلسات.'
+            },
+            blepharo: {
+                title: 'بلفاروپلاستی و ساکشن غبغب',
+                desc: 'جراحی سرپایی و ظریف رفع افتادگی پلک بالا/پایین و تخلیه دقیق چربی غبغب با بی‌حسی موضعی برای جوان‌تر شدن چشمگیر چهره.',
+                time: '۶۰ الی ۹۰ دقیقه (سرپایی)',
+                care: 'استفاده از کمپرس سرد در ۴۸ ساعت اول و ویزیت پیگیری رایگان جهت کشیدن بخیه.'
+            },
+            meso: {
+                title: 'مزوتراپی، کربوکسی‌تراپی و میکرونیدلینگ',
+                desc: 'جوان‌سازی عمیق، تحریک کلاژن‌سازی، رفع تیرگی زیر چشم، درمان لک و تقویت ریشه مو با کوکتل‌های اصل اروپایی.',
+                time: '۳۰ الی ۶۰ دقیقه',
+                care: 'آبرسانی مناسب پوست و استفاده منظم از ضدآفتاب در روزهای پس از درمان.'
+            },
+            facial: {
+                title: 'فیشیال و درمان تخصصی آکنه و اسکار',
+                desc: 'پاکسازی عمیق چندمرحله‌ای، لایه‌برداری ملایم، تخلیه اصولی منافذ و درمان تخصصی آکنه و جای جوش متناسب با نوع پوست شما.',
+                time: '۶۰ الی ۷۵ دقیقه',
+                care: 'عدم استفاده از لوازم آرایشی سنگین تا ۲۴ ساعت و حفظ روتین آبرسانی.'
+            }
+        };
+
+        function openServiceModal(key) {
+            const d = serviceModalData[key];
+            if (!d) return;
+            document.getElementById('sm-title').textContent = d.title;
+            document.getElementById('sm-desc').textContent = d.desc;
+            document.getElementById('sm-time').textContent = d.time;
+            document.getElementById('sm-care').textContent = d.care;
+            const msg = `سلام، وقت بخیر 🌹\nاز وب‌سایت کلینیک تخصصی اسپادانا پیام می‌دهم.\nلطفاً جهت مشاوره و رزرو نوبت «${d.title}» راهنمایی بفرمایید.`;
+            document.getElementById('sm-wa-link').href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
+            document.getElementById('service-modal').classList.remove('hidden');
+        }
+        function closeServiceModal() {
+            document.getElementById('service-modal').classList.add('hidden');
+        }
+
+        // 4. Before / After Interactive Comparison Slider
+        const baShowcases = [
+            {
+                img: 'https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=1300&q=90',
+                caption: 'پروتکل ترکیبی فیشیال VIP و مزوتراپی روشن‌کننده جهت افزایش شفافیت و آبرسانی عمیق پوست'
+            },
+            {
+                img: 'https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1300&q=90',
+                caption: 'کانتورینگ و لیفت طبیعی چهره با فیلرهای اورجینال و حفظ کامل تناسبات طبیعی صورت'
+            }
+        ];
+
+        function switchBA(idx) {
+            document.getElementById('ba-before-img').src = baShowcases[idx].img;
+            document.getElementById('ba-after-img').src = baShowcases[idx].img;
+            document.getElementById('ba-caption').textContent = baShowcases[idx].caption;
+            document.querySelectorAll('.ba-tab').forEach((btn, i) => {
+                btn.className = i === idx
+                    ? 'ba-tab px-6 py-2.5 rounded-xl text-sm font-extrabold bg-obsidian text-champagne-light shadow-md transition-all'
+                    : 'ba-tab px-6 py-2.5 rounded-xl text-sm font-bold bg-white text-stone-700 border border-champagne/30 hover:border-champagne transition-all';
+            });
+            setSlider(50);
+        }
+
+        const slider = document.getElementById('ba-slider');
+        const afterWrap = document.getElementById('ba-after-wrap');
+        const handle = document.getElementById('ba-handle');
+        let dragging = false;
+
+        function setSlider(pct) {
+            const clamped = Math.max(5, Math.min(95, pct));
+            handle.style.left = clamped + '%';
+            afterWrap.style.clipPath = `inset(0 0 0 ${clamped}%)`;
+        }
+        function moveSlider(clientX) {
+            const rect = slider.getBoundingClientRect();
+            setSlider(((clientX - rect.left) / rect.width) * 100);
+        }
+
+        slider.addEventListener('mousedown', e => { dragging = true; moveSlider(e.clientX); });
+        window.addEventListener('mousemove', e => { if (dragging) moveSlider(e.clientX); });
+        window.addEventListener('mouseup', () => { dragging = false; });
+
+        slider.addEventListener('touchstart', e => { dragging = true; moveSlider(e.touches[0].clientX); }, { passive: true });
+        window.addEventListener('touchmove', e => { if (dragging) moveSlider(e.touches[0].clientX); }, { passive: true });
+        window.addEventListener('touchend', () => { dragging = false; });
+
+        // 5. Smart 3-Step Aesthetic Consultation Wizard
+        const wizardState = {
+            services: new Set(['کاشت مو و ابرو']),
+            time: 'صبح (۹ تا ۱۳)',
+            type: 'حضوری در بلوار سجاد'
+        };
+
+        function toggleWizardService(btn, name) {
+            const check = btn.querySelector('.w-check');
+            if (wizardState.services.has(name)) {
+                wizardState.services.delete(name);
+                btn.className = 'wiz-srv py-3.5 px-4 rounded-2xl border border-white/15 bg-white/5 text-stone-200 font-bold text-sm text-right hover:border-champagne/60 flex items-center justify-between transition-all';
+                check.classList.add('opacity-0');
+            } else {
+                wizardState.services.add(name);
+                btn.className = 'wiz-srv py-3.5 px-4 rounded-2xl border-2 border-champagne bg-champagne/15 text-champagne-light font-extrabold text-sm text-right flex items-center justify-between transition-all';
+                check.classList.remove('opacity-0');
+            }
+            document.getElementById('step1-error').classList.add('hidden');
+        }
+
+        function selectWizTime(btn, val) {
+            wizardState.time = val;
+            document.querySelectorAll('.wiz-time').forEach(b => {
+                b.className = 'wiz-time py-3.5 px-3 rounded-2xl border border-white/15 bg-white/5 text-stone-300 font-bold text-xs sm:text-sm hover:border-champagne/60 transition-all';
+            });
+            btn.className = 'wiz-time py-3.5 px-3 rounded-2xl border-2 border-champagne bg-champagne/15 text-champagne-light font-extrabold text-xs sm:text-sm transition-all';
+        }
+
+        function selectWizType(btn, val) {
+            wizardState.type = val;
+            document.querySelectorAll('.wiz-type').forEach(b => {
+                b.className = 'wiz-type py-4 px-4 rounded-2xl border border-white/15 bg-white/5 text-stone-300 font-bold text-sm hover:border-champagne/60 transition-all';
+            });
+            btn.className = 'wiz-type py-4 px-4 rounded-2xl border-2 border-champagne bg-champagne/15 text-champagne-light font-extrabold text-sm transition-all';
+        }
+
+        function goWizardStep(step) {
+            if (step === 2 && wizardState.services.size === 0) {
+                document.getElementById('step1-error').classList.remove('hidden');
+                return;
+            }
+            [1, 2, 3].forEach(s => {
+                document.getElementById('wizard-step-' + s).classList.toggle('hidden', s !== step);
+                const dot = document.getElementById('step-dot-' + s);
+                if (s <= step) {
+                    dot.className = 'w-8 h-8 rounded-full bg-gold-gradient text-obsidian font-black text-sm flex items-center justify-center shadow-gold-glow';
+                } else {
+                    dot.className = 'w-8 h-8 rounded-full bg-white/10 text-stone-400 font-black text-sm flex items-center justify-center';
+                }
+            });
+        }
+
+        document.getElementById('wizard-final-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('wiz-name').value.trim();
+            const note = document.getElementById('wiz-note').value.trim();
+            const srvList = Array.from(wizardState.services).join('، ');
+
+            let msg = `سلام و وقت بخیر 🌹\nدرخواست مشاوره VIP از وب‌سایت کلینیک تخصصی اسپادانا:\n\n👤 نام: ${name}\n✨ خدمات مد نظر: ${srvList}\n🕒 بازه زمانی ترجیحی: ${wizardState.time}\n📍 نوع مشاوره: ${wizardState.type}`;
+            if (note) msg += `\n📝 توضیحات: ${note}`;
+
+            window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+            this.reset();
+        });
+
+        // 6. FAQ Accordion
+        function toggleFaq(btn) {
+            const body = btn.nextElementSibling;
+            const icon = btn.querySelector('.faq-icon');
+            const isOpen = !body.classList.contains('hidden');
+            document.querySelectorAll('.faq-body').forEach(b => b.classList.add('hidden'));
+            document.querySelectorAll('.faq-icon').forEach(i => { i.textContent = '+'; i.style.transform = 'rotate(0deg)'; });
+            if (!isOpen) {
+                body.classList.remove('hidden');
+                icon.textContent = '−';
+                icon.style.transform = 'rotate(180deg)';
+            }
+        }
+    </script>
+</body>
+</html>
