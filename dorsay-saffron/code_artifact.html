@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دفتر زعفران درسای | عمده‌فروشی و صادرات زعفران اصیل قائنات در بازار رضا مشهد</title>
+    <meta name="description" content="دفتر مرکزی فروش عمده و صادرات زعفران درسای در بازار رضا مشهد. تأمین مستقیم سوپر نگین، نگین اتویی و سرگل ممتاز با گواهی آزمایشگاهی ISO 3632 و ارسال به کشورهای عربی.">
+
+    <!-- Google Fonts: Vazirmatn & Amiri -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,700&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'sans-serif'],
+                        serif: ['Amiri', 'serif'],
+                    },
+                    colors: {
+                        crimson: {
+                            deep: '#1D040C',
+                            royal: '#3B0818',
+                            velvet: '#520C22',
+                        },
+                        ivory: '#FDFBF7',
+                        saffron: {
+                            gold: '#D4AF37',
+                            light: '#F5D77F',
+                            dark: '#AA8520',
+                        }
+                    },
+                    boxShadow: {
+                        'gold-glow': '0 0 32px rgba(212, 175, 55, 0.35)',
+                        'gold-soft': '0 12px 35px -8px rgba(212, 175, 55, 0.25)',
+                        'royal': '0 25px 60px -15px rgba(29, 4, 12, 0.22)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background-color: #FDFBF7;
+            color: #1D040C;
+            overflow-x: hidden;
+        }
+
+        /* Subtle Persian Geometric Watermark Pattern */
+        .persian-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg stroke='%23D4AF37' stroke-opacity='0.1' stroke-width='1'%3E%3Cpath d='M30 0L60 30L30 60L0 30z'/%3E%3Ccircle cx='30' cy='30' r='10'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .glass-nav {
+            background: rgba(29, 4, 12, 0.88);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.22);
+        }
+
+        .glass-crimson {
+            background: rgba(59, 8, 24, 0.65);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(212, 175, 55, 0.25);
+        }
+
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #FFF1B8 0%, #F5D77F 45%, #D4AF37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .bg-gold-gradient {
+            background: linear-gradient(135deg, #F5D77F 0%, #D4AF37 60%, #B89022 100%);
+        }
+        .bg-gold-gradient:hover {
+            background: linear-gradient(135deg, #FCE49C 0%, #E2BC48 60%, #C79D29 100%);
+        }
+
+        /* Custom Range Slider */
+        input[type="range"].saffron-slider {
+            -webkit-appearance: none;
+            appearance: none;
+            height: 8px;
+            border-radius: 999px;
+            background: rgba(212, 175, 55, 0.25);
+            outline: none;
+        }
+        input[type="range"].saffron-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: #D4AF37;
+            border: 3px solid #1D040C;
+            cursor: pointer;
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.65);
+            transition: transform 0.15s ease;
+        }
+        input[type="range"].saffron-slider::-webkit-slider-thumb:hover {
+            transform: scale(1.15);
+        }
+
+        /* Scroll Reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: all 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-saffron-gold/30 selection:text-crimson-deep">
+
+    <!-- ==================== 1. STICKY LUXURY HEADER ==================== -->
+    <header class="fixed top-0 inset-x-0 z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo with Golden Saffron Crocus SVG -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-2xl bg-crimson-royal border border-saffron-gold/50 flex items-center justify-center shadow-gold-soft group-hover:scale-105 transition-transform">
+                        <svg class="w-7 h-7" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Saffron Crocus Petals -->
+                            <path d="M24 38C24 38 11 31 11 19C11 14 15 10 19 13C21.5 15 24 20 24 20C24 20 26.5 15 29 13C33 10 37 14 37 19C37 31 24 38 24 38Z" stroke="#D4AF37" stroke-width="2.2" stroke-linejoin="round"/>
+                            <!-- Three Crimson/Gold Stigmas -->
+                            <path d="M24 26V9M24 26L18 11M24 26L30 11" stroke="#F5D77F" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="24" cy="8" r="2" fill="#D4AF37"/>
+                            <circle cx="17.5" cy="10.5" r="1.8" fill="#D4AF37"/>
+                            <circle cx="30.5" cy="10.5" r="1.8" fill="#D4AF37"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <div data-i18n="brandName" class="text-base sm:text-lg font-black text-white tracking-tight">دفتر زعفران درسای</div>
+                        <div data-i18n="brandSub" class="text-[10px] font-medium text-saffron-light">عمده‌فروشی و صادرات • بازار رضا مشهد</div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-amber-100/80">
+                    <a href="#prices" data-i18n="navPrices" class="hover:text-saffron-light transition-colors">تابلو قیمت روز</a>
+                    <a href="#calculator" data-i18n="navCalc" class="hover:text-saffron-light transition-colors">محاسبه‌گر عمده</a>
+                    <a href="#quality" data-i18n="navQuality" class="hover:text-saffron-light transition-colors">اصالت و صادرات</a>
+                    <a href="#packaging" data-i18n="navPack" class="hover:text-saffron-light transition-colors">بسته‌بندی‌ها</a>
+                    <a href="#contact" data-i18n="navContact" class="hover:text-saffron-light transition-colors">آدرس و تماس</a>
+                </nav>
+
+                <!-- Language Switcher + Gold CTA -->
+                <div class="flex items-center gap-2.5 sm:gap-3">
+                    <!-- Bilingual Toggle Pill -->
+                    <div class="flex items-center bg-crimson-royal/90 border border-saffron-gold/40 rounded-xl p-1">
+                        <button type="button" onclick="setLanguage('fa')" id="lang-fa" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-extrabold bg-gold-gradient text-crimson-deep transition-all">
+                            فارسی
+                        </button>
+                        <button type="button" onclick="setLanguage('ar')" id="lang-ar" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold text-amber-100 hover:text-white transition-all">
+                            العربية
+                        </button>
+                    </div>
+
+                    <a href="#calculator" data-i18n="navCta" class="hidden md:inline-block px-5 py-2.5 rounded-xl bg-gold-gradient text-crimson-deep font-extrabold text-sm shadow-gold-glow transition-all hover:-translate-y-0.5">
+                        سفارش عمده
+                    </a>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button id="mobile-menu-btn" aria-label="منو" class="lg:hidden p-2 rounded-xl bg-white/5 border border-saffron-gold/30 text-saffron-light">
+                        <i data-lucide="menu" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-crimson-deep border-t border-saffron-gold/20 px-4 pt-3 pb-5 space-y-2 shadow-2xl">
+            <a href="#prices" data-i18n="navPrices" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-amber-50 hover:bg-white/5 hover:text-saffron-light">تابلو قیمت روز</a>
+            <a href="#calculator" data-i18n="navCalc" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-amber-50 hover:bg-white/5 hover:text-saffron-light">محاسبه‌گر عمده</a>
+            <a href="#quality" data-i18n="navQuality" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-amber-50 hover:bg-white/5 hover:text-saffron-light">اصالت و صادرات</a>
+            <a href="#packaging" data-i18n="navPack" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-amber-50 hover:bg-white/5 hover:text-saffron-light">بسته‌بندی‌ها</a>
+            <a href="#contact" data-i18n="navContact" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-amber-50 hover:bg-white/5 hover:text-saffron-light">آدرس و تماس</a>
+        </div>
+    </header>
+
+    <!-- ==================== 2. ROYAL VELVET HERO SECTION ==================== -->
+    <section class="relative pt-28 pb-20 lg:pt-36 lg:pb-28 bg-gradient-to-br from-crimson-deep via-crimson-royal to-crimson-deep text-white overflow-hidden persian-pattern">
+        <!-- Ambient Golden Glows -->
+        <div class="absolute -top-20 right-0 w-[460px] h-[460px] bg-saffron-gold/15 rounded-full blur-[130px] pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-saffron-gold/10 rounded-full blur-[110px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-4xl mx-auto text-center space-y-7">
+                <!-- Trust Badge -->
+                <div class="inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-white/5 border border-saffron-gold/45 backdrop-blur-md text-saffron-light text-xs sm:text-sm font-semibold">
+                    <span class="w-2 h-2 rounded-full bg-saffron-gold animate-pulse"></span>
+                    <span data-i18n="heroBadge">تأمین مستقیم از مزارع قائنات و تربت حیدریه • بازار رضا مشهد</span>
+                </div>
+
+                <!-- Headline -->
+                <h1 data-i18n="heroTitle" class="text-3xl sm:text-5xl lg:text-[56px] font-black leading-[1.25] tracking-tight">
+                    طلای سرخ اصیل خراسان؛<br class="hidden sm:block">
+                    <span class="text-gold-gradient">مستقیم از مزرعه به بازار جهانی</span>
+                </h1>
+
+                <!-- Subtitle -->
+                <p data-i18n="heroSubtitle" class="text-amber-100/85 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto">
+                    مرکز تخصصی فروش عمده، صادرات به کشورهای عربی و تحویل فوری در مشهد. تضمین خلوص ۱۰۰٪ با برگه آنالیز آزمایشگاهی ISO 3632 برای تاجران، بنکداران و زائرین گرامی.
+                </p>
+
+                <!-- Dual CTAs -->
+                <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
+                    <a href="#prices" data-i18n="heroCta1" class="px-8 py-4 rounded-2xl bg-gold-gradient text-crimson-deep font-extrabold text-sm sm:text-base shadow-gold-glow transition-all hover:-translate-y-1">
+                        مشاهده لیست قیمت روز
+                    </a>
+                    <a href="#calculator" data-i18n="heroCta2" class="px-8 py-4 rounded-2xl glass-crimson hover:bg-white/10 text-white font-bold text-sm sm:text-base transition-all">
+                        محاسبه‌گر سفارش عمده
+                    </a>
+                </div>
+            </div>
+
+            <!-- 4 Key Stats Strip -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-14 lg:mt-20">
+                <div class="glass-crimson rounded-2xl p-5 text-center hover:border-saffron-gold/60 transition-colors">
+                    <div class="text-2xl sm:text-3xl font-black text-gold-gradient">+۲۶۰</div>
+                    <div data-i18n="stat1" class="text-xs sm:text-sm text-amber-100/90 font-semibold mt-1">عیار کروسین آزمایشگاهی</div>
+                </div>
+                <div class="glass-crimson rounded-2xl p-5 text-center hover:border-saffron-gold/60 transition-colors">
+                    <div data-i18n="stat2Val" class="text-2xl sm:text-3xl font-black text-gold-gradient">۸ کشور</div>
+                    <div data-i18n="stat2" class="text-xs sm:text-sm text-amber-100/90 font-semibold mt-1">صادرات مستقیم به حوزه خلیج فارس</div>
+                </div>
+                <div class="glass-crimson rounded-2xl p-5 text-center hover:border-saffron-gold/60 transition-colors">
+                    <div class="text-2xl sm:text-3xl font-black text-gold-gradient">ISO 3632</div>
+                    <div data-i18n="stat3" class="text-xs sm:text-sm text-amber-100/90 font-semibold mt-1">ضمانت کتبی و برگه آنالیز</div>
+                </div>
+                <div class="glass-crimson rounded-2xl p-5 text-center hover:border-saffron-gold/60 transition-colors">
+                    <div data-i18n="stat4Val" class="text-2xl sm:text-3xl font-black text-gold-gradient">تحویل فوری</div>
+                    <div data-i18n="stat4" class="text-xs sm:text-sm text-amber-100/90 font-semibold mt-1">ارسال رایگان به هتل‌های مشهد</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. INTERACTIVE LIVE DAILY WHOLESALE PRICE BOARD ==================== -->
+    <section id="prices" class="py-20 lg:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+            <div>
+                <span data-i18n="priceTag" class="text-saffron-dark font-extrabold text-sm">به‌روزرسانی روزانه بازار رضا مشهد</span>
+                <h2 data-i18n="priceTitle" class="text-3xl sm:text-4xl font-black text-crimson-deep mt-1.5">تابلو قیمت روز عمده‌فروشی زعفران</h2>
+            </div>
+
+            <!-- Currency Toggle -->
+            <div class="inline-flex bg-crimson-deep p-1.5 rounded-2xl border border-saffron-gold/40 self-start md:self-auto">
+                <button type="button" onclick="setCurrency('IRR')" id="cur-irr" class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold bg-gold-gradient text-crimson-deep transition-all">
+                    <span data-i18n="curToman">تومان (ایران)</span>
+                </button>
+                <button type="button" onclick="setCurrency('EXPORT')" id="cur-export" class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-amber-100 hover:text-white transition-all">
+                    <span data-i18n="curExport">درهم / دلار (صادراتی)</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Luxury Dark-Burgundy & Gold Table -->
+        <div class="bg-crimson-deep text-white rounded-[2rem] shadow-royal border border-saffron-gold/35 overflow-hidden">
+            <div class="overflow-x-auto">
+                <table class="w-full text-right border-collapse">
+                    <thead>
+                        <tr class="bg-crimson-royal/90 border-b border-saffron-gold/30 text-saffron-light text-xs sm:text-sm">
+                            <th class="py-5 px-6 font-extrabold" data-i18n="thGrade">نوع و درجه زعفران</th>
+                            <th class="py-5 px-4 font-extrabold text-center" data-i18n="thCrocin">عیار کروسین</th>
+                            <th class="py-5 px-4 font-extrabold text-center" data-i18n="thMesghal">هر مثقال (۴.۶۰۸ گرم)</th>
+                            <th class="py-5 px-4 font-extrabold text-center" data-i18n="th100g">هر ۱۰۰ گرم</th>
+                            <th class="py-5 px-4 font-extrabold text-center" data-i18n="thKg">هر کیلوگرم (عمده)</th>
+                            <th class="py-5 px-6 font-extrabold text-center" data-i18n="thAction">سفارش فوری</th>
+                        </tr>
+                    </thead>
+                    <tbody id="price-table-body" class="divide-y divide-saffron-gold/15 text-sm">
+                        <!-- Dynamically rendered via JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. INTERACTIVE WHOLESALE & EXPORT ORDER CALCULATOR ==================== -->
+    <section id="calculator" class="py-20 bg-crimson-deep text-white relative overflow-hidden persian-pattern reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span data-i18n="calcTag" class="text-saffron-light font-bold text-sm">پیش‌فاکتور آنی و بدون واسطه</span>
+                <h2 data-i18n="calcTitle" class="text-3xl sm:text-4xl font-black mt-2">محاسبه‌گر هوشمند سفارش عمده و صادراتی</h2>
+                <p data-i18n="calcSub" class="text-amber-100/80 mt-3 text-sm sm:text-base">نوع زعفران، وزن و بسته‌بندی دلخواه را انتخاب کنید تا تخفیف پلکانی عمده محاسبه و مستقیم به واتساپ دفتر درسای ارسال شود.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-start">
+                <!-- Left Controls -->
+                <div class="lg:col-span-7 glass-crimson rounded-[2rem] p-6 sm:p-8 space-y-8">
+                    <!-- Step 1: Select Saffron Grade -->
+                    <div>
+                        <label data-i18n="step1Label" class="block text-sm font-bold text-saffron-light mb-3.5">۱. نوع زعفران را انتخاب کنید:</label>
+                        <div id="calc-grades-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <!-- Rendered via JS -->
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Select Weight -->
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <label data-i18n="step2Label" class="text-sm font-bold text-saffron-light">۲. وزن سفارش (گرم / کیلوگرم):</label>
+                            <div class="flex items-center gap-2">
+                                <span id="discount-badge" class="hidden px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/50 text-emerald-300 text-xs font-extrabold"></span>
+                                <span id="weight-display" class="px-4 py-1 rounded-xl bg-saffron-gold/20 border border-saffron-gold/45 text-saffron-light font-black text-base">۱ کیلوگرم</span>
+                            </div>
+                        </div>
+
+                        <input type="range" id="weight-slider" min="100" max="5000" step="50" value="1000" class="w-full saffron-slider mb-4">
+
+                        <!-- Quick-select Weight Chips -->
+                        <div class="grid grid-cols-3 sm:grid-cols-6 gap-2">
+                            <button type="button" onclick="setWeight(100)" class="w-chip py-2 rounded-xl bg-white/5 hover:bg-saffron-gold/25 border border-saffron-gold/25 text-xs font-bold text-amber-50 transition-all" data-w="100">۱۰۰ گرم</button>
+                            <button type="button" onclick="setWeight(250)" class="w-chip py-2 rounded-xl bg-white/5 hover:bg-saffron-gold/25 border border-saffron-gold/25 text-xs font-bold text-amber-50 transition-all" data-w="250">۲۵۰ گرم</button>
+                            <button type="button" onclick="setWeight(500)" class="w-chip py-2 rounded-xl bg-white/5 hover:bg-saffron-gold/25 border border-saffron-gold/25 text-xs font-bold text-amber-50 transition-all" data-w="500">۵۰۰ گرم</button>
+                            <button type="button" onclick="setWeight(1000)" class="w-chip py-2 rounded-xl bg-saffron-gold/25 border border-saffron-gold text-xs font-extrabold text-saffron-light transition-all" data-w="1000">۱ کیلو</button>
+                            <button type="button" onclick="setWeight(2000)" class="w-chip py-2 rounded-xl bg-white/5 hover:bg-saffron-gold/25 border border-saffron-gold/25 text-xs font-bold text-amber-50 transition-all" data-w="2000">۲ کیلو</button>
+                            <button type="button" onclick="setWeight(5000)" class="w-chip py-2 rounded-xl bg-white/5 hover:bg-saffron-gold/25 border border-saffron-gold/25 text-xs font-bold text-amber-50 transition-all" data-w="5000">۵ کیلو</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Select Packaging -->
+                    <div>
+                        <label data-i18n="step3Label" class="block text-sm font-bold text-saffron-light mb-3.5">۳. نوع بسته‌بندی:</label>
+                        <div id="calc-pack-grid" class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <!-- Rendered via JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Live Pro-Forma Invoice Summary -->
+                <div class="lg:col-span-5 bg-ivory text-crimson-deep rounded-[2rem] p-6 sm:p-8 shadow-2xl border-2 border-saffron-gold/60 space-y-5">
+                    <div class="flex items-center justify-between pb-4 border-b border-crimson-deep/10">
+                        <span data-i18n="invTitle" class="text-sm font-black text-crimson-deep">خلاصه پیش‌فاکتور آنلاین</span>
+                        <span data-i18n="invBadge" class="px-3 py-1 rounded-full bg-crimson-royal text-saffron-light text-[11px] font-bold">قیمت مستقیم دفتر</span>
+                    </div>
+
+                    <div class="space-y-3 text-sm">
+                        <div class="flex justify-between">
+                            <span data-i18n="invGrade" class="text-slate-600">نوع زعفران:</span>
+                            <span id="sum-grade" class="font-extrabold text-crimson-deep">سوپر نگین صادراتی</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span data-i18n="invWeight" class="text-slate-600">وزن کل:</span>
+                            <span id="sum-weight" class="font-extrabold text-crimson-deep">۱ کیلوگرم</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span data-i18n="invPack" class="text-slate-600">بسته‌بندی:</span>
+                            <span id="sum-pack" class="font-extrabold text-crimson-deep">پک وکیوم صادراتی فله</span>
+                        </div>
+                        <div id="sum-discount-row" class="flex justify-between text-emerald-700 font-bold">
+                            <span data-i18n="invDiscount">تخفیف پلکانی عمده:</span>
+                            <span id="sum-discount">۵٪ تخفیف اعمال شد</span>
+                        </div>
+                    </div>
+
+                    <!-- Dual Currency Total Box -->
+                    <div class="bg-crimson-deep text-white rounded-2xl p-5 space-y-2.5 border border-saffron-gold/40">
+                        <div class="flex items-center justify-between">
+                            <span data-i18n="invTotalIrr" class="text-xs text-amber-100/80">مبلغ کل (تومان):</span>
+                            <span id="sum-total-irr" class="text-xl font-black text-gold-gradient">۱۰۴,۵۰۰,۰۰۰ تومان</span>
+                        </div>
+                        <div class="flex items-center justify-between pt-2 border-t border-white/10">
+                            <span data-i18n="invTotalExp" class="text-xs text-amber-100/80">معادل صادراتی (دلار / درهم):</span>
+                            <span id="sum-total-exp" class="text-sm font-extrabold text-saffron-light" dir="ltr">$1,340 / 4,920 AED</span>
+                        </div>
+                    </div>
+
+                    <!-- Buyer Form -->
+                    <form id="invoice-wa-form" class="space-y-3 pt-1">
+                        <input type="text" id="buyer-name" required placeholder="نام و نام خانوادگی / نام شرکت" class="w-full px-4 py-3 rounded-xl bg-white border border-crimson-deep/15 text-sm focus:outline-none focus:border-saffron-gold">
+                        <input type="text" id="buyer-city" required placeholder="شهر یا کشور مقصد (مثلاً: تهران / دبی / نجف / هتل در مشهد)" class="w-full px-4 py-3 rounded-xl bg-white border border-crimson-deep/15 text-sm focus:outline-none focus:border-saffron-gold">
+                        <button type="submit" class="w-full py-4 rounded-2xl bg-gold-gradient text-crimson-deep font-extrabold text-sm sm:text-base shadow-gold-glow transition-all hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                            <span data-i18n="invBtn">ارسال پیش‌فاکتور به واتساپ دفتر درسای</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. QUALITY & LAB GUARANTEE SECTION ==================== -->
+    <section id="quality" class="py-20 lg:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+            <span data-i18n="qualTag" class="text-saffron-dark font-extrabold text-sm">اطمینان در خرید عمده و صادراتی</span>
+            <h2 data-i18n="qualTitle" class="text-3xl sm:text-4xl font-black text-crimson-deep mt-2">اصالت، آزمایشگاه و ارسال بین‌المللی</h2>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-white rounded-3xl p-7 shadow-royal border border-saffron-gold/20 text-center hover:-translate-y-1.5 transition-transform">
+                <div class="w-14 h-14 mx-auto rounded-2xl bg-crimson-royal text-saffron-light flex items-center justify-center mb-5">
+                    <i data-lucide="flask-conical" class="w-7 h-7"></i>
+                </div>
+                <h3 data-i18n="q1Title" class="font-extrabold text-crimson-deep text-lg mb-2">گواهی آزمایشگاهی ISO 3632</h3>
+                <p data-i18n="q1Desc" class="text-sm text-slate-600 leading-relaxed">ارائه برگه آنالیز رسمی میزان کروسین (قدرت رنگ‌دهی)، پیکروکروسین و سافرانال برای تمامی سفارش‌های عمده.</p>
+            </div>
+
+            <div class="bg-white rounded-3xl p-7 shadow-royal border border-saffron-gold/20 text-center hover:-translate-y-1.5 transition-transform">
+                <div class="w-14 h-14 mx-auto rounded-2xl bg-crimson-royal text-saffron-light flex items-center justify-center mb-5">
+                    <i data-lucide="sprout" class="w-7 h-7"></i>
+                </div>
+                <h3 data-i18n="q2Title" class="font-extrabold text-crimson-deep text-lg mb-2">تأمین مستقیم قائنات و تربت</h3>
+                <p data-i18n="q2Desc" class="text-sm text-slate-600 leading-relaxed">حذف کامل واسطه‌ها با خرید مستقیم از کشاورزان برتر خراسان و فرآوری بهداشتی در فصل برداشت امسالی.</p>
+            </div>
+
+            <div class="bg-white rounded-3xl p-7 shadow-royal border border-saffron-gold/20 text-center hover:-translate-y-1.5 transition-transform">
+                <div class="w-14 h-14 mx-auto rounded-2xl bg-crimson-royal text-saffron-light flex items-center justify-center mb-5">
+                    <i data-lucide="building-2" class="w-7 h-7"></i>
+                </div>
+                <h3 data-i18n="q3Title" class="font-extrabold text-crimson-deep text-lg mb-2">تحویل VIP در هتل‌های مشهد</h3>
+                <p data-i18n="q3Desc" class="text-sm text-slate-600 leading-relaxed">ارسال فوری، رایگان و پرداخت در محل برای زائرین و مسافران گرامی در تمام هتل‌های اطراف حرم مطهر.</p>
+            </div>
+
+            <div class="bg-white rounded-3xl p-7 shadow-royal border border-saffron-gold/20 text-center hover:-translate-y-1.5 transition-transform">
+                <div class="w-14 h-14 mx-auto rounded-2xl bg-crimson-royal text-saffron-light flex items-center justify-center mb-5">
+                    <i data-lucide="plane" class="w-7 h-7"></i>
+                </div>
+                <h3 data-i18n="q4Title" class="font-extrabold text-crimson-deep text-lg mb-2">صادرات به کشورهای عربی</h3>
+                <p data-i18n="q4Desc" class="text-sm text-slate-600 leading-relaxed">انجام امور گمرکی، گواهی بهداشت و ارسال تضمینی هوایی و زمینی به عراق، امارات، عمان، کویت و قطر.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. LUXURY PACKAGING SHOWCASE ==================== -->
+    <section id="packaging" class="py-20 bg-crimson-royal/5 border-y border-saffron-gold/20 reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span data-i18n="packTag" class="text-saffron-dark font-extrabold text-sm">استاندارد صادراتی و هدایای فاخر</span>
+                <h2 data-i18n="packTitle" class="text-3xl sm:text-4xl font-black text-crimson-deep mt-2">انواع بسته‌بندی عمده و لوکس</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-7">
+                <!-- Pack 1: Bulk Vacuum -->
+                <div class="group bg-white rounded-[2rem] overflow-hidden shadow-royal border border-saffron-gold/25 hover:-translate-y-2 transition-all duration-300">
+                    <div class="h-56 bg-gradient-to-br from-crimson-deep to-crimson-royal flex items-center justify-center p-6 relative persian-pattern">
+                        <div class="w-32 h-36 rounded-2xl border-2 border-saffron-gold/70 bg-white/10 backdrop-blur flex flex-col items-center justify-center shadow-gold-soft group-hover:scale-105 transition-transform">
+                            <i data-lucide="package-check" class="w-12 h-12 text-saffron-light mb-2"></i>
+                            <span class="text-[11px] font-bold text-amber-100">VACUUM 500g - 1kg</span>
+                        </div>
+                    </div>
+                    <div class="p-7">
+                        <h3 data-i18n="p1Title" class="text-xl font-black text-crimson-deep mb-2">پک وکیوم صادراتی (فله)</h3>
+                        <p data-i18n="p1Desc" class="text-sm text-slate-600 leading-relaxed">بسته‌بندی وکیوم ضد رطوبت و ضد شکستگی کلاله، ایده‌آل برای بنکداران، صادرکنندگان و برندهای بسته‌بندی.</p>
+                    </div>
+                </div>
+
+                <!-- Pack 2: Khatam Metal Tin -->
+                <div class="group bg-white rounded-[2rem] overflow-hidden shadow-royal border border-saffron-gold/25 hover:-translate-y-2 transition-all duration-300">
+                    <div class="h-56 bg-gradient-to-br from-crimson-royal to-crimson-velvet flex items-center justify-center p-6 relative persian-pattern">
+                        <div class="w-36 h-36 rounded-full border-4 border-saffron-gold bg-crimson-deep/80 flex flex-col items-center justify-center shadow-gold-glow group-hover:scale-105 transition-transform">
+                            <i data-lucide="crown" class="w-12 h-12 text-saffron-gold mb-1.5"></i>
+                            <span class="text-[11px] font-bold text-saffron-light">KHATAM TIN</span>
+                        </div>
+                    </div>
+                    <div class="p-7">
+                        <h3 data-i18n="p2Title" class="text-xl font-black text-crimson-deep mb-2">قوطی فلزی خاتم اصیل</h3>
+                        <p data-i18n="p2Desc" class="text-sm text-slate-600 leading-relaxed">محافظت کامل در برابر نور خورشید و حفظ عطر زعفران؛ پرفروش‌ترین انتخاب برای سوغات و فروشگاه‌های لوکس.</p>
+                    </div>
+                </div>
+
+                <!-- Pack 3: VIP Velvet Box -->
+                <div class="group bg-white rounded-[2rem] overflow-hidden shadow-royal border border-saffron-gold/25 hover:-translate-y-2 transition-all duration-300">
+                    <div class="h-56 bg-gradient-to-br from-crimson-deep via-crimson-royal to-black flex items-center justify-center p-6 relative persian-pattern">
+                        <div class="w-40 h-32 rounded-2xl border-2 border-saffron-light bg-gradient-to-br from-crimson-velvet to-crimson-deep flex flex-col items-center justify-center shadow-gold-glow group-hover:scale-105 transition-transform">
+                            <i data-lucide="gift" class="w-12 h-12 text-saffron-light mb-2"></i>
+                            <span class="text-[11px] font-bold text-saffron-gold">ROYAL VELVET VIP</span>
+                        </div>
+                    </div>
+                    <div class="p-7">
+                        <h3 data-i18n="p3Title" class="text-xl font-black text-crimson-deep mb-2">جعبه مخمل VIP (هدیه مدیریتی)</h3>
+                        <p data-i18n="p3Desc" class="text-sm text-slate-600 leading-relaxed">پک سلطنتی شامل ظروف کریستال زعفران، هاون برنجی و ساک دستی طلاکوب مناسب هدایای سازمانی و صادراتی.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. LOCATION & DIRECT CONTACT FOOTER ==================== -->
+    <footer id="contact" class="bg-crimson-deep text-amber-50 pt-16 pb-10 persian-pattern">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 pb-12 border-b border-saffron-gold/20">
+                <div class="lg:col-span-5 space-y-4">
+                    <h3 data-i18n="brandName" class="text-2xl font-black text-white">دفتر زعفران درسای</h3>
+                    <p data-i18n="footerDesc" class="text-sm text-amber-100/75 leading-relaxed">
+                        تأمین‌کننده مستقیم و بدون واسطه زعفران صادراتی قائنات و تربت حیدریه در بازار رضا مشهد با گواهی آزمایشگاهی و ارسال به سراسر ایران و کشورهای عربی.
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-2">
+                        <a href="tel:09150000000" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-sm font-bold transition-colors">
+                            <i data-lucide="phone" class="w-4 h-4 text-saffron-light"></i>
+                            <span dir="ltr">۰۹۱۵ ۰۰۰ ۰۰۰۰</span>
+                        </a>
+                        <a href="https://wa.me/989150000000" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gold-gradient text-crimson-deep text-sm font-extrabold transition-all">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                            <span data-i18n="waDirect">واتساپ فروش عمده</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 glass-crimson rounded-3xl p-6 sm:p-8">
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div>
+                            <div data-i18n="addrLabel" class="text-saffron-light font-bold text-xs mb-2">نشانی دفتر مرکزی</div>
+                            <p data-i18n="addrText" class="text-white font-semibold text-sm leading-relaxed">
+                                مشهد، میدان ۱۷ شهریور، خیابان شیخ طوسی، بازار رضا، دفتر زعفران درسای
+                            </p>
+                            <div data-i18n="hoursLabel" class="text-saffron-light font-bold text-xs mt-5 mb-2">ساعات پاسخگویی</div>
+                            <p data-i18n="hoursText" class="text-amber-100/80 text-sm">همه‌روزه ۹:۰۰ الی ۲۱:۰۰</p>
+                        </div>
+                        <div class="flex flex-col justify-between">
+                            <div data-i18n="navMapLabel" class="text-saffron-light font-bold text-xs mb-3">مسیریابی سریع به بازار رضا</div>
+                            <div class="space-y-2.5">
+                                <a href="https://maps.google.com/?q=مشهد+بازار+رضا+خیابان+شیخ+طوسی" target="_blank" rel="noopener" data-i18n="mapGoogle" class="block w-full text-center py-2.5 px-4 rounded-xl bg-white/10 hover:bg-saffron-gold hover:text-crimson-deep text-white text-xs font-extrabold transition-colors">مسیریابی با گوگل‌مپ (Google Maps)</a>
+                                <a href="https://neshan.org/maps/search/مشهد%20بازار%20رضا%20شیخ%20طوسی" target="_blank" rel="noopener" data-i18n="mapNeshan" class="block w-full text-center py-2.5 px-4 rounded-xl bg-white/10 hover:bg-saffron-gold hover:text-crimson-deep text-white text-xs font-extrabold transition-colors">مسیریابی با نشان (Neshan)</a>
+                                <a href="https://balad.ir/search?query=مشهد+بازار+رضا+شیخ+طوسی" target="_blank" rel="noopener" data-i18n="mapBalad" class="block w-full text-center py-2.5 px-4 rounded-xl bg-white/10 hover:bg-saffron-gold hover:text-crimson-deep text-white text-xs font-extrabold transition-colors">مسیریابی با بلد (Balad)</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div data-i18n="copyright" class="pt-8 text-center text-xs text-amber-100/50">
+                © ۱۴۰۵ تمامی حقوق برای دفتر زعفران درسای (بازار رضا مشهد) محفوظ است.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a id="floating-wa" href="https://wa.me/989150000000" target="_blank" rel="noopener" aria-label="WhatsApp" class="fixed bottom-6 left-6 z-40 w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1EBE5D] text-white shadow-2xl flex items-center justify-center transition-transform hover:scale-110">
+        <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.984S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.109-1.344-5.141-4.5-5.297-4.703-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.625-.391.828-.391.203 0 .422.016.609.016.188 0 .453-.078.703.531.266.625.891 2.172.969 2.328.078.156.125.344.016.547-.109.203-.156.344-.313.516-.156.172-.328.391-.469.516-.156.141-.313.297-.141.594.172.297.781 1.297 1.688 2.109 1.156 1.031 2.141 1.359 2.438 1.516.297.156.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.688-.141.281.109 1.781.844 2.094 1 .313.156.516.234.594.359.078.125.078.734-.172 1.438z"/></svg>
+    </a>
+
+    <!-- ==================== JAVASCRIPT (BILINGUAL ENGINE & CALCULATOR) ==================== -->
+    <script>
+        lucide.createIcons();
+        const WA_NUMBER = '989150000000'; // Replace with Dorsay Saffron WhatsApp number
+
+        // Mobile Menu
+        const mBtn = document.getElementById('mobile-menu-btn');
+        const mMenu = document.getElementById('mobile-menu');
+        mBtn.addEventListener('click', () => mMenu.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mMenu.classList.add('hidden')));
+
+        // Scroll Reveal
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('active'); });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Bilingual Dictionary
+        const i18n = {
+            fa: {
+                brandName: 'دفتر زعفران درسای',
+                brandSub: 'عمده‌فروشی و صادرات • بازار رضا مشهد',
+                navPrices: 'تابلو قیمت روز',
+                navCalc: 'محاسبه‌گر عمده',
+                navQuality: 'اصالت و صادرات',
+                navPack: 'بسته‌بندی‌ها',
+                navContact: 'آدرس و تماس',
+                navCta: 'سفارش عمده',
+                heroBadge: 'تأمین مستقیم از مزارع قائنات و تربت حیدریه • بازار رضا مشهد',
+                heroTitle: 'طلای سرخ اصیل خراسان؛<br class="hidden sm:block"><span class="text-gold-gradient">مستقیم از مزرعه به بازار جهانی</span>',
+                heroSubtitle: 'مرکز تخصصی فروش عمده، صادرات به کشورهای عربی و تحویل فوری در مشهد. تضمین خلوص ۱۰۰٪ با برگه آنالیز آزمایشگاهی ISO 3632 برای تاجران، بنکداران و زائرین گرامی.',
+                heroCta1: 'مشاهده لیست قیمت روز',
+                heroCta2: 'محاسبه‌گر سفارش عمده',
+                stat1: 'عیار کروسین آزمایشگاهی',
+                stat2Val: '۸ کشور',
+                stat2: 'صادرات مستقیم به حوزه خلیج فارس',
+                stat3: 'ضمانت کتبی و برگه آنالیز',
+                stat4Val: 'تحویل فوری',
+                stat4: 'ارسال رایگان به هتل‌های مشهد',
+                priceTag: 'به‌روزرسانی روزانه بازار رضا مشهد',
+                priceTitle: 'تابلو قیمت روز عمده‌فروشی زعفران',
+                curToman: 'تومان (ایران)',
+                curExport: 'درهم / دلار (صادراتی)',
+                thGrade: 'نوع و درجه زعفران',
+                thCrocin: 'عیار کروسین',
+                thMesghal: 'هر مثقال (۴.۶۰۸ گرم)',
+                th100g: 'هر ۱۰۰ گرم',
+                thKg: 'هر کیلوگرم (عمده)',
+                thAction: 'سفارش فوری',
+                orderBtn: 'سفارش',
+                calcTag: 'پیش‌فاکتور آنی و بدون واسطه',
+                calcTitle: 'محاسبه‌گر هوشمند سفارش عمده و صادراتی',
+                calcSub: 'نوع زعفران، وزن و بسته‌بندی دلخواه را انتخاب کنید تا تخفیف پلکانی عمده محاسبه و مستقیم به واتساپ دفتر درسای ارسال شود.',
+                step1Label: '۱. نوع زعفران را انتخاب کنید:',
+                step2Label: '۲. وزن سفارش (گرم / کیلوگرم):',
+                step3Label: '۳. نوع بسته‌بندی:',
+                invTitle: 'خلاصه پیش‌فاکتور آنلاین',
+                invBadge: 'قیمت مستقیم دفتر',
+                invGrade: 'نوع زعفران:',
+                invWeight: 'وزن کل:',
+                invPack: 'بسته‌بندی:',
+                invDiscount: 'تخفیف پلکانی عمده:',
+                invTotalIrr: 'مبلغ کل (تومان):',
+                invTotalExp: 'معادل صادراتی (دلار / درهم):',
+                invBtn: 'ارسال پیش‌فاکتور به واتساپ دفتر درسای',
+                phName: 'نام و نام خانوادگی / نام شرکت',
+                phCity: 'شهر یا کشور مقصد (مثلاً: تهران / دبی / نجف / هتل در مشهد)',
+                qualTag: 'اطمینان در خرید عمده و صادراتی',
+                qualTitle: 'اصالت، آزمایشگاه و ارسال بین‌المللی',
+                q1Title: 'گواهی آزمایشگاهی ISO 3632',
+                q1Desc: 'ارائه برگه آنالیز رسمی میزان کروسین (قدرت رنگ‌دهی)، پیکروکروسین و سافرانال برای تمامی سفارش‌های عمده.',
+                q2Title: 'تأمین مستقیم قائنات و تربت',
+                q2Desc: 'حذف کامل واسطه‌ها با خرید مستقیم از کشاورزان برتر خراسان و فرآوری بهداشتی در فصل برداشت امسالی.',
+                q3Title: 'تحویل VIP در هتل‌های مشهد',
+                q3Desc: 'ارسال فوری، رایگان و پرداخت در محل برای زائرین و مسافران گرامی در تمام هتل‌های اطراف حرم مطهر.',
+                q4Title: 'صادرات به کشورهای عربی',
+                q4Desc: 'انجام امور گمرکی، گواهی بهداشت و ارسال تضمینی هوایی و زمینی به عراق، امارات، عمان، کویت و قطر.',
+                packTag: 'استاندارد صادراتی و هدایای فاخر',
+                packTitle: 'انواع بسته‌بندی عمده و لوکس',
+                p1Title: 'پک وکیوم صادراتی (فله)',
+                p1Desc: 'بسته‌بندی وکیوم ضد رطوبت و ضد شکستگی کلاله، ایده‌آل برای بنکداران، صادرکنندگان و برندهای بسته‌بندی.',
+                p2Title: 'قوطی فلزی خاتم اصیل',
+                p2Desc: 'محافظت کامل در برابر نور خورشید و حفظ عطر زعفران؛ پرفروش‌ترین انتخاب برای سوغات و فروشگاه‌های لوکس.',
+                p3Title: 'جعبه مخمل VIP (هدیه مدیریتی)',
+                p3Desc: 'پک سلطنتی شامل ظروف کریستال زعفران، هاون برنجی و ساک دستی طلاکوب مناسب هدایای سازمانی و صادراتی.',
+                footerDesc: 'تأمین‌کننده مستقیم و بدون واسطه زعفران صادراتی قائنات و تربت حیدریه در بازار رضا مشهد با گواهی آزمایشگاهی و ارسال به سراسر ایران و کشورهای عربی.',
+                waDirect: 'واتساپ فروش عمده',
+                addrLabel: 'نشانی دفتر مرکزی',
+                addrText: 'مشهد، میدان ۱۷ شهریور، خیابان شیخ طوسی، بازار رضا، دفتر زعفران درسای',
+                hoursLabel: 'ساعات پاسخگویی',
+                hoursText: 'همه‌روزه ۹:۰۰ الی ۲۱:۰۰',
+                navMapLabel: 'مسیریابی سریع به بازار رضا',
+                mapGoogle: 'مسیریابی با گوگل‌مپ (Google Maps)',
+                mapNeshan: 'مسیریابی با نشان (Neshan)',
+                mapBalad: 'مسیریابی با بلد (Balad)',
+                copyright: '© ۱۴۰۵ تمامی حقوق برای دفتر زعفران درسای (بازار رضا مشهد) محفوظ است.',
+                toman: 'تومان',
+                gram: 'گرم',
+                kg: 'کیلوگرم',
+                disc5: '۵٪ تخفیف عمده (۱+ کیلو)',
+                disc8: '۸٪ تخفیف ویژه صادراتی (۳+ کیلو)'
+            },
+            ar: {
+                brandName: 'مكتب زعفران درساي',
+                brandSub: 'تجارة الجملة والتصدير • سوق الرضا، مشهد',
+                navPrices: 'أسعار اليوم',
+                navCalc: 'حاسبة الجملة',
+                navQuality: 'الأصالة والتصدير',
+                navPack: 'التغليف الفاخر',
+                navContact: 'العنوان والتواصل',
+                navCta: 'طلب بالجملة',
+                heroBadge: 'توريد مباشر من مزارع قائنات وتربت حيدرية • سوق الرضا مشهد',
+                heroTitle: 'الذهب الأحمر الأصيل من خراسان؛<br class="hidden sm:block"><span class="text-gold-gradient">مباشرةً من المزرعة إلى الأسواق العالمية</span>',
+                heroSubtitle: 'المركز المتخصص لبيع الزعفران بالجملة والتصدير إلى دول الخليج العربي والتوصيل الفوري في مشهد. ضمان النقاء ١٠٠٪ مع شهادة المختبر ISO 3632 للتجار والزوار الكرام.',
+                heroCta1: 'عرض قائمة الأسعار اليومية',
+                heroCta2: 'حاسبة طلبات الجملة',
+                stat1: 'معيار الكروسين المخبري',
+                stat2Val: '٨ دول',
+                stat2: 'تصدير مباشر لدول الخليج العربي',
+                stat3: 'ضمان مكتوب وشهادة تحليل',
+                stat4Val: 'توصيل فوري',
+                stat4: 'توصيل مجاني لفنادق مشهد',
+                priceTag: 'تحديث يومي مباشر من سوق الرضا مشهد',
+                priceTitle: 'قائمة أسعار الزعفران اليومية بالجملة',
+                curToman: 'تومان (إيران)',
+                curExport: 'درهم إماراتي / دولار (تصدير)',
+                thGrade: 'نوع ودرجة الزعفران',
+                thCrocin: 'نسبة الكروسين',
+                thMesghal: 'المثقال (٤.٦٠٨ غرام)',
+                th100g: 'كل ١٠٠ غرام',
+                thKg: 'الكيلوغرام (جملة)',
+                thAction: 'طلب سريع',
+                orderBtn: 'اطلب الآن',
+                calcTag: 'فاتورة مبدئية فورية بدون وسطاء',
+                calcTitle: 'الحاسبة الذكية لطلبات الجملة والتصدير',
+                calcSub: 'اختر نوع الزعفران والوزن والتغليف المطلوب لحساب الخصم التجاري وإرسال الطلب مباشرة عبر واتساب مكتب درساي.',
+                step1Label: '١. اختر درجة الزعفران:',
+                step2Label: '٢. وزن الطلب (غرام / كيلوغرام):',
+                step3Label: '٣. نوع التغليف:',
+                invTitle: 'ملخص الفاتورة المبدئية',
+                invBadge: 'سعر المكتب المباشر',
+                invGrade: 'نوع الزعفران:',
+                invWeight: 'الوزن الإجمالي:',
+                invPack: 'التغليف:',
+                invDiscount: 'خصم الجملة:',
+                invTotalIrr: 'المبلغ الإجمالي (تومان):',
+                invTotalExp: 'المعادل للتصدير (دولار / درهم):',
+                invBtn: 'إرسال الفاتورة عبر واتساب مكتب درساي',
+                phName: 'الاسم الكامل أو اسم الشركة',
+                phCity: 'المدينة أو الدولة (مثال: دبي / مسقط / النجف / فندق في مشهد)',
+                qualTag: 'ثقة وأمان في تجارة الجملة والتصدير',
+                qualTitle: 'الأصالة، الفحص المخبري والشحن الدولي',
+                q1Title: 'شهادة المختبر ISO 3632',
+                q1Desc: 'تقديم شهادة تحليل مخبرية رسمية لنسبة الكروسين (قوة التلوين) والرائحة لجميع طلبات الجملة والتصدير.',
+                q2Title: 'توريد مباشر من قائنات',
+                q2Desc: 'إلغاء جميع الوسطاء عبر الشراء المباشر من أفضل مزارعي خراسان وبأحدث موسم حصاد طازج.',
+                q3Title: 'توصيل VIP لفنادق مشهد',
+                q3Desc: 'توصيل فوري ومجاني مع الدفع عند الاستلام للزوار والسياح الكرام في جميع فنادق مشهد حول الحرم.',
+                q4Title: 'تصدير لدول الخليج والعراق',
+                q4Desc: 'تخليص جمركي وشهادة صحية وشحن جوي وبري مضمون إلى العراق، الإمارات، عمان، الكويت وقطر.',
+                packTag: 'معايير التصدير والهدايا الفاخرة',
+                packTitle: 'خيارات التغليف بالجملة والهدايا',
+                p1Title: 'تغليف فاكيوم للتصدير (جملة)',
+                p1Desc: 'تغليف مفرغ من الهواء مقاوم للرطوبة ويحفظ خيوط الزعفران من التكسر، مثالي للتجار والمستوردين.',
+                p2Title: 'علب خاتم معدنية أصيلة',
+                p2Desc: 'حماية تامة من أشعة الشمس مع الحفاظ على عطر الزعفران؛ الخيار الأكثر مبيعاً للهدايا والمتاجر الفاخرة.',
+                p3Title: 'صناديق مخملية VIP (هدايا ملكية)',
+                p3Desc: 'طقم ملكي فاخر يضم عبوات كريستال ومطحنة نحاسية وحقيبة فاخرة، مثالي للهدايا الرسمية والتصدير.',
+                footerDesc: 'المورد المباشر لزعفران قائنات وتربت حيدرية الأصلي في سوق الرضا بمشهد مع شهادة مخبرية وشحن لجميع دول الخليج العربي.',
+                waDirect: 'واتساب مبيعات الجملة',
+                addrLabel: 'عنوان المكتب الرئيسي',
+                addrText: 'مشهد، ساحة ١٧ شهريور، شارع الشيخ الطوسي، سوق الرضا، مكتب زعفران درساي',
+                hoursLabel: 'ساعات العمل',
+                hoursText: 'يومياً من ٩:٠٠ صباحاً حتى ٩:٠٠ مساءً',
+                navMapLabel: 'الموقع على الخريطة (سوق الرضا)',
+                mapGoogle: 'التوجيه عبر خرائط جوجل (Google Maps)',
+                mapNeshan: 'التوجيه عبر نشان (Neshan)',
+                mapBalad: 'التوجيه عبر بلد (Balad)',
+                copyright: '© ٢٠٢٦ جميع الحقوق محفوظة لمكتب زعفران درساي (سوق الرضا - مشهد).',
+                toman: 'تومان',
+                gram: 'غرام',
+                kg: 'كيلوغرام',
+                disc5: 'خصم جملة ٥٪ (+١ كجم)',
+                disc8: 'خصم تصدير خاص ٨٪ (+٣ كجم)'
+            }
+        };
+
+        // Saffron Grades Data (Base price per 100g in Million Toman, USD per 100g)
+        const grades = [
+            { id: 'super', fa: 'سوپر نگین صادراتی', ar: 'سوبر نقين ملكي للتصدير', crocin: '275+', irrPer100g: 11000000, usdPer100g: 141, badgeFa: 'درجه ۱ صادراتی', badgeAr: 'درجة ١ تصدير' },
+            { id: 'negin', fa: 'نگین اتویی (پرسی)', ar: 'نقين مكوي فاخر', crocin: '260+', irrPer100g: 9800000, usdPer100g: 126, badgeFa: 'پرفروش عمده', badgeAr: 'الأكثر مبيعاً' },
+            { id: 'sargol', fa: 'سرگل ممتاز قائنات', ar: 'سرقل ممتاز (قائنات)', crocin: '240+', irrPer100g: 8600000, usdPer100g: 110, badgeFa: 'عطر و رنگ عالی', badgeAr: 'لون ورائحة قوية' },
+            { id: 'pushal', fa: 'پوشال قلم‌دار اصیل', ar: 'بوشال أصيل طبيعي', crocin: '220+', irrPer100g: 7400000, usdPer100g: 95, badgeFa: 'اقتصادی و اصیل', badgeAr: 'اقتصادي وأصيل' }
+        ];
+
+        const packagings = [
+            { id: 'vacuum', fa: 'پک وکیوم صادراتی فله', ar: 'تغليف فاكيوم للتصدير (جملة)', extraIrr: 0, extraUsd: 0 },
+            { id: 'khatam', fa: 'قوطی خاتم فلزی', ar: 'علب خاتم معدنية', extraIrr: 450000, extraUsd: 6 },
+            { id: 'velvet', fa: 'جعبه مخمل VIP هدیه', ar: 'صندوق مخملي VIP هدية', extraIrr: 1200000, extraUsd: 15 }
+        ];
+
+        let state = {
+            lang: 'fa',
+            currency: 'IRR',
+            gradeId: 'super',
+            weightGrams: 1000,
+            packId: 'vacuum'
+        };
+
+        function formatNum(n) {
+            return Math.round(n).toLocaleString(state.lang === 'fa' ? 'fa-IR' : 'ar-AE');
+        }
+
+        function setLanguage(lang) {
+            state.lang = lang;
+            document.documentElement.lang = lang;
+
+            // Update toggle styles
+            document.getElementById('lang-fa').className = lang === 'fa'
+                ? 'px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-extrabold bg-gold-gradient text-crimson-deep transition-all'
+                : 'px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold text-amber-100 hover:text-white transition-all';
+            document.getElementById('lang-ar').className = lang === 'ar'
+                ? 'px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-extrabold bg-gold-gradient text-crimson-deep transition-all'
+                : 'px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold text-amber-100 hover:text-white transition-all';
+
+            // Update static data-i18n elements
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (i18n[lang][key]) {
+                    el.innerHTML = i18n[lang][key];
+                }
+            });
+
+            // Update placeholders
+            document.getElementById('buyer-name').placeholder = i18n[lang].phName;
+            document.getElementById('buyer-city').placeholder = i18n[lang].phCity;
+
+            // Update weight chips text
+            document.querySelectorAll('.w-chip').forEach(btn => {
+                const w = parseInt(btn.dataset.w, 10);
+                btn.textContent = w >= 1000
+                    ? `${formatNum(w / 1000)} ${lang === 'fa' ? 'کیلو' : 'كجم'}`
+                    : `${formatNum(w)} ${i18n[lang].gram}`;
+            });
+
+            renderPriceTable();
+            renderCalcGrades();
+            renderCalcPacks();
+            updateInvoice();
+        }
+
+        function setCurrency(cur) {
+            state.currency = cur;
+            document.getElementById('cur-irr').className = cur === 'IRR'
+                ? 'px-5 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold bg-gold-gradient text-crimson-deep transition-all'
+                : 'px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-amber-100 hover:text-white transition-all';
+            document.getElementById('cur-export').className = cur === 'EXPORT'
+                ? 'px-5 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold bg-gold-gradient text-crimson-deep transition-all'
+                : 'px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-amber-100 hover:text-white transition-all';
+            renderPriceTable();
+        }
+
+        function renderPriceTable() {
+            const tbody = document.getElementById('price-table-body');
+            const t = i18n[state.lang];
+            tbody.innerHTML = grades.map(g => {
+                const name = state.lang === 'fa' ? g.fa : g.ar;
+                const badge = state.lang === 'fa' ? g.badgeFa : g.badgeAr;
+                let pMesghal, p100, pKg;
+
+                if (state.currency === 'IRR') {
+                    pMesghal = `${formatNum(g.irrPer100g * 0.04608)} ${t.toman}`;
+                    p100 = `${formatNum(g.irrPer100g)} ${t.toman}`;
+                    pKg = `${formatNum(g.irrPer100g * 10 * 0.95)} ${t.toman}`;
+                } else {
+                    const usdM = (g.usdPer100g * 0.04608).toFixed(1);
+                    const aedM = Math.round(usdM * 3.67);
+                    const usdK = Math.round(g.usdPer100g * 10 * 0.95);
+                    const aedK = Math.round(usdK * 3.67);
+                    pMesghal = `<span dir="ltr">$${usdM} / ${aedM} AED</span>`;
+                    p100 = `<span dir="ltr">$${g.usdPer100g} / ${Math.round(g.usdPer100g * 3.67)} AED</span>`;
+                    pKg = `<span dir="ltr">$${usdK.toLocaleString()} / ${aedK.toLocaleString()} AED</span>`;
+                }
+
+                return `
+                    <tr class="hover:bg-white/5 transition-colors">
+                        <td class="py-5 px-6">
+                            <div class="font-extrabold text-white">${name}</div>
+                            <span class="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-saffron-gold/15 text-saffron-light text-[11px] font-bold">${badge}</span>
+                        </td>
+                        <td class="py-5 px-4 text-center font-black text-saffron-light" dir="ltr">${g.crocin}</td>
+                        <td class="py-5 px-4 text-center text-amber-50 font-semibold">${pMesghal}</td>
+                        <td class="py-5 px-4 text-center text-amber-50 font-semibold">${p100}</td>
+                        <td class="py-5 px-4 text-center font-black text-gold-gradient">${pKg}</td>
+                        <td class="py-5 px-6 text-center">
+                            <button type="button" onclick="quickSelectGrade('${g.id}')" class="px-4 py-2 rounded-xl bg-gold-gradient text-crimson-deep font-extrabold text-xs shadow-gold-soft hover:scale-105 transition-transform">
+                                ${t.orderBtn}
+                            </button>
+                        </td>
+                    </tr>
+                `;
+            }).join('');
+        }
+
+        function quickSelectGrade(id) {
+            state.gradeId = id;
+            renderCalcGrades();
+            updateInvoice();
+            document.getElementById('calculator').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function renderCalcGrades() {
+            const grid = document.getElementById('calc-grades-grid');
+            grid.innerHTML = grades.map(g => {
+                const active = g.id === state.gradeId;
+                return `
+                    <button type="button" onclick="selectGrade('${g.id}')" class="p-4 rounded-2xl border ${active ? 'border-saffron-gold bg-saffron-gold/20' : 'border-white/15 bg-white/5 hover:border-saffron-gold/50'} text-right transition-all flex items-center justify-between">
+                        <div>
+                            <div class="font-extrabold text-white text-sm">${state.lang === 'fa' ? g.fa : g.ar}</div>
+                            <div class="text-[11px] text-saffron-light mt-0.5">Crocin ${g.crocin}</div>
+                        </div>
+                        <span class="w-5 h-5 rounded-full ${active ? 'bg-saffron-gold text-crimson-deep' : 'border border-white/30 text-transparent'} flex items-center justify-center text-xs font-black">✓</span>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function renderCalcPacks() {
+            const grid = document.getElementById('calc-pack-grid');
+            grid.innerHTML = packagings.map(p => {
+                const active = p.id === state.packId;
+                return `
+                    <button type="button" onclick="selectPack('${p.id}')" class="p-3.5 rounded-2xl border ${active ? 'border-saffron-gold bg-saffron-gold/20 text-saffron-light font-extrabold' : 'border-white/15 bg-white/5 text-amber-100/80 font-bold hover:border-saffron-gold/50'} text-xs sm:text-sm transition-all">
+                        ${state.lang === 'fa' ? p.fa : p.ar}
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function selectGrade(id) {
+            state.gradeId = id;
+            renderCalcGrades();
+            updateInvoice();
+        }
+
+        function selectPack(id) {
+            state.packId = id;
+            renderCalcPacks();
+            updateInvoice();
+        }
+
+        function setWeight(w) {
+            state.weightGrams = w;
+            document.getElementById('weight-slider').value = w;
+            document.querySelectorAll('.w-chip').forEach(btn => {
+                const bw = parseInt(btn.dataset.w, 10);
+                btn.className = bw === w
+                    ? 'w-chip py-2 rounded-xl bg-saffron-gold/25 border border-saffron-gold text-xs font-extrabold text-saffron-light transition-all'
+                    : 'w-chip py-2 rounded-xl bg-white/5 hover:bg-saffron-gold/25 border border-saffron-gold/25 text-xs font-bold text-amber-50 transition-all';
+            });
+            updateInvoice();
+        }
+
+        document.getElementById('weight-slider').addEventListener('input', (e) => {
+            setWeight(parseInt(e.target.value, 10));
+        });
+
+        function updateInvoice() {
+            const t = i18n[state.lang];
+            const g = grades.find(x => x.id === state.gradeId);
+            const p = packagings.find(x => x.id === state.packId);
+            const w = state.weightGrams;
+
+            // Format weight label
+            const wLabel = w >= 1000
+                ? `${(w / 1000).toLocaleString(state.lang === 'fa' ? 'fa-IR' : 'ar-AE')} ${t.kg}`
+                : `${formatNum(w)} ${t.gram}`;
+
+            // Tiered discount
+            let discountRate = 0;
+            let discountText = '';
+            if (w >= 3000) {
+                discountRate = 0.08;
+                discountText = t.disc8;
+            } else if (w >= 1000) {
+                discountRate = 0.05;
+                discountText = t.disc5;
+            }
+
+            const baseIrr = (g.irrPer100g / 100) * w;
+            const baseUsd = (g.usdPer100g / 100) * w;
+            const totalIrr = baseIrr * (1 - discountRate) + p.extraIrr;
+            const totalUsd = baseUsd * (1 - discountRate) + p.extraUsd;
+            const totalAed = totalUsd * 3.67;
+
+            document.getElementById('weight-display').textContent = wLabel;
+            document.getElementById('sum-grade').textContent = state.lang === 'fa' ? g.fa : g.ar;
+            document.getElementById('sum-weight').textContent = wLabel;
+            document.getElementById('sum-pack').textContent = state.lang === 'fa' ? p.fa : p.ar;
+
+            const discBadge = document.getElementById('discount-badge');
+            const discRow = document.getElementById('sum-discount-row');
+            if (discountRate > 0) {
+                discBadge.textContent = discountText;
+                discBadge.classList.remove('hidden');
+                discRow.classList.remove('hidden');
+                document.getElementById('sum-discount').textContent = discountText;
+            } else {
+                discBadge.classList.add('hidden');
+                discRow.classList.add('hidden');
+            }
+
+            document.getElementById('sum-total-irr').textContent = `${formatNum(totalIrr)} ${t.toman}`;
+            document.getElementById('sum-total-exp').textContent = `$${Math.round(totalUsd).toLocaleString()} / ${Math.round(totalAed).toLocaleString()} AED`;
+        }
+
+        document.getElementById('invoice-wa-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('buyer-name').value.trim();
+            const city = document.getElementById('buyer-city').value.trim();
+            const gradeTxt = document.getElementById('sum-grade').textContent;
+            const weightTxt = document.getElementById('sum-weight').textContent;
+            const packTxt = document.getElementById('sum-pack').textContent;
+            const totalIrr = document.getElementById('sum-total-irr').textContent;
+            const totalExp = document.getElementById('sum-total-exp').textContent;
+
+            let msg = '';
+            if (state.lang === 'fa') {
+                msg = `سلام و وقت بخیر 🌹\nپیش‌فاکتور سفارش عمده از وب‌سایت دفتر زعفران درسای:\n\n👤 نام خریدار / شرکت: ${name}\n📍 شهر / کشور مقصد: ${city}\n🌺 نوع زعفران: ${gradeTxt}\n⚖️ وزن سفارش: ${weightTxt}\n🎁 بسته‌بندی: ${packTxt}\n💰 مبلغ کل: ${totalIrr} (${totalExp})\n\nلطفاً جهت تایید نهایی و ارسال راهنمایی بفرمایید.`;
+            } else {
+                msg = `السلام عليكم ورحمة الله وبركاته 🌹\nفاتورة مبدئية لطلب زعفران بالجملة من موقع مكتب زعفران درساي:\n\n👤 الاسم / الشركة: ${name}\n📍 المدينة / الدولة: ${city}\n🌺 نوع الزعفران: ${gradeTxt}\n⚖️ الوزن المطلوب: ${weightTxt}\n🎁 التغليف: ${packTxt}\n💰 الإجمالي التقريبي: ${totalExp} (${totalIrr})\n\nنرجو التواصل لتأكيد الطلب وتفاصيل الشحن.`;
+            }
+            window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+            this.reset();
+        });
+
+        // Initial Render
+        setLanguage('fa');
+    </script>
+</body>
+</html>
